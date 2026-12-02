@@ -345,6 +345,29 @@ Verifică versiunea: `v1` din numele arhivei și al fișierelor trebuie să fie 
 o anunță pe grup, iar fișierele vechi se șterg din `raw/` și `staging/` înainte de dezarhivare.
 Conținutul coloanelor și verificările făcute: [`surse.md`](surse.md), secțiunea 1, „Set derivat”.
 
+### Bilanțurile pe mai mulți ani (2020–2025)
+
+Pentru comparații în timp (`crestere_ca`, tendințe), **T** distribuie separat bilanțurile brute pe toți anii,
+în `mf__bilanturi__2020_2025__v1.zip` (~217 MB). Arhiva conține doar `raw/<an>/` (cele 4 fișiere de bilanț pe an
+și descriptorii coloanelor în `raw/<an>/descriptori/`), fără setul derivat și fără fișierele de
+identificare. `SHA256SUMS.txt` din fiecare an vine din git, nu din arhivă.
+
+Verifică arhiva înainte de dezarhivare:
+
+```powershell
+(Get-FileHash .\mf__bilanturi__2020_2025__v1.zip -Algorithm SHA256).Hash
+```
+
+Trebuie să iasă `2081AA311A6F94CFBD132C38A6B3167039B995E769A916DF094F318B23357FBD`.
+Apoi dezarhiveaz-o tot în `data-analysis/date/` (fișierele 2025 sunt aceleași ca în arhiva `v1` de mai sus și pot fi suprascrise):
+
+```powershell
+Expand-Archive .\mf__bilanturi__2020_2025__v1.zip -DestinationPath .\data-analysis\date -Force
+```
+
+Verificarea pe fiecare an, în Git Bash: `cd data-analysis/date/raw/<an> && sha256sum -c SHA256SUMS.txt` → toate `OK`.
+Atenție la bănci: în 2020–2023 au alt format (fără cifră de afaceri); detalii în jurnalul din [`surse.md`](surse.md).
+
 ---
 
 ## 12. Board de etape
