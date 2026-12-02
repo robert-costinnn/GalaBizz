@@ -15,8 +15,6 @@ RESPECTAREA CONSTRÂNGERILOR
     `git status` pe clone-ul local a fost curat înainte și după rulare.
   - Aplicația NU a fost modificată. A fost extrasă read-only prin `git archive`
     într-un director temporar și servită de acolo.
-  - Singurul fișier scris în afara directorului temporar este acesta,
-    C:\Users\IE3\Downloads\Results.txt.
   - Artefactele de test (capturi de ecran, trace-uri, contextele erorilor) au
     fost scrise doar în %TEMP%\gb-tests\out\.
 
