@@ -9,6 +9,9 @@
 !/date/raw/2025/
 /date/raw/2025/*
 !/date/raw/2025/SHA256SUMS.txt
+!/date/raw/2024/
+/date/raw/2024/*
+!/date/raw/2024/SHA256SUMS.txt
 /date/staging/*
 !/date/staging/.gitkeep
 
