@@ -976,3 +976,19 @@ Aceste elemente trebuie confirmate cu Product / `data-analysis` înainte de a fi
 ---
 
 *Document viu — se actualizează la fiecare modificare a definirii proiectului sau a strategiei de testare.*
+
+---
+
+# GalaBizz — Echipa Marketing
+
+> Facem ca GalaBizz să fie cunoscut, înțeles și folosit: transformăm datele echipei `data-analysis` în mesaje clare pentru antreprenori, investitori și autorități locale.
+
+| Membru | Rol |
+|---|---|
+| Bors Iulia | Coordonator de proiect |
+| Dediu George Cosmin | Analist de piață și cercetare |
+| Hura Vladut Antonio | Strateg de marketing |
+| Udrea Alexandra | Responsabil comunicare și creație |
+
+- **Documentația completă a echipei:** [README-marketing.md](README-marketing.md) — misiunea, etapele M1–M7, fluxul de lucru și colaborarea cu celelalte echipe.
+- **Identitatea de brand:** [identitate-brand.md](identitate-brand.md) — logo, culori și sloganuri.
