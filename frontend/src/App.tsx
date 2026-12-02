@@ -344,7 +344,6 @@ function Comparison({ year }: { year: number }) {
     return firm ? [firm] : [];
   });
   const [search, setSearch] = useState('');
-  const [metric, setMetric] = useState<'profit' | 'revenue' | 'employees'>('profit');
   const [page, setPage] = useState(1);
   const available = useRequest(year + '/' + search + '/' + page, signal => services.companies({
     year, search, page, pageSize: 10, city: '', caen: '', minProfit: '', maxProfit: '', minRevenue: '', maxRevenue: '', sort: 'name:asc',
@@ -377,8 +376,9 @@ function Comparison({ year }: { year: number }) {
     {picked.length > 1 ? <Result result={result}>{items => {
       if (items.length < 2) return <p className="notice">Sunt necesare cel puțin două firme disponibile.</p>;
       const years = [...new Set(items.flatMap(item => item.reports.map(report => report.year)))].sort((a, b) => a - b);
-      const chartData = years.map(year => ({
-        year, ...Object.fromEntries(items.map(item => [String(item.id), item.reports.find(report => report.year === year)?.[metric] ?? null])),
+      const series = items.map(item => ({ key: String(item.id), name: item.name }));
+      const chartDataFor = (key: 'profit' | 'revenue' | 'employees') => years.map(year => ({
+        year, ...Object.fromEntries(items.map(item => [String(item.id), item.reports.find(report => report.year === year)?.[key] ?? null])),
       }));
       return <>
         <Panel icon={GitCompareArrows} title={'Comparație financiară · ' + year}><div className="scroll"><table>
@@ -394,9 +394,9 @@ function Comparison({ year }: { year: number }) {
               </div></td></tr>;
           })}</tbody></table></div>
         </Panel>
-        <Panel icon={LineChart} title="Evoluție anuală" action={<label className="inline-label"><Gauge size={15} />Indicator<select value={metric} onChange={event => setMetric(event.target.value as typeof metric)}>
-          <option value="profit">Profit net</option><option value="revenue">Cifră de afaceri</option><option value="employees">Angajați</option>
-        </select></label>}><Chart data={chartData} series={items.map(item => ({ key: String(item.id), name: item.name }))} currency={metric !== 'employees'} /></Panel>
+        <Panel icon={TrendingUp} title="Evoluție anuală · Profit net"><Chart data={chartDataFor('profit')} series={series} /></Panel>
+        <Panel icon={Wallet} title="Evoluție anuală · Cifră de afaceri"><Chart data={chartDataFor('revenue')} series={series} /></Panel>
+        <Panel icon={Users} title="Evoluție anuală · Angajați"><Chart data={chartDataFor('employees')} series={series} currency={false} /></Panel>
       </>;
     }}</Result> : <p className="notice">Selectează cel puțin două firme pentru a vedea comparația.</p>}
   </>;
