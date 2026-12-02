@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Mediu / secrete - NICIODATA pe GitHub
+.env
+.env.local
+
+# Date brute si intermediare (nu se urca; se descarca din surse.md)
+backend/data/raw/
+backend/data/staging/
+data/raw/
+data/staging/
+
+# Baza de date locala
+*.sqlite3
+*.db
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
