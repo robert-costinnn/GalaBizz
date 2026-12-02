@@ -1,6 +1,8 @@
 # build_firme_identificate_2025.awk
 # Leagă bilanțurile MF 2025 de datele de identificare ale plătitorilor (nume, județ, localitate, stare).
 #
+# Căile de mai jos sunt relative la data-analysis/.
+#
 # Intrări (în ordinea asta pe linia de comandă):
 #   1-4. date/raw/2025/web_bl_bs_sl_an2025.txt, web_instit_de_credit_an2025.txt,
 #        web_ir_an2025.txt, web_uu_an2025.txt     (separator ",", primul rând = header)

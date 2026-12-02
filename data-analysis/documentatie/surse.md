@@ -4,8 +4,10 @@
 > Regula: **o sursă oficială = adevăr**; agregatoarele comerciale = doar cross-check.
 > Status: `⬜ de verificat` · `🟡 în lucru` · `✅ link confirmat` · `❌ indisponibil`
 
+Căile din acest document sunt relative la folderul `data-analysis/` din rădăcina repo-ului.
+
 Fișierele brute se descarcă în `date/raw/<an>/`. Bilanțurile MF (`web_*_an<an>.txt`) și `SHA256SUMS.txt` se urcă în git.
-Fișierele mari (identificarea plătitorilor, ~880 MB) rămân locale (vezi `.gitignore`).
+Fișierele mari (identificarea plătitorilor, ~880 MB) rămân locale (vezi [`data-analysis/.gitignore`](../.gitignore)).
 
 ---
 
@@ -177,8 +179,9 @@ TEMPO Online: http://statistici.insse.ro:8077/tempo-online/
 ## Cum descărcăm (exemplu)
 
 ```bash
-mkdir -p date/raw/2025
-cd date/raw/2025
+# din rădăcina repo-ului
+mkdir -p data-analysis/date/raw/2025
+cd data-analysis/date/raw/2025
 curl -O <link_din_tabel>
 sha256sum *.txt > SHA256SUMS.txt
 ```
@@ -196,3 +199,5 @@ Fiecare descărcare se notează în jurnalul de mai jos: ce, când, de unde, câ
 | 02.12.2026 | decizie: unitate | sumele sunt în **RON (lei)**, nu în mii de lei (verificat pe Dacia) |
 | 02.12.2026 | decizie: CAEN | citit ca text, completat la 4 cifre; comparațiile se fac pe diviziuni (2 cifre) |
 | 02.12.2026 | set derivat în `staging/` | bilanțuri + identificare, 918.334 firme + 61 de bănci + top 50; verificat față de sursele brute (detalii în secțiunea 1) |
+| 02.12.2026 | eșantion pentru backend | `date/output/exemplu__firme_galati__2025.csv` + `.json`: 30 de firme din Galați (top 22 după profit, 4 fără nr. salariați, 4 cu cele mai mari pierderi), în formatul din contract, generate din setul derivat la cererea backend-ului (Data Integration). Sunt doar exemple de lucru până livrăm datele reale; setul complet (~918k firme) nu se pune în git. Scriptul de generare încă nu e în repo |
+| 02.12.2026 | restructurare | tot ce ține de Data Analysis s-a mutat sub `data-analysis/`, cu `.gitignore` și `.gitattributes` proprii |

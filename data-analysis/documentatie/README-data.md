@@ -1,6 +1,8 @@
 # Echipa Data Analysis — GalaBizz
 
-> Manualul intern al echipei. Pentru contextul general al proiectului vezi README-ul din rădăcină.
+> Manualul intern al echipei. Pentru contextul general al proiectului vezi [README-ul din rădăcină](../../README.md).
+> Tot ce ține de echipa noastră stă în folderul `data-analysis/`; căile din acest document sunt relative la el
+> (ex. `date/output/` = `data-analysis/date/output/` din rădăcina repo-ului).
 
 ---
 
@@ -212,6 +214,7 @@ Formatul pe care îl livrăm (orice schimbare se anunță în avans):
 ```
 
 Reguli: `snake_case`; numere ca `number`, lipsă = `null`; `cui` = cheie primară; sume în **RON**; un endpoint = un tabel normalizat; agregările se calculează o singură dată (la noi sau la ei — de stabilit).
+Backend-ul preia livrabilele din `data-analysis/date/output/` (calea din rădăcina repo-ului).
 
 ---
 
@@ -229,16 +232,64 @@ Reguli: `snake_case`; numere ca `number`, lipsă = `null`; `cui` = cheie primar�
 
 ## 11. Structura folderelor noastre
 
+Tot ce e al echipei stă sub `data-analysis/`, la fel ca `backend/` și `frontend/` pentru celelalte echipe:
+
 ```
-date/
-├── raw/          # descărcări brute, imutabile (bilanțurile MF în git, restul local)
-├── staging/      # date intermediare (git-ignored)
-└── output/       # livrabile finale: CSV + JSON (în git)
-scripts/          # colectare, curățare, indicatori
-notebooks/        # explorare, grafice
-documentatie/     # acest fișier, surse.md, dicționar de date
-raport/           # materialul scris
+data-analysis/
+├── .gitignore        # reguli doar pentru datele noastre (raw, staging, fișiere mari)
+├── .gitattributes    # LF pentru csv/json/py/awk/sh; date/raw rămâne binar
+├── date/
+│   ├── raw/          # descărcări brute, imutabile (bilanțurile MF în git, restul local)
+│   ├── staging/      # date intermediare (git-ignored)
+│   └── output/       # livrabile finale: CSV + JSON (în git)
+├── scripts/          # colectare, curățare, indicatori + requirements.txt
+├── notebooks/        # explorare, grafice
+├── documentatie/     # acest fișier, surse.md, dicționar de date
+└── raport/           # materialul scris
 ```
+
+Mediul Python se creează în rădăcina repo-ului (`.venv/` e ignorat):
+`python -m venv .venv`, apoi `.venv\Scripts\python -m pip install -r data-analysis/scripts/requirements.txt`.
+
+### Setul derivat complet (nu e în git, se primește separat)
+
+Setul cu toate cele 918.334 de firme (bilanțuri 2025 + nume, județ, localitate, stare), plus băncile,
+are ~140 MB și **nu se urcă în git**. Îl distribuie **T**, ca arhivă trimisă separat.
+
+**Cum îl obții:** cere arhiva direct lui **T**, pe grup sau în privat. Nu o lua din altă parte
+și nu o regenera singur fără să anunți, ca toată echipa să lucreze pe aceeași versiune.
+
+**Ce primești:** `mf__set_derivat__2025__v1.zip` (~55 MB). Verifică întâi că e exact arhiva trimisă de T:
+
+```powershell
+(Get-FileHash .\mf__set_derivat__2025__v1.zip -Algorithm SHA256).Hash
+```
+
+Trebuie să iasă `6805F2A9FDE5653E45F36FBC66C98CD09C1A7DB1F6FE30B7C70D30D9C2489599`.
+Dacă iese altceva, nu o folosi și cere-o din nou.
+
+**Unde o pui după ce o primești:** dezarhiveaz-o în `data-analysis/date/staging/` (folderul e ignorat de git).
+Fișierele sunt direct în rădăcina arhivei, fără subfolder:
+
+```powershell
+Expand-Archive .\mf__set_derivat__2025__v1.zip -DestinationPath .\data-analysis\date\staging
+```
+
+Trebuie să obții exact fișierele:
+
+```
+data-analysis/date/staging/
+├── mf__firme_identificate__2025__v1_parte1.csv
+├── mf__firme_identificate__2025__v1_parte2.csv
+├── mf__firme_identificate__2025__v1_parte3.csv
+├── mf__firme_identificate__2025__v1_parte4.csv
+├── mf__banci_identificate__2025__v1.csv
+└── mf__top50_profit__2025__v1.csv
+```
+
+Verifică versiunea: `v1` din numele fișierelor trebuie să fie aceeași pentru toți. Când T trimite o versiune nouă,
+o anunță pe grup, iar fișierele vechi se șterg din `staging/` înainte de dezarhivare.
+Conținutul coloanelor și verificările făcute: [`surse.md`](surse.md), secțiunea 1, „Set derivat”.
 
 ---
 

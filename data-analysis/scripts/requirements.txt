@@ -1,0 +1,5 @@
+# Dependențe pentru scripturile echipei Data Analysis
+# Instalare (din rădăcina repo-ului):
+#   python -m venv .venv
+#   .venv\Scripts\python -m pip install -r data-analysis/scripts/requirements.txt
+pandas>=2.2.3

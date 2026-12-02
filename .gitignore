@@ -1,31 +1,4 @@
-# ===== Date =====
-# Bilanturile brute MF 2025 SE urca (sursa de adevar, ~38 MB comprimat); restul din raw/ NU
-# (ex. date_identificare_platitori, ~880 MB, peste limita GitHub de 100 MB/fisier).
-# Datele intermediare NU se urca. Livrabilele finale din date/output/ SE urca.
-date/raw/*
-!date/raw/.gitkeep
-!date/raw/2025/
-date/raw/2025/*
-!date/raw/2025/web_*_an2025.txt
-!date/raw/2025/SHA256SUMS.txt
-date/staging/*
-!date/staging/.gitkeep
-
-# Fisiere mari accidentale
-*.zip
-*.7z
-*.rar
-*.gz
-*.bz2
-*.xml
-*.xlsx
-*.sqlite
-*.db
-*.parquet
-
-# Exceptii: exporturi mici pentru API
-!date/output/*.csv
-!date/output/*.json
+# Reguli comune pentru tot repo-ul. Regulile pentru date sunt în data-analysis/.gitignore.
 
 # ===== Python =====
 __pycache__/
@@ -39,10 +12,8 @@ env/
 .mypy_cache/
 .ruff_cache/
 *.egg-info/
-dist/
-build/
 
-# ===== Node (in caz ca apar utilitare) =====
+# ===== Node =====
 node_modules/
 npm-debug.log*
 yarn-error.log*
