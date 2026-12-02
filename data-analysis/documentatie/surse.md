@@ -108,8 +108,8 @@ Set: https://data.gov.ro/dataset/date_de_identificare_platitori_actualizate_iuni
 - Cheie de legătură cu bilanțurile: `COD_FISCAL` = `CUI`
 - Coloane utile: `DENUMIRE`, `JUDET`, `LOCALITATE`, `STARE`
 
-- [ ] Descărcat și verificat separatorul pe primele 5 linii
-- [ ] Verificat dacă `STARE` are valori consistente
+- [x] Descărcat și verificat separatorul pe primele 5 linii
+- [x] Verificat `STARE`: 9 valori (cele mai multe `INREGISTRAT`), gol la cele 10.259 de firme fără identificare
 
 ---
 
@@ -206,3 +206,4 @@ Fiecare descărcare se notează în jurnalul de mai jos: ce, când, de unde, câ
 | 02.12.2026 | propunere către backend: import | backend-ul are un ETL MF propriu (`backend-etl`). Am propus ca el să fie singurul import în DB, iar noi să-l validăm față de setul derivat (ETL-ul ia un singur fișier `--bilant` și a fost rulat doar pe `bl_bs_sl`) și să livrăm `indicator_local` + datele INS. În așteptarea răspunsului |
 | 02.12.2026 | contract de date (README-data.md §9) | exemplu real (Arcada, 2025) în loc de zerouri; câmpuri noi propuse: `caen_diviziune`, `domeniu`, `stare_sursa`, `sursa_bilant`; vocabularul `stare` aliniat cu ETL-ul backend |
 | 02.12.2026 | cifre verificate pe toate fișierele (`uu + bl_bs_sl + ir`) | CAEN cu 3 cifre: 28.528 (24.131 în `uu`); cifră de afaceri negativă: 403 firme (373 în `uu`, 30 în `bl_bs_sl`); `3515` (doar Rev.3): 110 firme |
+| 02.12.2026 | Curățare E2 (A) | din `mf__date__2025__v1.zip`, SHA-256 verificat; detalii în [raport_acoperire.md](raport_acoperire.md) |
