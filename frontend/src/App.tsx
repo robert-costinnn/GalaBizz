@@ -1,7 +1,7 @@
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useId, useState, type ReactNode } from 'react';
 import { Link, NavLink, Route, Routes, useParams, useSearchParams } from 'react-router-dom';
-import { Activity, Building2, ChartNoAxesCombined, CircleHelp, GitCompareArrows, LayoutDashboard, Layers3, Menu, Search, Trophy, TrendingUp, Wallet, X } from 'lucide-react';
-import { CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
+import { Activity, Building2, ChartNoAxesCombined, CircleHelp, GitCompareArrows, LayoutDashboard, Layers3, Menu, Moon, Search, Sun, Trophy, TrendingUp, Wallet, X } from 'lucide-react';
+import { Area, Bar, CartesianGrid, ComposedChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 import axios from 'axios';
 import { services, useMocks, type CompanyQuery, type CompanyRow, type Metric } from './api';
 
@@ -68,22 +68,32 @@ function Panel({ title, action, children }: { title: string; action?: ReactNode;
 }
 
 type Series = { key: string; name: string };
-const colors = ['#197b69', '#3879cf', '#a76231', '#8559bb', '#c34b72'];
-function Chart({ data, series, currency = true }: {
+const colors = ['var(--series-primary)', 'var(--series-secondary)', '#bd763b', '#a3619e', '#e06086'];
+function Chart({ data, series, currency = true, columns = false }: {
   data: { year: number }[];
   series: Series[];
   currency?: boolean;
+  columns?: boolean;
 }) {
-  return <div className="chart" role="img" aria-label={series.map(item => item.name).join(', ') + ' în funcție de an'}>
+  const gradient = useId();
+  return <div className="chart" role="group" aria-label={series.map(item => item.name).join(', ') + ' în funcție de an'}>
     <ResponsiveContainer width="100%" height="100%">
-      <LineChart data={data} margin={{ left: 0, right: 12, top: 12, bottom: 4 }}>
-        <CartesianGrid vertical={false} stroke="#e9eef4" />
-        <XAxis dataKey="year" tickLine={false} axisLine={false} />
+      <ComposedChart data={data} margin={{ left: 0, right: 16, top: 14, bottom: 4 }} barCategoryGap="28%">
+        <defs>{series.map((item, index) => <linearGradient key={item.key} id={gradient + index} x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0%" stopColor={colors[index % colors.length]} stopOpacity={0.36} />
+          <stop offset="100%" stopColor={colors[index % colors.length]} stopOpacity={0.025} />
+        </linearGradient>)}</defs>
+        <CartesianGrid vertical={false} stroke="var(--edge)" strokeDasharray="4 5" />
+        <XAxis dataKey="year" tickMargin={10} tickLine={false} axisLine={false} />
         <YAxis width={63} tickFormatter={value => compact.format(value)} tickLine={false} axisLine={false} />
-        <Tooltip formatter={value => value == null ? 'Indisponibil' : currency ? formatMoney(Number(value)) : formatInt(Number(value))} />
-        {series.map((item, index) => <Line key={item.key} name={item.name} dataKey={item.key} type="monotone"
-          stroke={colors[index % colors.length]} strokeWidth={3} dot={{ r: 4 }} />)}
-      </LineChart>
+        <Tooltip cursor={columns ? { fill: "var(--surface)", opacity: .65 } : { stroke: "var(--muted)", strokeDasharray: "4 5" }} contentStyle={{ background: "var(--panel)", borderColor: "var(--edge)", borderRadius: 10 }} labelStyle={{ color: "var(--muted)" }} formatter={value => value == null ? 'Indisponibil' : currency ? formatMoney(Number(value)) : formatInt(Number(value))} />
+        {series.map((item, index) => columns
+          ? <Bar key={item.key} name={item.name} dataKey={item.key} fill={colors[index % colors.length]}
+              radius={[5, 5, 0, 0]} maxBarSize={40} />
+          : <Area key={item.key} name={item.name} dataKey={item.key} type="monotone"
+              stroke={colors[index % colors.length]} fill={`url(#${gradient + index})`} strokeWidth={2.5}
+              dot={data.length === 1} activeDot={{ r: 5, stroke: 'var(--panel)', strokeWidth: 2 }} />)}
+      </ComposedChart>
     </ResponsiveContainer>
     <div className="legend">{series.map((item, index) => <span key={item.key}>
       <i style={{ background: colors[index % colors.length] }} />{item.name}
@@ -105,6 +115,8 @@ function CompanyTable({ items }: { items: CompanyRow[] }) {
 }
 
 function Dashboard({ year }: { year: number }) {
+  const [period, setPeriod] = useState<'all' | 'recent'>('all');
+  const [metric, setMetric] = useState<'profit' | 'revenue'>('revenue');
   const result = useRequest('dashboard/' + year, signal => services.statistics(year, signal));
   return <>
     <Heading eyebrow="MEDIUL DE AFACERI LOCAL" title="Privire de ansamblu" description={'Indicatori financiari pentru firmele din municipiul și județul Galați · ' + year} />
@@ -121,14 +133,27 @@ function Dashboard({ year }: { year: number }) {
         </article>)}
       </div>
       <div className="dashboard-grid">
-        <Panel title="Evoluția financiară"><Chart data={data.history} series={[{ key: 'profit', name: 'Profit net' }, { key: 'revenue', name: 'Cifră de afaceri' }]} /></Panel>
-        <Panel title="Firme pe domenii" action={<Link to="/domains">Vezi domeniile</Link>}>
-          <div className="bars">{data.domains.map(domain => <div key={domain.caen} className="bar-row">
-            <div><span>{domain.name}</span><strong>{domain.count}</strong></div>
-            <progress value={domain.count} max={Math.max(1, ...data.domains.map(item => item.count))} aria-label={domain.name} />
-          </div>)}</div>
+        <Panel title="Evoluția financiară" action={<div className="chart-period" role="group" aria-label="Perioada graficului">
+          <button type="button" aria-pressed={period === 'recent'} onClick={() => setPeriod('recent')}>Ultimii 2 ani</button>
+          <button type="button" aria-pressed={period === 'all'} onClick={() => setPeriod('all')}>Toți anii</button>
+        </div>}>
+          <div className="chart-summary"><label>Indicator
+            <select value={metric} onChange={event => setMetric(event.target.value as typeof metric)}>
+              <option value="revenue">Cifră de afaceri</option><option value="profit">Profit net</option>
+            </select>
+          </label><strong>{formatMoney(data[metric])}</strong></div>
+          <Chart data={period === 'all' ? data.history : data.history.slice(-2)} series={[{ key: metric, name: metricLabels[metric] }]} />
+        </Panel>
+        <Panel title="Performanță anuală">
+          <Chart data={data.history} columns series={[{ key: 'revenue', name: 'Cifră de afaceri' }, { key: 'profit', name: 'Profit net' }]} />
         </Panel>
       </div>
+      <Panel title="Firme pe domenii" action={<Link to="/domains">Vezi domeniile</Link>}>
+        <div className="bars sector-bars">{data.domains.map(domain => <div key={domain.caen} className="bar-row">
+          <div><span>{domain.name}</span><strong>{domain.count}</strong></div>
+          <progress value={domain.count} max={Math.max(1, ...data.domains.map(item => item.count))} aria-label={domain.name} />
+        </div>)}</div>
+      </Panel>
       <div className="two-grid">
         <Panel title="Top 5 după profit net" action={<Link to="/rankings">Vezi clasamentele</Link>}><RankingList items={data.topProfit} /></Panel>
         <Panel title="Top 5 după cifra de afaceri"><RankingList items={data.topRevenue} /></Panel>
@@ -336,11 +361,19 @@ function Comparison({ year }: { year: number }) {
 function Shell({ options }: { options: Options }) {
   const [params, setParams] = useSearchParams();
   const [mobile, setMobile] = useState(false);
+  const [dark, setDark] = useState(() => {
+    const saved = localStorage.getItem('galabizz-theme');
+    return saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+  });
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  }, [dark]);
   const requestedYear = Number(params.get('year'));
   const [preferredYear, setPreferredYear] = useState(options.years[0]);
   const year = options.years.includes(requestedYear) ? requestedYear : preferredYear;
 
-  return <div className="shell">
+  return <div className="shell" data-theme={dark ? "dark" : "light"}>
     {mobile && <button className="scrim" onClick={() => setMobile(false)} aria-label="Închide meniul" />}
     <aside className={mobile ? 'sidebar open' : 'sidebar'}>
       <Link to="/" className="brand" onClick={() => setMobile(false)}><span><ChartNoAxesCombined size={22} /></span>GalaBizz</Link>
@@ -352,6 +385,12 @@ function Shell({ options }: { options: Options }) {
         <button className="mobile-toggle" onClick={() => setMobile(!mobile)} aria-label={mobile ? 'Închide meniul' : 'Deschide meniul'} aria-expanded={mobile}>{mobile ? <X size={21} /> : <Menu size={21} />}</button>
         <Link className="search-link" aria-label="Caută o firmă" to="/companies"><Search size={18} /><span>Caută o firmă</span></Link>
         {useMocks && <span className="demo">Date demonstrative</span>}
+        <button type="button" className="theme-toggle" aria-label="Temă întunecată" aria-pressed={dark}
+          title={dark ? 'Activează tema luminoasă' : 'Activează tema întunecată'}
+          onClick={() => {
+            localStorage.setItem('galabizz-theme', dark ? 'light' : 'dark');
+            setDark(!dark);
+          }}>{dark ? <Sun size={18} /> : <Moon size={18} />}</button>
         <label className="year"><span>An financiar</span><select aria-label="An financiar" value={year} onChange={event => {
           const value = Number(event.target.value);
           setPreferredYear(value);
