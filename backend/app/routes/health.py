@@ -1,11 +1,15 @@
-"""Rute de verificare a stării aplicației."""
+"""Rute de verificare a starii aplicatiei (owner: Membrul 2)."""
+
+from __future__ import annotations
 
 from fastapi import APIRouter
 
-router = APIRouter(tags=["health"])
+from app.config import settings
+
+router = APIRouter(tags=["meta"])
 
 
 @router.get("/health")
 def health() -> dict[str, str]:
-    """Verifică dacă serviciul API răspunde."""
-    return {"status": "ok"}
+    """Health check pentru Docker / CI / Render."""
+    return {"status": "ok", "env": settings.app_env}

@@ -1,39 +1,30 @@
-"""Punctul de intrare al aplicației GalaBizz API."""
+"""Punct de intrare API (owner: Membrul 2).
 
-import os
+Routerele sunt definite in `app/routes/` si incluse aici.
+"""
 
-from dotenv import load_dotenv
+from __future__ import annotations
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+from app.config import settings
 from app.routes.health import router as health_router
+from app.utils.logging import setup_logging
 
-load_dotenv()
-
-DEFAULT_CORS_ORIGINS = ["http://localhost:3000", "http://localhost:5173"]
-
-
-def get_cors_origins() -> list[str]:
-    """Citește originile permise din CORS_ORIGINS, cu valori implicite locale."""
-    raw_origins = os.getenv("CORS_ORIGINS", "")
-    origins = [origin.strip() for origin in raw_origins.split(",") if origin.strip()]
-    return origins or list(DEFAULT_CORS_ORIGINS)
-
+setup_logging(settings.log_level)
 
 app = FastAPI(
-    title="GalaBizz API",
-    description=(
-        "API REST pentru platforma GalaBizz – analiza celor mai profitabile "
-        "firme din județul Galați."
-    ),
+    title=settings.app_name,
     version="0.1.0",
+    description="API pentru analiza firmelor din Galati (GalaBizz).",
 )
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=get_cors_origins(),
+    allow_origins=[origin.strip() for origin in settings.cors_origins.split(",") if origin.strip()],
     allow_credentials=True,
-    allow_methods=["*"],
+    allow_methods=["GET"],
     allow_headers=["*"],
 )
 
