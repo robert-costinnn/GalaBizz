@@ -89,28 +89,24 @@ Persona sunt **fictive**, construite pe baza segmentelor. Se ajustează după re
 
 ---
 
-## 4. Chestionar (de pus în Google Forms)
+## 4. Chestionar
 
-**Titlu:** *Cum iei decizii despre afaceri în Galați?*
-**Introducere:** Chestionarul este anonim și durează aproximativ 3 minute. Răspunsurile sunt folosite doar pentru un proiect de master la FEEA Galați.
+Chestionarul M1 este publicat în Google Forms.
 
-| # | Întrebare | Tip răspuns | Ce verifică |
-|---|---|---|---|
-| 1 | Care dintre următoarele te descrie cel mai bine? (antreprenor / vreau să deschid o afacere / student / angajat / consultant sau contabil / lucrez în administrația publică / altceva) | o singură alegere | segmentul respondentului |
-| 2 | Ai deschis sau te-ai gândit să deschizi o afacere în județul Galați? | da, am deschis / mă gândesc / nu | mărimea segmentului S1 |
-| 3 | Cât de ușor ți se pare să afli ce domenii de afaceri lipsesc sau sunt slab reprezentate în Galați? | scală 1–5 | dacă problema există (ipoteza H1) |
-| 4 | De unde te informezi acum despre firmele și piața din Galați? | alegere multiplă (Google, site-uri cu date despre firme, rețele sociale, presă, prieteni, Camera de Comerț, altceva) | concurența indirectă și canalele |
-| 5 | Ai folosit vreun site cu date despre firme (de ex. ListaFirme, Termene.ro, RisCo)? | da, des / da, rar / nu | familiaritatea cu concurența (legătură cu M2) |
-| 6 | Ce informații ți-ar fi cele mai utile? | alegere multiplă, maxim 3 (domenii care lipsesc, cele mai profitabile firme, evoluția pe ani, comparație între firme, comparație cu alte orașe, forța de muncă locală) | funcționalitățile prioritare (H2) |
-| 7 | Cât de mult ai avea încredere într-o platformă care folosește doar date publice oficiale (ANAF, data.gov.ro)? | scală 1–5 | importanța surselor oficiale (H3) |
-| 8 | Pe ce rețea socială urmărești conținut despre afaceri sau economie? | alegere multiplă (LinkedIn, Facebook, Instagram, TikTok, YouTube, niciuna) | canalele pentru M5 (H4) |
-| 9 | Ai fi dispus să plătești pentru informații mai detaliate? | nu, doar gratuit / da, o sumă mică lunar / da, dacă îmi aduce un câștig clar | modelul de acces (H5) |
-| 10 | Ce afacere crezi că lipsește din Galați? | răspuns liber, opțional | idei pentru conținut și validare față de datele `data-analysis` |
+**🔗 Link pentru respondenți: https://forms.gle/r4pPRHdtKhXQtZCr7**
 
-**Date demografice (opțional, la final):** grupa de vârstă; localitatea (Galați municipiu / județ / alt județ).
+Întrebările complete, setările formularului, planul de distribuire și felul în care folosim rezultatele sunt în **[`chestionar-public-tinta.md`](chestionar-public-tinta.md)**.
 
-**Număr țintă de răspunsuri:** _de stabilit în echipă_.
-**Distribuire:** grupurile FEEA, LinkedIn-ul membrilor echipei, grupuri locale de antreprenori.
+Pe scurt: 14 întrebări, aproximativ 4 minute, anonim.
+
+| Secțiune | Întrebări | Ce verifică |
+|---|---|---|
+| 1. Despre tine | 1–3 (ocupație, vârstă, localitate) | segmentul respondentului (S1–S5) |
+| 2. Afaceri și oportunități | 4–8 (intenția de a deschide o afacere, domeniile care lipsesc, informațiile utile, sursele actuale, cât de greu se găsesc datele) | mărimea segmentului S1, problema pe care o rezolvă GalaBizz |
+| 3. Despre GalaBizz | 9–11 (utilitate, funcția principală, canalele preferate) | funcționalitățile prioritare și canalele pentru M5 |
+| 4. Brand | 12–14 (logo, slogan, sugestii) | alegerile pentru identitatea de brand (M4) |
+
+Numerele întrebărilor din secțiunile 5 și 6 se referă la acest chestionar.
 
 ---
 
@@ -118,19 +114,19 @@ Persona sunt **fictive**, construite pe baza segmentelor. Se ajustează după re
 
 | # | Ipoteză | Întrebarea care o verifică | Rezultat |
 |---|---|---|---|
-| H1 | Antreprenorii și viitorii antreprenori din Galați nu au o sursă clară despre domeniile care lipsesc din oraș. | 3, 4 | _de completat_ |
-| H2 | „Domeniile care lipsesc” e informația cea mai căutată, înaintea clasamentului firmelor. | 6 | _de completat_ |
-| H3 | Folosirea exclusivă a datelor publice oficiale crește încrederea în platformă. | 7 | _de completat_ |
-| H4 | LinkedIn e canalul principal pentru antreprenori, iar Instagram/TikTok pentru studenți. | 1, 8 | _de completat_ |
-| H5 | Utilizatorii se așteaptă ca informațiile de bază să fie gratuite. | 9 | _de completat_ |
+| H1 | Antreprenorii și viitorii antreprenori din Galați nu au o sursă clară despre domeniile care lipsesc din oraș. | 7, 8 | _de completat_ |
+| H2 | „Domeniile care lipsesc” e informația cea mai căutată, înaintea clasamentului firmelor. | 6, 10 | _de completat_ |
+| H3 | Folosirea exclusivă a datelor publice oficiale crește încrederea în platformă. | _neacoperită de chestionar — de decis în echipă_ | _de completat_ |
+| H4 | LinkedIn e canalul principal pentru antreprenori, iar Instagram/TikTok pentru studenți. | 1, 11 | _de completat_ |
+| H5 | Utilizatorii se așteaptă ca informațiile de bază să fie gratuite. | _neacoperită de chestionar — de decis în echipă_ | _de completat_ |
 
 ---
 
 ## 6. Ce predăm mai departe
 
 - **Către M3 (strategie):** segmentul principal și cel secundar, nevoile și mesajele din persona, rezultatele ipotezelor.
-- **Către M5 (social media):** canalele preferate pe segmente (întrebarea 8).
-- **Către `data-analysis`:** ideile de la întrebarea 10, ca să fie comparate cu domeniile subreprezentate din analiza lor.
+- **Către M5 (social media):** canalele preferate pe segmente (întrebarea 11).
+- **Către `data-analysis`:** domeniile pe care oamenii le cred lipsă (întrebarea 5) și sugestiile (întrebarea 14), ca să fie comparate cu domeniile subreprezentate din analiza lor.
 
 ---
 
