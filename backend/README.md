@@ -43,16 +43,18 @@ Echipa Backend este responsabilă de gestionarea datelor, dezvoltarea logicii ap
 - Implementarea comparațiilor între firme.
 - Colaborarea cu echipa Data Analysis pentru stabilirea metodologiei de calcul.
 
-### Dan Elena – Data Integration & ETL Developer
+### Dan Elena – Data Integration Developer
 
 **Branch:** `backend-etl`
 
-- Preluarea datelor furnizate de echipa Data Analysis.
-- Importul datelor în baza de date.
-- Validarea și standardizarea datelor.
-- Identificarea duplicatelor și inconsistențelor.
-- Automatizarea proceselor de import și actualizare.
-- Verificarea calității datelor importate.
+- Comunicarea cu echipa Data Analysis.
+- Preluarea datelor finale, deja curățate și prelucrate.
+- Adaptarea formatului datelor la structura bazei de date PostgreSQL.
+- Dezvoltarea mecanismului de import în baza de date.
+- Automatizarea importului și actualizării datelor.
+- Verificarea compatibilității datelor cu structura bazei de date.
+- Gestionarea erorilor apărute în timpul importului.
+- Testarea și documentarea procesului de integrare.
 
 ### Chiracu Andrei – QA, Security & DevOps Developer
 
@@ -147,7 +149,7 @@ Aceste reguli reprezintă convențiile interne ale echipei. Configurarea protec�
 
 ## 6. Fluxul de funcționare
 
-Data Analysis → Data Integration & ETL → Database → Business Logic → REST API → Frontend
+Data Analysis → Data Integration → Database → Business Logic → REST API → Frontend
 
 Componenta QA, Security & DevOps asigură verificarea și susținerea întregului flux de dezvoltare.
 
