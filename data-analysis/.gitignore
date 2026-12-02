@@ -12,6 +12,18 @@
 !/date/raw/2024/
 /date/raw/2024/*
 !/date/raw/2024/SHA256SUMS.txt
+!/date/raw/2020/
+/date/raw/2020/*
+!/date/raw/2020/SHA256SUMS.txt
+!/date/raw/2021/
+/date/raw/2021/*
+!/date/raw/2021/SHA256SUMS.txt
+!/date/raw/2022/
+/date/raw/2022/*
+!/date/raw/2022/SHA256SUMS.txt
+!/date/raw/2023/
+/date/raw/2023/*
+!/date/raw/2023/SHA256SUMS.txt
 /date/staging/*
 !/date/staging/.gitkeep
 
