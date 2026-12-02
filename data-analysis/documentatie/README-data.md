@@ -183,38 +183,81 @@ flowchart LR
 
 ## 9. Contract de date cu backend
 
-Formatul pe care îl livrăm (orice schimbare se anunță în avans):
+Formatul pe care îl livrăm (orice schimbare se anunță în avans). Backend-ul îl preia în `docs/mapare-date.md`
+(rândurile R1–R19 de acolo corespund câmpurilor de mai jos), iar ETL-ul lor (`backend/app/etl/`) produce aceleași coloane.
+
+> **Stare (02.12.2026):** am propus backend-ului ca ETL-ul lor să fie singurul import al firmelor în DB, iar noi să-l validăm
+> față de setul nostru derivat și să livrăm `indicator_local` + datele INS. Așteptăm răspunsul.
+> Câmpurile marcate cu *nou* sunt propuse în aceeași discuție.
+
+### Blocul `firma` (o firmă, un an fiscal)
+
+Exemplu real, din eșantionul `date/output/exemplu__firme_galati__2025.json` (verificabil în `web_bl_bs_sl_an2025.txt`):
 
 ```json
 {
-  "firma": {
-    "cui": 12345678,
-    "denumire": "EXEMPLU S.A.",
-    "cod_caen": "2410",
-    "caen_descriere": "Producția de metale feroase",
-    "judet": "Galați",
-    "localitate": "Galați",
-    "an_fiscal": 2024,
-    "cifra_afaceri": 0,
-    "profit_net": 0,
-    "marja_net": 0.0,
-    "nr_salariati": 0,
-    "profit_per_angajat": 0.0,
-    "stare": "activa"
-  },
-  "indicator_local": {
-    "localitate": "Galați",
-    "cod_caen": "2410",
-    "firme_la_1000_locuitori": 0.0,
-    "benchmark": 0.0,
-    "gap": 0.0,
-    "scor_oportunitate": 0.0
-  }
+  "cui": 5437520,
+  "denumire": "ARCADA COMPANY SA",
+  "cod_caen": "4213",
+  "caen_diviziune": "42",
+  "caen_descriere": null,
+  "domeniu": "Construcții",
+  "judet": "Galați",
+  "localitate": "Galați",
+  "an_fiscal": 2025,
+  "cifra_afaceri": 1666252241,
+  "profit_net": 516350371,
+  "marja_net": 0.3099,
+  "nr_salariati": 976,
+  "profit_per_angajat": 529047.51,
+  "stare": "activa",
+  "stare_sursa": "INREGISTRAT",
+  "sursa_bilant": "bl_bs_sl"
 }
 ```
 
-Reguli: `snake_case`; numere ca `number`, lipsă = `null`; `cui` = cheie primară; sume în **RON**; un endpoint = un tabel normalizat; agregările se calculează o singură dată (la noi sau la ei — de stabilit).
-Backend-ul preia livrabilele din `data-analysis/date/output/` (calea din rădăcina repo-ului).
+| Câmp | Tip | Sursă | Reguli |
+|---|---|---|---|
+| `cui` | int | `CUI` | cheie primară; fără `RO`; validat cu cifra de control |
+| `denumire` | text | identificare MF | diacriticele cu sedilă din sursă (`Ţ`) se convertesc la virgulă (`Ț`); `null` dacă CUI-ul lipsește din identificare |
+| `cod_caen` | text(4) | `CAEN` | citit ca text, completat la 4 cifre (`111` → `0111`); Rev.2 și Rev.3 amestecate |
+| `caen_diviziune` *nou* | text(2) | derivat | primele 2 cifre din `cod_caen`; **nivelul sigur pentru comparații** și pentru `sector` în interfață |
+| `caen_descriere` | text | nomenclator CAEN | `null` până avem nomenclatorul (E2) |
+| `domeniu` *nou* | text | derivat | secțiunea CAEN A–U, din diviziune (mapare în ETL-ul backend) |
+| `judet`, `localitate` | text | identificare MF | normalizate la nomenclatorul INS |
+| `an_fiscal` | int | parametru | anul exercițiului financiar (bilanțurile 2025 → `2025`) |
+| `cifra_afaceri` | int | `I13` | RON; poate fi negativă (403 firme în 2025) |
+| `profit_net` | int | `I18 − I19` | RON; negativ = pierdere |
+| `marja_net` | number | derivat | `profit_net / cifra_afaceri`, fracție cu 4 zecimale (`0.3099` = 30,99%); `null` dacă `cifra_afaceri ≤ 0` |
+| `nr_salariati` | int | `I20` | `null` dacă lipsește |
+| `profit_per_angajat` | number | derivat | `profit_net / nr_salariati`, 2 zecimale; `null` dacă `nr_salariati` e `0` sau `null` |
+| `stare` | enum | derivat | `activa / radiata / suspendata / insolventa / faliment / necunoscut` (vocabularul ETL-ului backend) |
+| `stare_sursa` *nou* | text | identificare MF | valoarea brută (ex. `INREGISTRAT`), păstrată pentru trasabilitate |
+| `sursa_bilant` *nou* | text | fișier | `uu`, `bl_bs_sl` sau `ir`: fișierul MF din care vine rândul |
+
+Băncile (`web_instit_de_credit`) au alt format (rezultat în `I22`, CA în `I23`) și nu intră în acest bloc; propunem un top separat.
+
+### Blocul `indicator_local` (o localitate × un domeniu)
+
+| Câmp | Tip | Reguli |
+|---|---|---|
+| `localitate` | text | Galați + orașele benchmark (§5) |
+| `cod_caen` | text | nivelul (diviziune sau clasă) îl stabilește F odată cu formula scorului (D3 în `DIRECTIE.md` al backend-ului); recomandarea e diviziunea |
+| `firme_la_1000_locuitori` | number | densitatea din §7 |
+| `benchmark` | number | densitatea de referință (media orașelor benchmark) |
+| `gap` | number | `benchmark − firme_la_1000_locuitori` |
+| `scor_oportunitate` | number | formula din §7, normalizată |
+
+Îl calculăm noi și îl livrăm ca fișier; backend-ul îl încarcă într-un tabel separat, fără să-l recalculeze.
+
+### Reguli comune
+
+- `snake_case`; numere ca `number`; **lipsă = `null`, niciodată `0`**; sume în **RON** (lei, nu mii de lei; verificat pe Dacia, CUI 160796).
+- Conversia în camelCase pentru frontend o face backend-ul, o singură dată, în `app/schemas/` (cu `alias_generator` din Pydantic).
+- Topuri și statistici: doar firme active, cu `cifra_afaceri > 0`. Firmele cu marjă > 100% (venituri din dividende) se marchează, nu se șterg.
+- Un endpoint = un tabel normalizat; fiecare agregare se calculează într-un singur loc.
+
+Livrabilele noastre stau în `data-analysis/date/output/` (calea din rădăcina repo-ului).
 
 ---
 
@@ -306,16 +349,19 @@ Conținutul coloanelor și verificările făcute: [`surse.md`](surse.md), secți
 
 ## 12. Board de etape
 
-| Etapa | Ce facem | Owner | Status |
-|---|---|---|---|
-| E1 | Validare surse, descărcare eșantion, definire schemă | **T** | 🟡 (linkuri confirmate de A) |
-| E2 | Curățare + normalizare CUI/CAEN/localitate | **A** | ⬜ |
-| E3 | Indicatori profitabilitate + topuri | **T** | ⬜ |
-| E4 | Date INS + profil forță de muncă Galați | **E** | ⬜ |
-| E5 | Gap analysis + benchmark orașe + scor oportunitate | **F** | ⬜ |
-| E6 | Grafice, text raport, dicționar de date, predare backend/QA | **R** | ⬜ |
+| Etapa | Ce facem | Owner | Livrează | Termen | Status |
+|---|---|---|---|---|---|
+| E1 | Validare surse, descărcare, set derivat, definire schemă | **T** | `date/raw/2025/SHA256SUMS.txt`, `surse.md` §1, eșantionul `date/output/exemplu__firme_galati__2025.*`, arhiva `mf__date__2025__v1.zip` | de stabilit | 🟡 date, set derivat și eșantion gata; rămâne validarea ETL-ului backend pe toate fișierele |
+| E2 | Curățare + normalizare CUI/CAEN/localitate | **A** | raport de acoperire 2025; nomenclatoarele CAEN (Rev.2, Rev.3) și de localități | de stabilit | ⬜ |
+| E3 | Indicatori profitabilitate + topuri | **T** | `date/output/mf__top_profit__2025__v1.csv`, `mf__agregat_diviziuni__2025__v1.csv` | de stabilit | ⬜ |
+| E4 | Date INS + profil forță de muncă Galați | **E** | `date/output/ins__forta_munca__2025__v1.csv`, populația pe municipii | de stabilit | ⬜ |
+| E5 | Gap analysis + benchmark orașe + scor oportunitate | **F** | `date/output/indicator_local__2025__v1.csv` + `.json` (blocul din §9) | de stabilit | ⬜ |
+| E6 | Grafice, text raport, dicționar de date, predare backend/QA | **R** | `documentatie/dictionar-date.md`, `raport/` | de stabilit | ⬜ |
 
 Legendă: ⬜ de început · 🟡 în lucru · ✅ gata · ⛔ blocat
+
+Coloana „Livrează” spune fișierul exact pe care îl așteaptă cei care depind de etapă. Numele propuse urmează convenția din §10;
+owner-ul etapei le poate schimba, dar anunță. Termenele se stabilesc în echipă.
 
 **Dependențe:** E3 are nevoie de E1 → E2 are nevoie de E1 → E5 are nevoie de E2 + E4 → E6 are nevoie de E3 + E5.
 Paralel posibil din start: **E1 (T)** și **E4 (E)** — nu depind una de alta.
