@@ -35,3 +35,5 @@ uvicorn app.main:app --reload
 | GET | `/api/events` | listă evenimente gală |
 | POST | `/api/events` | creează eveniment |
 | GET | `/api/events/{id}` | detalii eveniment |
+
+m-am conectat
