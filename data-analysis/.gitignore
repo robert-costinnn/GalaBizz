@@ -1,14 +1,13 @@
 # Reguli doar pentru folderul echipei Data Analysis (căile sunt relative la data-analysis/).
 
 # ===== Date =====
-# Bilanturile brute MF SE urca (sursa de adevar, ~38 MB comprimat pentru 2025); restul din raw/ NU
-# (ex. date_identificare_platitori, ~880 MB, peste limita GitHub de 100 MB/fisier).
-# Datele intermediare NU se urca. Livrabilele finale din date/output/ SE urca.
+# Datele brute si intermediare NU se urca: se distribuie in arhiva mf__date__<an>__v<n>.zip (vezi README-data.md).
+# In git ramane doar SHA256SUMS.txt, ca fiecare sa poata verifica fisierele brute primite.
+# Livrabilele finale din date/output/ SE urca.
 /date/raw/*
 !/date/raw/.gitkeep
 !/date/raw/2025/
 /date/raw/2025/*
-!/date/raw/2025/web_*_an2025.txt
 !/date/raw/2025/SHA256SUMS.txt
 /date/staging/*
 !/date/staging/.gitkeep

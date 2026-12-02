@@ -6,8 +6,9 @@
 
 Căile din acest document sunt relative la folderul `data-analysis/` din rădăcina repo-ului.
 
-Fișierele brute se descarcă în `date/raw/<an>/`. Bilanțurile MF (`web_*_an<an>.txt`) și `SHA256SUMS.txt` se urcă în git.
-Fișierele mari (identificarea plătitorilor, ~880 MB) rămân locale (vezi [`data-analysis/.gitignore`](../.gitignore)).
+Fișierele brute se descarcă în `date/raw/<an>/` și **nu se urcă în git**: T le distribuie în arhiva `mf__date__<an>__v<n>.zip`
+(vezi [README-data.md](README-data.md), secțiunea 11, „Datele locale”). În git rămâne doar `SHA256SUMS.txt`, pentru verificare
+(vezi [`data-analysis/.gitignore`](../.gitignore)).
 
 ---
 
@@ -201,3 +202,4 @@ Fiecare descărcare se notează în jurnalul de mai jos: ce, când, de unde, câ
 | 02.12.2026 | set derivat în `staging/` | bilanțuri + identificare, 918.334 firme + 61 de bănci + top 50; verificat față de sursele brute (detalii în secțiunea 1) |
 | 02.12.2026 | eșantion pentru backend | `date/output/exemplu__firme_galati__2025.csv` + `.json`: 30 de firme din Galați (top 22 după profit, 4 fără nr. salariați, 4 cu cele mai mari pierderi), în formatul din contract, generate din setul derivat la cererea backend-ului (Data Integration). Sunt doar exemple de lucru până livrăm datele reale; setul complet (~918k firme) nu se pune în git. Scriptul de generare încă nu e în repo |
 | 02.12.2026 | restructurare | tot ce ține de Data Analysis s-a mutat sub `data-analysis/`, cu `.gitignore` și `.gitattributes` proprii |
+| 02.12.2026 | decizie: date brute în afara git | bilanțurile brute nu se mai urcă în git (push-ul de ~38 MB pica cu timeout). Se distribuie împreună cu setul derivat în `mf__date__2025__v1.zip` (~93 MB, SHA-256 `7e82b232…c1fe7c`); în git rămâne `SHA256SUMS.txt` |

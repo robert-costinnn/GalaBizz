@@ -175,7 +175,7 @@ flowchart LR
 ```
 
 - `date/raw/` nu se modifică niciodată; se salvează cu data descărcării și cu SHA-256 în `SHA256SUMS.txt`.
-- Bilanțurile MF brute (`date/raw/<an>/web_*.txt`) se urcă în git, ca toată echipa să lucreze pe exact aceleași fișiere chiar dacă data.gov.ro le schimbă. Fișierele de peste ~90 MB (ex. identificarea plătitorilor) rămân locale.
+- Bilanțurile MF brute (`date/raw/<an>/web_*.txt`) **nu** se urcă în git (sunt prea mari pentru push). Le distribuie T în arhivă, împreună cu setul derivat (vezi „Datele locale”, secțiunea 11). În git rămâne `SHA256SUMS.txt`, ca toată echipa să verifice că lucrează pe exact aceleași fișiere.
 - Orice transformare e scriptată și reproductibilă.
 - Fiecare livrabil are sursă + dată + versiune.
 
@@ -239,7 +239,7 @@ data-analysis/
 ├── .gitignore        # reguli doar pentru datele noastre (raw, staging, fișiere mari)
 ├── .gitattributes    # LF pentru csv/json/py/awk/sh; date/raw rămâne binar
 ├── date/
-│   ├── raw/          # descărcări brute, imutabile (bilanțurile MF în git, restul local)
+│   ├── raw/          # descărcări brute, imutabile (locale, din arhivă; în git doar SHA256SUMS.txt)
 │   ├── staging/      # date intermediare (git-ignored)
 │   └── output/       # livrabile finale: CSV + JSON (în git)
 ├── scripts/          # colectare, curățare, indicatori + requirements.txt
@@ -251,44 +251,55 @@ data-analysis/
 Mediul Python se creează în rădăcina repo-ului (`.venv/` e ignorat):
 `python -m venv .venv`, apoi `.venv\Scripts\python -m pip install -r data-analysis/scripts/requirements.txt`.
 
-### Setul derivat complet (nu e în git, se primește separat)
+### Datele locale: bilanțuri brute + set derivat (nu sunt în git, se primesc separat)
 
-Setul cu toate cele 918.334 de firme (bilanțuri 2025 + nume, județ, localitate, stare), plus băncile,
-are ~140 MB și **nu se urcă în git**. Îl distribuie **T**, ca arhivă trimisă separat.
+Bilanțurile MF brute pe 2025 (~88 MB) și setul derivat cu toate cele 918.334 de firme
+(bilanțuri + nume, județ, localitate, stare), plus băncile (~140 MB), **nu se urcă în git**.
+Le distribuie **T**, într-o singură arhivă trimisă separat.
 
-**Cum îl obții:** cere arhiva direct lui **T**, pe grup sau în privat. Nu o lua din altă parte
-și nu o regenera singur fără să anunți, ca toată echipa să lucreze pe aceeași versiune.
+**Cum o obții:** cere arhiva direct lui **T**, pe grup sau în privat. Nu o lua din altă parte
+și nu regenera datele singur fără să anunți, ca toată echipa să lucreze pe aceeași versiune.
 
-**Ce primești:** `mf__set_derivat__2025__v1.zip` (~55 MB). Verifică întâi că e exact arhiva trimisă de T:
+**Ce primești:** `mf__date__2025__v1.zip` (~93 MB). Verifică întâi că e exact arhiva trimisă de T:
 
 ```powershell
-(Get-FileHash .\mf__set_derivat__2025__v1.zip -Algorithm SHA256).Hash
+(Get-FileHash .\mf__date__2025__v1.zip -Algorithm SHA256).Hash
 ```
 
-Trebuie să iasă `6805F2A9FDE5653E45F36FBC66C98CD09C1A7DB1F6FE30B7C70D30D9C2489599`.
+Trebuie să iasă `7E82B232AC1AAD645BF10E2AD87F083655A7312B7CF607B662094A8934C1FE7C`.
 Dacă iese altceva, nu o folosi și cere-o din nou.
 
-**Unde o pui după ce o primești:** dezarhiveaz-o în `data-analysis/date/staging/` (folderul e ignorat de git).
-Fișierele sunt direct în rădăcina arhivei, fără subfolder:
+**Unde o pui după ce o primești:** dezarhiveaz-o în `data-analysis/date/` (din rădăcina repo-ului).
+Arhiva conține folderele `raw/` și `staging/`, care ajung direct la locul lor (ambele sunt ignorate de git):
 
 ```powershell
-Expand-Archive .\mf__set_derivat__2025__v1.zip -DestinationPath .\data-analysis\date\staging
+Expand-Archive .\mf__date__2025__v1.zip -DestinationPath .\data-analysis\date
 ```
 
 Trebuie să obții exact fișierele:
 
 ```
-data-analysis/date/staging/
-├── mf__firme_identificate__2025__v1_parte1.csv
-├── mf__firme_identificate__2025__v1_parte2.csv
-├── mf__firme_identificate__2025__v1_parte3.csv
-├── mf__firme_identificate__2025__v1_parte4.csv
-├── mf__banci_identificate__2025__v1.csv
-└── mf__top50_profit__2025__v1.csv
+data-analysis/date/
+├── raw/2025/
+│   ├── SHA256SUMS.txt                (vine din git, nu din arhivă)
+│   ├── web_bl_bs_sl_an2025.txt
+│   ├── web_instit_de_credit_an2025.txt
+│   ├── web_ir_an2025.txt
+│   └── web_uu_an2025.txt
+└── staging/
+    ├── mf__firme_identificate__2025__v1_parte1.csv
+    ├── mf__firme_identificate__2025__v1_parte2.csv
+    ├── mf__firme_identificate__2025__v1_parte3.csv
+    ├── mf__firme_identificate__2025__v1_parte4.csv
+    ├── mf__banci_identificate__2025__v1.csv
+    └── mf__top50_profit__2025__v1.csv
 ```
 
-Verifică versiunea: `v1` din numele fișierelor trebuie să fie aceeași pentru toți. Când T trimite o versiune nouă,
-o anunță pe grup, iar fișierele vechi se șterg din `staging/` înainte de dezarhivare.
+Poți verifica și fișierele brute, față de `SHA256SUMS.txt` din git (în Git Bash):
+`cd data-analysis/date/raw/2025 && sha256sum -c SHA256SUMS.txt` → toate trebuie să dea `OK`.
+
+Verifică versiunea: `v1` din numele arhivei și al fișierelor trebuie să fie aceeași pentru toți. Când T trimite o versiune nouă,
+o anunță pe grup, iar fișierele vechi se șterg din `raw/` și `staging/` înainte de dezarhivare.
 Conținutul coloanelor și verificările făcute: [`surse.md`](surse.md), secțiunea 1, „Set derivat”.
 
 ---
