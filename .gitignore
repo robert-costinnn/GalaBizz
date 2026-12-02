@@ -1,8 +1,13 @@
 # ===== Date =====
-# Descarcarile brute si intermediare NU se urca in git (mari, reproductibile).
-# Livrabilele finale din date/output/ SE urca.
+# Bilanturile brute MF 2025 SE urca (sursa de adevar, ~38 MB comprimat); restul din raw/ NU
+# (ex. date_identificare_platitori, ~880 MB, peste limita GitHub de 100 MB/fisier).
+# Datele intermediare NU se urca. Livrabilele finale din date/output/ SE urca.
 date/raw/*
 !date/raw/.gitkeep
+!date/raw/2025/
+date/raw/2025/*
+!date/raw/2025/web_*_an2025.txt
+!date/raw/2025/SHA256SUMS.txt
 date/staging/*
 !date/staging/.gitkeep
 

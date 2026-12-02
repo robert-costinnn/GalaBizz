@@ -4,7 +4,8 @@
 > Regula: **o sursă oficială = adevăr**; agregatoarele comerciale = doar cross-check.
 > Status: `⬜ de verificat` · `🟡 în lucru` · `✅ link confirmat` · `❌ indisponibil`
 
-Fișierele brute nu se urcă în git (vezi `.gitignore`). Se descarcă în `date/raw/<an>/`.
+Fișierele brute se descarcă în `date/raw/<an>/`. Bilanțurile MF (`web_*_an<an>.txt`) și `SHA256SUMS.txt` se urcă în git.
+Fișierele mari (identificarea plătitorilor, ~880 MB) rămân locale (vezi `.gitignore`).
 
 ---
 
@@ -33,11 +34,61 @@ Set: https://data.gov.ro/dataset/situatii_financiare_2025
 - ⚠️ **Bilanțurile 2025 amestecă CAEN Rev.2 cu Rev.3** → comparațiile sigure se fac pe
   **diviziuni (primele 2 cifre)**, nu pe clase (4 cifre).
 - Firmele fără bilanț depus = `null`, nu zero.
-- De verificat unitatea (RON vs. mii RON) pe eșantion.
+- ⚠️ **CAEN fără zero în față**: codurile din diviziunile 01–09 apar cu 3 cifre (`111` = `0111`).
+  Se completează la 4 cifre și se citesc ca text, niciodată ca număr.
+  În `web_uu`: 24.131 de coduri cu 3 cifre, 820.076 cu 4.
+- ⚠️ **Coduri Rev.3 confirmate** în date (ex. `3515`, care nu există în Rev.2).
+- **Câmpuri goale** în bilanț (ex. I20 lipsește la 14.913 firme din `bl_bs_sl`): rămân `null` la parsare.
+- **Valori negative** legitime: I10 (capitaluri, 14.024 de firme în `bl_bs_sl`), dar și câteva neașteptate
+  (I13 cifra de afaceri < 0 la 30 de firme) → de semnalat la curățare (E2).
+- Nicio firmă nu are simultan I18 > 0 și I19 > 0 → rezultat net = `I18 − I19`.
 
-- [ ] Descărcat `web_bl_bs_sl_an2025.txt` (9 MB) ca eșantion
-- [ ] Confirmat separatorul și encoding-ul
-- [ ] Confirmată unitatea sumelor
+### Format confirmat (02.12.2026, pe toate cele 4 fișiere)
+
+| Ce | Valoare |
+|---|---|
+| Separator | `,` |
+| Encoding | ASCII (fișierele au doar CUI + cifre, fără text) |
+| Sfârșit de linie | CRLF |
+| Header | `CUI,CAEN,I1…I20` (bănci: `I1…I23`) |
+| Unitate sume | **RON (lei)**, verificat pe Dacia (CUI 160796): I13 = 29.919.900.100 lei, consistent cu cifrele publice |
+| Rânduri | `uu` 844.207 · `bl_bs_sl` 74.025 · `ir` 102 · `instit_de_credit` 61 |
+| CUI duplicate | 0, nici în fișier, nici între fișiere |
+
+Semnificația coloanelor I1–I20 (din descriptorul [`web_bl_bs_sl_an2025.csv`](https://data.gov.ro/dataset/e2266fdc-0a6b-43b8-9c9f-7a6943d85b28/resource/c4c57682-8764-4eb1-8431-0cac3ad6d7e5/download/web_bl_bs_sl_an2025.csv); `web_uu` are aceleași coloane):
+I1 active imobilizate · I2 active circulante · I3 stocuri · I4 creanțe · I5 casa și conturi la bănci ·
+I6 cheltuieli în avans · I7 datorii · I8 venituri în avans · I9 provizioane · I10 capitaluri – total ·
+I11 capital subscris vărsat · I12 patrimoniul regiei · I13 cifra de afaceri netă · I14 venituri totale ·
+I15 cheltuieli totale · I16 profit brut · I17 pierdere brută · I18 profit net · I19 pierdere netă ·
+I20 număr mediu de salariați. Descriptorul nu menționează unitatea; am confirmat-o pe date.
+
+- [x] Descărcat `web_bl_bs_sl_an2025.txt` (9 MB) ca eșantion
+- [x] Confirmat separatorul și encoding-ul
+- [x] Confirmată unitatea sumelor
+- [x] Descărcate și celelalte 3 fișiere (`uu`, `ir`, `instit_de_credit`), cu SHA-256 în `date/raw/2025/SHA256SUMS.txt`
+
+### Set derivat: bilanțuri + identificare (`date/staging/`, nu se urcă în git)
+
+Generat cu [`scripts/build_firme_identificate_2025.awk`](../scripts/build_firme_identificate_2025.awk)
+din cele 4 fișiere de bilanț + `date_identificare_platitori_2026` (secțiunea 2).
+
+| Fișier | Conținut |
+|---|---|
+| `mf__firme_identificate__2025__v1_parte1..4.csv` | 918.334 firme (`uu` + `bl_bs_sl` + `ir`): sursa, CUI, denumire, județ, localitate, stare, CAEN pe 4 cifre, cele 20 de coloane cu nume snake_case |
+| `mf__banci_identificate__2025__v1.csv` | 61 de bănci, coloanele `i1…i23` |
+| `mf__top50_profit__2025__v1.csv` | top 50 după rezultat net (bănci incluse), doar firme cu cifra de afaceri > 0 |
+
+Verificări făcute pe 02.12.2026:
+- toate rândurile din surse sunt prezente, iar valorile I1–I20 sunt identice cu fișierele brute;
+- topul 50 se reproduce 50/50 din fișierele brute cu filtrul `cifra_afaceri > 0`;
+- **10.259 de firme fără denumire/județ** (CUI negăsit în identificare) → intră în raportul de acoperire;
+- denumirile și localitățile au **diacritice cu sedilă** (`GALAŢI`, `Galaţi`) → de normalizat în E2;
+- Galați: 17.911 firme cu bilanț 2025, singura în top 50 național fiind Arcada Company (locul 27);
+- în top sunt firme cu marjă > 100% (ex. CUI 11653560, 38647188: venituri financiare/dividende
+  mult peste cifra de afaceri) → de decis dacă le excludem sau le marcăm;
+- băncile au CA definită diferit (I23) → poate merită un top separat.
+
+Topul rămâne în `staging/` până îl regenerează scriptul din E3; abia atunci trece în `date/output/`.
 
 ---
 
@@ -140,4 +191,8 @@ Fiecare descărcare se notează în jurnalul de mai jos: ce, când, de unde, câ
 
 | Data | Ce | Detaliu |
 |---|---|---|
-| — | — | — |
+| 02.12.2026 | `web_bl_bs_sl_an2025.txt` | descărcat de pe data.gov.ro (link din secțiunea 1), 8.611.968 B, `Last-Modified` 11.06.2026; SHA-256 `4c429645…c9a175` |
+| 02.12.2026 | `web_uu`, `web_ir`, `web_instit_de_credit` (2025) | preluate dintr-o descărcare locală a echipei; SHA-256 în `date/raw/2025/SHA256SUMS.txt`. `bl_bs_sl` din aceeași descărcare are hash identic cu cel descărcat direct |
+| 02.12.2026 | decizie: unitate | sumele sunt în **RON (lei)**, nu în mii de lei (verificat pe Dacia) |
+| 02.12.2026 | decizie: CAEN | citit ca text, completat la 4 cifre; comparațiile se fac pe diviziuni (2 cifre) |
+| 02.12.2026 | set derivat în `staging/` | bilanțuri + identificare, 918.334 firme + 61 de bănci + top 50; verificat față de sursele brute (detalii în secțiunea 1) |

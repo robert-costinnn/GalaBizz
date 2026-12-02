@@ -7,3 +7,6 @@
 *.pdf binary
 *.xlsx binary
 *.zip binary
+
+# Datele brute rămân byte cu byte ca la sursă (CRLF inclus), ca SHA256SUMS.txt să rămână valid pe orice OS
+date/raw/** binary

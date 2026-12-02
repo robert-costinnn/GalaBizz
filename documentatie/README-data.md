@@ -172,7 +172,8 @@ flowchart LR
     F -.-> J[Raport QA]
 ```
 
-- `date/raw/` nu se modifică niciodată; se salvează cu data descărcării.
+- `date/raw/` nu se modifică niciodată; se salvează cu data descărcării și cu SHA-256 în `SHA256SUMS.txt`.
+- Bilanțurile MF brute (`date/raw/<an>/web_*.txt`) se urcă în git, ca toată echipa să lucreze pe exact aceleași fișiere chiar dacă data.gov.ro le schimbă. Fișierele de peste ~90 MB (ex. identificarea plătitorilor) rămân locale.
 - Orice transformare e scriptată și reproductibilă.
 - Fiecare livrabil are sursă + dată + versiune.
 
@@ -230,7 +231,7 @@ Reguli: `snake_case`; numere ca `number`, lipsă = `null`; `cui` = cheie primar�
 
 ```
 date/
-├── raw/          # descărcări brute, imutabile (git-ignored)
+├── raw/          # descărcări brute, imutabile (bilanțurile MF în git, restul local)
 ├── staging/      # date intermediare (git-ignored)
 └── output/       # livrabile finale: CSV + JSON (în git)
 scripts/          # colectare, curățare, indicatori
