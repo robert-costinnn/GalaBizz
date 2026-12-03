@@ -41,3 +41,11 @@ desktop.ini
 *.tmp
 *.bak
 .cache/
+
+# ===== Backend: date locale și baza de date =====
+backend/data/raw/
+backend/data/staging/
+data/raw/
+data/staging/
+*.sqlite3
+*.db
