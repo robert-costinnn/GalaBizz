@@ -85,6 +85,7 @@ def test_enrichment_from_identificare(result) -> None:
     assert by_cui[1590082].localitate == "Galați"
     assert by_cui[1590082].stare == "activa"
     assert by_cui[1006].stare == "radiata"
+    assert by_cui[1006].stare_sursa == "RADIAT"
     assert by_cui[5555].judet is None
     assert report.respingeri["judet_nerecunoscut"] == 1
 

@@ -51,7 +51,7 @@ class CompanyOut(ApiModel):
     employees: int | None = None
     profit_per_employee: Decimal | None = None
     year: int | None = None
-    status: str = "unknown"
+    status: str = "necunoscut"
 
 
 class CompanyTopOut(ApiModel):
