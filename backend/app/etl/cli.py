@@ -66,8 +66,11 @@ def _cmd_run(args: argparse.Namespace) -> int:
 
     if args.db:
         try:
-            inserted = loaders.load_to_db(records, an_fiscal=args.year)
-            print(f"\nUpsert in baza de date: {inserted} randuri")
+            fisiere = [path.name for path in args.bilant]
+            raport_db = loaders.load_to_db(records, an_fiscal=args.year, fisiere=fisiere)
+            print("\n=== BAZA DE DATE ===")
+            for key, value in raport_db.items():
+                print(f"{key:36} {value}")
         except ModuleNotFoundError as error:
             logger.error("Nu pot incarca in DB (%s). Instaleaza dependintele: pip install -r requirements.txt", error)
             return 1
