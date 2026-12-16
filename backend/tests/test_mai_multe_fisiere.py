@@ -2,7 +2,7 @@
 
 import pytest
 
-from app.etl.pipeline import EtlPipeline
+from app.etl.pipeline import EtlPipeline, run
 from app.etl.readers import FisierNepotrivit
 
 HEADER = "CUI^CAEN^I13^I18^I19^I20\n"
@@ -66,3 +66,15 @@ def test_missing_column_stops_the_import(tmp_path) -> None:
     path.write_text("CUI,CAEN,CIFRA\n160796,2910,100\n", encoding="utf-8")
     with pytest.raises(FisierNepotrivit, match="cifra_afaceri"):
         EtlPipeline(an_fiscal=2025).read_bilanturi(path)
+
+
+def test_names_can_come_from_several_files(tmp_path) -> None:
+    bilant = _file(tmp_path, "web_uu_an2025.txt", "160796^2910^100^10^0^1", "5437520^4213^200^20^0^2")
+    nume = []
+    for numar, rand in enumerate(("160796,DACIA,ARGES,Mioveni,INREGISTRAT", "5437520,ARCADA,GALATI,Galati,INREGISTRAT")):
+        path = tmp_path / f"nume_parte{numar}_2025.csv"
+        path.write_text("cui,denumire,judet,localitate,stare\n" + rand + "\n", encoding="utf-8")
+        nume.append(path)
+    records, report, _ = run([bilant], nume, 2025, out_dir=tmp_path / "out", staging_dir=tmp_path / "st")
+    assert sorted(rec.denumire for rec in records) == ["ARCADA", "DACIA"]
+    assert report.citite["identificare_potriviri"] == 2

@@ -91,7 +91,10 @@ def main(argv: list[str] | None = None) -> int:
         "--bilant", required=True, type=Path, nargs="+",
         help="unul sau mai multe fisiere de bilant, in ordinea increderii (primul castiga)",
     )
-    run.add_argument("--identificare", type=Path, default=None)
+    run.add_argument(
+        "--identificare", type=Path, default=None, nargs="+",
+        help="unul sau mai multe fisiere cu denumire, judet, localitate, stare",
+    )
     run.add_argument("--year", required=True, type=int, dest="year")
     run.add_argument("--outdir", type=Path, default=settings.data_output_dir)
     run.add_argument("--staging", type=Path, default=settings.data_staging_dir)

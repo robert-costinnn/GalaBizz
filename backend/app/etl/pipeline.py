@@ -299,8 +299,8 @@ class EtlPipeline:
             record.stare_sursa = normalizers.clean_text(raw.stare)
             matched += 1
 
-        self.report.citite["identificare_linii"] = read
-        self.report.citite["identificare_potriviri"] = matched
+        for key, value in (("identificare_linii", read), ("identificare_potriviri", matched)):
+            self.report.citite[key] = self.report.citite.get(key, 0) + value
         self.report.respingeri.update(reasons)
         logger.info("Identificare: %d linii citite, %d potriviri pe CUI", read, matched)
 
@@ -459,7 +459,7 @@ def write_json(records: Iterable[FirmaRecord], path: str | Path, meta: dict[str,
 
 def run(
     bilant_path: str | Path | Sequence[str | Path],
-    identificare_path: str | Path | None,
+    identificare_path: str | Path | Sequence[str | Path] | None,
     an_fiscal: int,
     out_dir: str | Path = "data/output",
     staging_dir: str | Path = "data/staging",
@@ -470,7 +470,9 @@ def run(
 
     companies = pipeline.read_bilanturi(bilant_path, limit=limit)
     if identificare_path:
-        pipeline.enrich_identificare(identificare_path, companies, limit=limit)
+        files = [identificare_path] if isinstance(identificare_path, (str, Path)) else identificare_path
+        for path in files:
+            pipeline.enrich_identificare(path, companies, limit=limit)
 
     records = pipeline.finalize(companies)
 
