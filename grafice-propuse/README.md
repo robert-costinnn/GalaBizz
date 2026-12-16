@@ -90,3 +90,80 @@ Un scor simplu de 0–100, cu formula publicată pe site, ca oricine să vadă c
 - **Newsletter** (`newsletter/`): „Domeniul săptămânii” folosește harta domeniilor sau concentrarea. „Firma săptămânii” folosește evoluția și comparația sectorială.
 - **Social media**: „Ce lipsește din Galați” e cel mai bun subiect pentru postări și campania de lansare.
 - **Analiza concurenței**: secțiunea 2 poate intra în tabelul comparativ de funcționalități, cu concurenții puternici pe profilul unei firme și GalaBizz puternic pe imaginea orașului.
+
+---
+
+## 6. Prognoză: ce domenii vor merge mai bine
+
+Scopul: o estimare argumentată a domeniilor din Galați cu cel mai mare potențial în 2026–2027. Prognoza combină **calculul pe datele firmelor** (S1, S2, S4) cu **factorii externi** care pot schimba tendința. Este o estimare, nu o certitudine, și se prezintă ca atare.
+
+### 6.1. Ce calculăm pentru fiecare domeniu CAEN
+
+Date: bilanțurile 2019–2025 (S1), firmele noi și radiate (S2), populația (S4).
+
+| Pas | Ce calculăm | Formula în Excel |
+|---|---|---|
+| 1. Creșterea medie anuală (CAGR) | Cât a crescut domeniul pe an, în medie | `=(CA_2025/CA_2021)^(1/4)-1` |
+| 2. Tendința | Prelungirea liniei pe 2026–2027 | `=FORECAST.LINEAR(2026; CA_2021:CA_2025; 2021:2025)` |
+| 3. Momentum | Ultimul an față de media anilor anteriori: accelerează sau încetinește? | `=CA_2025/AVERAGE(CA_2021:CA_2024)-1` |
+| 4. Marja și evoluția ei | Domeniul devine mai profitabil sau mai puțin? | `=profit_net/cifra_afaceri`, pe fiecare an |
+| 5. Dinamica firmelor | Firme noi minus firme închise | din S2, pe ultimii 2 ani |
+| 6. Spațiul liber | Densitatea firmelor față de media națională | din graficul „Ce lipsește din Galați” |
+
+Condiții: un domeniu intră în prognoză doar dacă are date pentru cel puțin 4 ani și cel puțin 10 firme. Altfel se notează „date insuficiente”.
+
+### 6.2. Scorul de potențial (0–100)
+
+Fiecare componentă se transformă într-o notă de la 0 la 100, comparând domeniile între ele. De exemplu, domeniul cu cel mai mare CAGR primește 100, iar cel cu cel mai mic primește 0. Apoi se face media ponderată.
+
+| Componentă | Pondere propusă |
+|---|---|
+| Creștere (CAGR + tendință + momentum) | 30% |
+| Marja și evoluția ei | 20% |
+| Firme noi vs. închise | 15% |
+| Spațiu liber pe piață | 15% |
+| Factori externi (6.4) | 20% |
+
+Ponderile sunt o propunere. Se stabilesc împreună cu echipa `data-analysis` și se publică odată cu scorul.
+
+### 6.3. Verificarea modelului (backtest)
+
+1. Rulăm modelul doar pe datele 2019–2022.
+2. Comparăm ce a prezis pentru 2023–2024 cu ce s-a întâmplat de fapt.
+3. Notăm la câte domenii a nimerit direcția (crește / scade).
+
+Dacă modelul nimerește direcția la majoritatea domeniilor, îl putem prezenta. Rezultatul backtest-ului se publică lângă prognoză.
+
+### 6.4. Factori externi: ipoteze de pornire
+
+⚠️ **Ipoteze, nu concluzii.** Tabelul pornește de la contextul economic general al României și trebuie verificat cu cifrele din bilanțuri și cu știrile recente înainte de a fi folosit.
+
+| Domeniu | Direcția probabilă | De ce |
+|---|---|---|
+| Construcții navale și apărare | ⬆️ | Cheltuielile de apărare ale României și ale UE cresc; Galațiul are șantier naval |
+| Transport, logistică, port | ⬆️ (risc: contextul din Ucraina) | Coridorul Dunării pentru exporturile ucrainene; o eventuală reconstrucție a Ucrainei ar favoriza Galațiul |
+| Energie regenerabilă, instalații | ⬆️ | Fonduri europene pentru tranziția energetică, panouri fotovoltaice |
+| Sănătate privată, îngrijire vârstnici | ⬆️ | Populația îmbătrânește |
+| IT | ➡️ | Creștere mai lentă după eliminarea scutirii de impozit pentru programatori |
+| Construcții civile | ⬇️ risc de încetinire | Termenul PNRR expiră în 2026; reduceri de buget |
+| Comerț cu amănuntul, HoReCa | ⬇️ presiune | TVA mai mare și austeritate, deci consum mai slab |
+| Metalurgie | ⚠️ incert | Problemele financiare ale combinatului decid direcția domeniului |
+| Agricultură | ↕️ volatil | Depinde de vreme și de prețurile internaționale |
+
+Nota pentru componenta „factori externi”: ⬆️ = 100, ➡️ sau ↕️ = 50, ⬇️ = 0, ⚠️ = 25. Fiecare notă are scrisă sursa (știre, raport, document oficial), după regula „nicio cifră fără sursă”.
+
+### 6.5. Cum prezentăm prognoza
+
+- **Interval, nu o singură cifră**, de exemplu „între +3% și +8% pe an”.
+- **Grafic „Prognoză pe domenii”:** linie continuă pentru istoric, linie punctată pentru 2026–2027 și zona de incertitudine colorată.
+- **Clasament „Top domenii cu potențial”** după scor, cu cele 2–3 argumente principale pentru fiecare.
+- **Disclaimer obligatoriu:** „Estimare pe baza datelor publice și a tendințelor din ultimii ani. Nu reprezintă recomandare de investiții.”
+- **În newsletter:** rubrică lunară, „Domeniul cu cel mai mare potențial”.
+
+### 6.6. Ce ne trebuie ca să pornim
+
+- [ ] Bilanțurile 2019–2025 de pe data.gov.ro, filtrate pe județul Galați (backend / Dan Elena).
+- [ ] Setul ONRC cu firmele înregistrate și radiate (S2).
+- [ ] Populația județului și a țării (INS).
+- [ ] Ponderile scorului, stabilite cu `data-analysis`.
+- [ ] Verificarea ipotezelor din 6.4 cu surse actuale.
