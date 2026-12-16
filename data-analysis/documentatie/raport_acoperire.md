@@ -195,14 +195,20 @@ denumirea din sursă e păstrată în coloana nouă `localitate_originala`. Rest
 
 | An | Rânduri | Localități corectate |
 |---|---:|---:|
-| 2020 | 815.879 | 16.717 |
-| 2021 | 781.578 | 15.989 |
-| 2022 | 862.663 | 18.828 |
-| 2023 | 944.655 | 21.389 |
-| 2024 | 968.704 | 22.603 |
-| 2025 | 918.334 | 22.097 |
+| 2020 | 815.879 | 16.749 |
+| 2021 | 781.578 | 16.012 |
+| 2022 | 862.663 | 18.855 |
+| 2023 | 944.655 | 21.422 |
+| 2024 | 968.704 | 22.633 |
+| 2025 | 918.334 | 22.124 |
 
 Galați: se corectează doar `Nămoloasa Sat` → `Nămoloasa-Sat`; `Cosmești Vale` rămâne în listă.
+
+**Decizie (16.12.2026, cu echipa):** denumirile neclare și cele `lipsa` (190, 6.255 de rânduri din ~5,3 milioane, niciuna în județul Galați)
+rămân ca în sursă, cu două corecturi manuale incluse în tabelul de mai sus: `Ha_eg` → `Hațeg` (Hunedoara, 118 rânduri, literă stricată în sursă)
+și `Basarabi` → `Murfatlar` (Constanța, 54 de rânduri, orașul a fost redenumit). SIRUTA are și ea greșeli de scriere (ex. `ALBEȘTII PAMÂNTENI`),
+de aceea nu se aplică automat nimic dincolo de corecturile sigure. Setul v2 nu schimbă scorul și topurile (orașele mari și județul Galați nu sunt afectate);
+intră în următoarea versiune a arhivei.
 
 ### 8.2 Versiunea CAEN pe fiecare firmă (`caen_versiune`)
 
@@ -216,13 +222,16 @@ Coloană nouă în setul v2, după `caen_nomenclator_v1.csv`:
 
 Nu există coduri goale sau inexistente în ambele versiuni.
 Cele 14 firme din 2024 cu cod Rev.3: 12 au în 2023 codul Rev.2 echivalent și păstrează codul Rev.3 în 2025 (trecere reală la Rev.3).
-Două revin în 2025 la codul vechi, de verificat: CUI 655 (6420 → 6421 → 6420) și CUI 1590236 (7120 → 7210 → 7120, posibil cifre inversate).
+Două revin în 2025 la codul vechi:
+- CUI 655: 6420 (Rev.2) și 6421 (Rev.3) înseamnă amândouă activități ale holdingurilor; nu e o greșeală, nu se schimbă nimic.
+- CUI 1590236: 7120 (testări tehnice) în toți ceilalți ani, 7210 (cercetare) doar în 2024; cel mai probabil greșeală în bilanț. **Decizie:** codul din sursă rămâne;
+  efect de știut: în 2024 cifra de afaceri a firmei (~592 mil. lei) apare la diviziunea 72 în loc de 71.
 
 ## 9. Rămas de făcut
 
 - [x] Localitățile din Galați și din județele benchmark comparate cu SIRUTA (secțiunea 8)
 - [x] Toate județele față de SIRUTA; corecturile sigure aplicate în setul v2 (secțiunea 8.1)
-- [ ] Decizia pe denumirile neclare (`corectura_sigura = nu`) și pe cele `lipsa`
+- [x] Decizia pe denumirile neclare și `lipsa`: rămân ca în sursă, în afară de Hațeg și Murfatlar (secțiunea 8.1)
 - [x] Nomenclatorul CAEN Rev.2 + Rev.3 și marcajul schimbărilor (secțiunea 7)
 - [x] `caen_versiune` pe fiecare firmă (secțiunea 8.2)
 - [ ] Curățarea băncilor (61)

@@ -17,9 +17,12 @@
 #       2024:      Rev.3 dacă codul există doar în Rev.3, altfel Rev.2 (Rev.3 se aplică din 01.01.2025)
 #       2025:      Rev.2 sau Rev.3 dacă codul există doar într-una; ambiguu dacă există în amândouă
 #       cod gol -> gol; cod care nu există în niciuna -> necunoscut
+#   - corecturi manuale (decizie de echipă, 16.12.2026), pe lângă cele sigure: Hunedoara „Ha_eg” -> Hațeg (literă stricată în sursă),
+#     Constanța „Basarabi” -> Murfatlar (orașul a fost redenumit). Restul denumirilor neclare rămân ca în sursă.
 function unq(s){ if(s ~ /^"/){ s=substr(s,2,length(s)-2); gsub(/""/,"\"",s) } return s }
 function q(s){ if(s ~ /[",\r\n]/){ gsub(/"/,"\"\"",s); s="\"" s "\"" } return s }
 BEGIN{ FPAT="([^,]*)|(\"([^\"]|\"\")*\")"; OFS=","; if(AN=="") { print "lipsește -v AN=<an>" > "/dev/stderr"; exit 1 } }
+BEGIN{ COR["Hunedoara" SUBSEP "Ha_eg"]="Hațeg"; COR["Constanța" SUBSEP "Basarabi"]="Murfatlar" }
 FNR==1 { f++; if(f<=2){ for(i=1;i<=NF;i++) H[f,$i]=i; next }
   for(i=1;i<=NF;i++) col[$i]=i
   if(!("localitate" in col) || !("cod_caen" in col)){ print "lipsesc coloanele localitate/cod_caen în " FILENAME > "/dev/stderr"; exit 1 }
