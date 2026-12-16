@@ -294,79 +294,44 @@ data-analysis/
 Mediul Python se creează în rădăcina repo-ului (`.venv/` e ignorat):
 `python -m venv .venv`, apoi `.venv\Scripts\python -m pip install -r data-analysis/scripts/requirements.txt`.
 
-### Datele locale: bilanțuri brute + set derivat (nu sunt în git, se primesc separat)
+### Datele locale: arhiva completă 2020–2025 (nu e în git, se primește separat)
 
-Bilanțurile MF brute pe 2025 (~88 MB) și setul derivat cu toate cele 918.334 de firme
-(bilanțuri + nume, județ, localitate, stare), plus băncile (~140 MB), **nu se urcă în git**.
-Le distribuie **T**, într-o singură arhivă trimisă separat.
+Bilanțurile MF brute, seturile cu numele firmelor și seria pe toți anii (~1,7 GB) **nu se urcă în git**.
+Le distribuie **T**, într-o singură arhivă: `mf__date_complete__2020_2025__v1.zip` (~673 MB).
+Ea înlocuiește arhivele `mf__date__2025__v1.zip` și `mf__bilanturi__2020_2025__v1.zip`; cine le are deja nu trebuie
+să șteargă nimic, fișierele comune sunt identice.
 
-**Cum o obții:** cere arhiva direct lui **T**, pe grup sau în privat. Nu o lua din altă parte
-și nu regenera datele singur fără să anunți, ca toată echipa să lucreze pe aceeași versiune.
+**Cum o obții:** cere linkul direct lui **T**. Nu regenera datele singur fără să anunți, ca toată echipa
+să lucreze pe aceeași versiune. Pentru grafice și scor nu ai nevoie de arhivă: cifrele calculate sunt în `date/output/`.
 
-**Ce primești:** `mf__date__2025__v1.zip` (~93 MB). Verifică întâi că e exact arhiva trimisă de T:
-
-```powershell
-(Get-FileHash .\mf__date__2025__v1.zip -Algorithm SHA256).Hash
-```
-
-Trebuie să iasă `7E82B232AC1AAD645BF10E2AD87F083655A7312B7CF607B662094A8934C1FE7C`.
-Dacă iese altceva, nu o folosi și cere-o din nou.
-
-**Unde o pui după ce o primești:** dezarhiveaz-o în `data-analysis/date/` (din rădăcina repo-ului).
-Arhiva conține folderele `raw/` și `staging/`, care ajung direct la locul lor (ambele sunt ignorate de git):
+Verifică întâi că e exact arhiva trimisă de T:
 
 ```powershell
-Expand-Archive .\mf__date__2025__v1.zip -DestinationPath .\data-analysis\date
+(Get-FileHash .\mf__date_complete__2020_2025__v1.zip -Algorithm SHA256).Hash
 ```
 
-Trebuie să obții exact fișierele:
-
-```
-data-analysis/date/
-├── raw/2025/
-│   ├── SHA256SUMS.txt                (vine din git, nu din arhivă)
-│   ├── web_bl_bs_sl_an2025.txt
-│   ├── web_instit_de_credit_an2025.txt
-│   ├── web_ir_an2025.txt
-│   └── web_uu_an2025.txt
-└── staging/
-    ├── mf__firme_identificate__2025__v1_parte1.csv
-    ├── mf__firme_identificate__2025__v1_parte2.csv
-    ├── mf__firme_identificate__2025__v1_parte3.csv
-    ├── mf__firme_identificate__2025__v1_parte4.csv
-    ├── mf__banci_identificate__2025__v1.csv
-    └── mf__top50_profit__2025__v1.csv
-```
-
-Poți verifica și fișierele brute, față de `SHA256SUMS.txt` din git (în Git Bash):
-`cd data-analysis/date/raw/2025 && sha256sum -c SHA256SUMS.txt` → toate trebuie să dea `OK`.
-
-Verifică versiunea: `v1` din numele arhivei și al fișierelor trebuie să fie aceeași pentru toți. Când T trimite o versiune nouă,
-o anunță pe grup, iar fișierele vechi se șterg din `raw/` și `staging/` înainte de dezarhivare.
-Conținutul coloanelor și verificările făcute: [`surse.md`](surse.md), secțiunea 1, „Set derivat”.
-
-### Bilanțurile pe mai mulți ani (2020–2025)
-
-Pentru comparații în timp (`crestere_ca`, tendințe), **T** distribuie separat bilanțurile brute pe toți anii,
-în `mf__bilanturi__2020_2025__v1.zip` (~217 MB). Arhiva conține doar `raw/<an>/` (cele 4 fișiere de bilanț pe an
-și descriptorii coloanelor în `raw/<an>/descriptori/`), fără setul derivat și fără fișierele de
-identificare. `SHA256SUMS.txt` din fiecare an vine din git, nu din arhivă.
-
-Verifică arhiva înainte de dezarhivare:
+Trebuie să iasă `A4C5BD0FF2F5798784B179B0C5E515865DC51284576D99F2E627971395A21CE6`.
+Dacă iese altceva, nu o folosi și cere-o din nou. Apoi dezarhiveaz-o în `data-analysis/date/` (din rădăcina repo-ului):
 
 ```powershell
-(Get-FileHash .\mf__bilanturi__2020_2025__v1.zip -Algorithm SHA256).Hash
+Expand-Archive .\mf__date_complete__2020_2025__v1.zip -DestinationPath .\data-analysis\date -Force
 ```
 
-Trebuie să iasă `2081AA311A6F94CFBD132C38A6B3167039B995E769A916DF094F318B23357FBD`.
-Apoi dezarhiveaz-o tot în `data-analysis/date/` (fișierele 2025 sunt aceleași ca în arhiva `v1` de mai sus și pot fi suprascrise):
+| În arhivă | Ce conține |
+|---|---|
+| `raw/<an>/` | bilanțurile brute 2020–2025 (4 fișiere pe an) și descriptorii coloanelor |
+| `staging/mf__firme_identificate__<an>__v1_parte*.csv` | toate firmele din an, cu nume, județ, localitate, stare și cele 20 de coloane; același format în toți anii |
+| `staging/mf__banci_identificate__<an>__v1.csv` | băncile, separat; coloanele diferă între ani (vezi jurnalul din [`surse.md`](surse.md)) |
+| `staging/mf__firme_curate__2025__v1_parte*.csv` | 2025 curățat (E2) |
+| `staging/mf__firme_serie__2020_2025__v1.csv` + `mf__firme_identitate__2020_2025__v1.csv` | toți anii la un loc, coloanele esențiale; se leagă prin `cui` |
+| `output/` | livrabilele E3, aceleași ca în git |
+| `staging/CITESTE.txt`, `staging/SHA256SUMS_arhiva.txt` | explicații și hash-ul fiecărui fișier |
 
-```powershell
-Expand-Archive .\mf__bilanturi__2020_2025__v1.zip -DestinationPath .\data-analysis\date -Force
-```
+Verificarea fișierelor, în Git Bash: `cd data-analysis/date && sha256sum -c staging/SHA256SUMS_arhiva.txt` → toate `OK`.
 
-Verificarea pe fiecare an, în Git Bash: `cd data-analysis/date/raw/<an> && sha256sum -c SHA256SUMS.txt` → toate `OK`.
-Atenție la bănci: în 2020–2023 au alt format (fără cifră de afaceri); detalii în jurnalul din [`surse.md`](surse.md).
+Numele, județul și starea sunt din identificarea 2026. Firmele închise între timp pot să nu aibă nume
+(15,8% din firme în 2020, 4,5% în 2024, 1,1% în 2025); bilanțul lor e complet.
+Când T trimite o versiune nouă, o anunță pe grup.
 
 ---
 
@@ -374,7 +339,7 @@ Atenție la bănci: în 2020–2023 au alt format (fără cifră de afaceri); de
 
 | Etapa | Ce facem | Owner | Livrează | Termen | Status |
 |---|---|---|---|---|---|
-| E1 | Validare surse, descărcare, set derivat, definire schemă | **T** | `date/raw/2025/SHA256SUMS.txt`, `surse.md` §1, eșantionul `date/output/exemplu__firme_galati__2025.*`, arhiva `mf__date__2025__v1.zip` | de stabilit | 🟡 date, set derivat, eșantion și validarea ETL-ului backend (v1) gata; rămâne revalidarea după corecturile lor |
+| E1 | Validare surse, descărcare, set derivat, definire schemă | **T** | `date/raw/2025/SHA256SUMS.txt`, `surse.md` §1, eșantionul `date/output/exemplu__firme_galati__2025.*`, arhiva `mf__date_complete__2020_2025__v1.zip` | de stabilit | 🟡 date, set derivat, eșantion și validarea ETL-ului backend (v1) gata; rămâne revalidarea după corecturile lor |
 | E2 | Curățare + normalizare CUI/CAEN/localitate | **A** | raport de acoperire 2025; tabelul `stare_sursa` → `stare` (îl așteaptă backend-ul); denumirile diviziunilor CAEN; nomenclatoarele CAEN (Rev.2, Rev.3) și de localități | de stabilit | 🟡 curățarea 2025 și raportul de acoperire gata; rămân tabelul de stări și nomenclatoarele |
 | E3 | Indicatori profitabilitate + topuri | **T** | `date/output/mf__top_profit__2025__v1.csv`, `mf__agregat_diviziuni__2025__v1.csv`, `mf__evolutie__2020_2025__v1.csv`, `mf__evolutie_diviziuni__2020_2025__v1.csv`, `mf__top_profit__2020_2024__v1.csv` | de stabilit | 🟡 2025 și evoluția 2020–2025 gata; rămân numărul de firme pe oraș și diviziune (pentru E5) și topul băncilor |
 | E4 | Date INS + profil forță de muncă Galați | **E** | `date/output/ins__forta_munca__2025__v1.csv` (salarii, șomaj, salariați pe județe) | de stabilit | ⬜ |

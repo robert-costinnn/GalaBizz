@@ -6,7 +6,7 @@
 
 Căile din acest document sunt relative la folderul `data-analysis/` din rădăcina repo-ului.
 
-Fișierele brute se descarcă în `date/raw/<an>/` și **nu se urcă în git**: T le distribuie în arhiva `mf__date__<an>__v<n>.zip`
+Fișierele brute se descarcă în `date/raw/<an>/` și **nu se urcă în git**: T le distribuie în arhiva `mf__date_complete__2020_2025__v<n>.zip`
 (vezi [README-data.md](README-data.md), secțiunea 11, „Datele locale”). În git rămâne doar `SHA256SUMS.txt`, pentru verificare
 (vezi [`data-analysis/.gitignore`](../.gitignore)).
 
@@ -221,3 +221,5 @@ Fiecare descărcare se notează în jurnalul de mai jos: ce, când, de unde, câ
 | 16.12.2026 | limită: identificare | fișierul de identificare e din 2026, deci unele firme închise între timp nu au nume și județ: lipsesc 10,9% dintre firmele cu cifră de afaceri în 2020, 2,4% în 2024, 0,5% în 2025. Ca sumă contează puțin (cel mult 1,2% din cifra de afaceri, în 2021). Numărul de firme din Galați în anii vechi e deci subestimat; sumele se pot folosi. Seria nu filtrează după stare, ca să nu piardă firmele închise ulterior, deci 2025 diferă puțin de `mf__agregat_diviziuni__2025__v1.csv` |
 | 16.12.2026 | capcană: valori imposibile în sursă | CUI 42443305, 2020: cifră de afaceri 300.000.000.000.000 lei și profit 291.000.000.000.000 (restul țării la un loc: 1.676 mld. lei); firma e scoasă din calculele pe 2020. Numărul de salariați e absurd la 11 rânduri (ex. CUI 36091166, 2021: 777.777.777.777.777); se ignoră doar salariații. Regulile sunt în antetul scriptului, iar în serie rândurile sunt marcate în `valoare_suspecta` |
 | 16.12.2026 | capcană: Liberty Galați | domină totalul județului: profit 1,36 mld. lei în 2021, pierderi 0,82 mld. (2022), 2,25 mld. (2023) și 1,62 mld. (2024), fără bilanț pe 2025. Saltul profitului pe județ din 2024 în 2025 (0,63 → 2,49 mld.) vine aproape tot din lipsa ei; fără Liberty e 2,25 → 2,49 mld. Pentru grafice se folosește nivelul `judet_galati_fara_liberty` |
+| 16.12.2026 | seturi identificate 2020–2024 | `scripts/construieste_seturi_identificate.py` face pentru 2020–2024 aceleași seturi ca pentru 2025 (firme + bănci). Test: din fișierele de identificare descărcate din nou se reproduce setul 2025 v1 exact (918.334 de rânduri, 0 diferențe), deci proveniența lui e confirmată. Fără nume: 15,8% din firme în 2020, 13,1% în 2021, 10,3% în 2022, 7,7% în 2023, 4,5% în 2024 |
+| 16.12.2026 | arhiva completă | `mf__date_complete__2020_2025__v1.zip` (673.319.673 B, SHA-256 `a4c5bd0f…a21ce6`): brute + descriptori, seturi identificate pe toți anii, 2025 curățat, seria, livrabilele E3. Înlocuiește cele două arhive anterioare. Verificată prin dezarhivare: toate fișierele au hash-ul corect. Ghidul: README-data.md §11 |
