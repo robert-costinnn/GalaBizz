@@ -168,12 +168,63 @@ Conține doar nepotrivirile; datele **nu** au fost corectate. Propunerea e o sug
 - `scriere`: diacritice sau cratime lipsă (ex. `Filiasi` → `FILIAȘI`, 362 de firme). `grafie_veche`: î în loc de â (ex. `Cimpeni` → `CÂMPENI`); SIRUTA însuși păstrează uneori grafia veche (`RIŞCA` în Cluj).
 - `lipsa` (10): `Basarabi` (redenumit `Murfatlar`), `Sorogari` (Iași), `Izvoru Rece`, `Răcarii de Jos`, `Bazdina` (Dolj), `02.Mai` (Constanța), două adrese stricate în sursă (`Cuble?u Some?an`, `Sat Hășdate - Com. Săvădisla`) și `Insulele Marshall` (adresă din străinătate).
 
+
+### 8.1 Toate județele și corecturile aplicate (setul v2)
+
+Lista pe toate cele 42 de județe și pe toți anii:
+[`date/output/siruta__nepotriviri_localitati__2020_2025__v2.csv`](../date/output/siruta__nepotriviri_localitati__2020_2025__v2.csv)
+(1.326 de denumiri; `nr_randuri_2020_2025` = rânduri firmă-an). Față de v1 are două coloane noi: `corectura_sigura` și `localitate_corectata`.
+Aceeași denumire scrisă doar cu alte majuscule nu mai e socotită nepotrivire.
+
+O corectură e **sigură** (`da`) doar dacă: există o singură denumire SIRUTA candidată în județ și corectura doar adaugă
+diacritice sau cratime ori trece i/î în â (ex. `Popești Leordeni` → `Popești-Leordeni`, `Sarasau` → `Sarasău`).
+Orice corectură care ar scoate sau schimba un diacritic existent rămâne `nu`, pentru că SIRUTA însuși scrie unele denumiri
+fără diacritice (`ILVA MICA`, `RIȘCA`). Cele `nu` și `lipsa` rămân în listă, necorectate.
+
+| Tip | Sigură | Denumiri | Rânduri 2020–2025 |
+|---|---|---:|---:|
+| `scriere` | da | 886 | 115.380 |
+| `grafie_veche` | da | 249 | 2.243 |
+| `scriere` | nu | 101 | 4.274 |
+| `grafie_veche` | nu | 7 | 731 |
+| `lipsa` | nu | 83 | 1.256 |
+
+Corecturile sigure sunt aplicate în setul curățat v2 (`date/staging/mf__firme_curate__<an>__v2_parte<n>.csv`, local),
+făcut cu [`normalizeaza_firme_v2.awk`](../scripts/normalizeaza_firme_v2.awk). `localitate` are forma corectată;
+denumirea din sursă e păstrată în coloana nouă `localitate_originala`. Restul coloanelor și numărul de rânduri sunt identice cu v1.
+
+| An | Rânduri | Localități corectate |
+|---|---:|---:|
+| 2020 | 815.879 | 16.717 |
+| 2021 | 781.578 | 15.989 |
+| 2022 | 862.663 | 18.828 |
+| 2023 | 944.655 | 21.389 |
+| 2024 | 968.704 | 22.603 |
+| 2025 | 918.334 | 22.097 |
+
+Galați: se corectează doar `Nămoloasa Sat` → `Nămoloasa-Sat`; `Cosmești Vale` rămâne în listă.
+
+### 8.2 Versiunea CAEN pe fiecare firmă (`caen_versiune`)
+
+Coloană nouă în setul v2, după `caen_nomenclator_v1.csv`:
+
+| An | Regulă | Rev.2 | Rev.3 | `ambiguu` |
+|---|---|---:|---:|---:|
+| 2020–2023 | toate Rev.2 | toate | 0 | 0 |
+| 2024 | Rev.3 doar pentru codurile care există numai în Rev.3; restul Rev.2 (Rev.3 se aplică din 01.01.2025) | 968.690 | 14 | 0 |
+| 2025 | Rev.2 / Rev.3 dacă codul există doar într-una; `ambiguu` dacă există în amândouă | 211.828 | 99.984 | 606.522 |
+
+Nu există coduri goale sau inexistente în ambele versiuni.
+Cele 14 firme din 2024 cu cod Rev.3: 12 au în 2023 codul Rev.2 echivalent și păstrează codul Rev.3 în 2025 (trecere reală la Rev.3).
+Două revin în 2025 la codul vechi, de verificat: CUI 655 (6420 → 6421 → 6420) și CUI 1590236 (7120 → 7210 → 7120, posibil cifre inversate).
+
 ## 9. Rămas de făcut
 
 - [x] Localitățile din Galați și din județele benchmark comparate cu SIRUTA (secțiunea 8)
-- [ ] Restul județelor față de SIRUTA; decizia pe corecturi (lista din secțiunea 8)
+- [x] Toate județele față de SIRUTA; corecturile sigure aplicate în setul v2 (secțiunea 8.1)
+- [ ] Decizia pe denumirile neclare (`corectura_sigura = nu`) și pe cele `lipsa`
 - [x] Nomenclatorul CAEN Rev.2 + Rev.3 și marcajul schimbărilor (secțiunea 7)
-- [ ] `caen_versiune` pe fiecare firmă (2025 amestecă versiunile)
+- [x] `caen_versiune` pe fiecare firmă (secțiunea 8.2)
 - [ ] Curățarea băncilor (61)
 - [x] Curățarea 2020–2024 (secțiunea 5)
 - [ ] Raport de acoperire complet pe 2020–2024 (secțiunile 1–3 sunt doar pe 2025)
