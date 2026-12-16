@@ -24,6 +24,9 @@
 !/date/raw/2023/
 /date/raw/2023/*
 !/date/raw/2023/SHA256SUMS.txt
+!/date/raw/recensamant2021/
+/date/raw/recensamant2021/*
+!/date/raw/recensamant2021/SHA256SUMS.txt
 /date/staging/*
 !/date/staging/.gitkeep
 
