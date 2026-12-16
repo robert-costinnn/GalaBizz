@@ -103,11 +103,11 @@ def _quantize(value: Decimal | None, quant: Decimal) -> Decimal | None:
 
 
 def _ratio(numerator: Decimal | None, denominator: Decimal | int | None, quant: Decimal) -> Decimal | None:
-    """Impartire defensiva: zero/None la numitor => None (nu 0, nu inf)."""
+    """Impartire defensiva: None sau numitor <= 0 => None (nu 0, nu inf)."""
     if numerator is None or denominator is None:
         return None
     divisor = Decimal(str(denominator))
-    if divisor == 0:
+    if divisor <= 0:
         return None
     return (numerator / divisor).quantize(quant, rounding=ROUND_HALF_UP)
 

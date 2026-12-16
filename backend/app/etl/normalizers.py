@@ -90,12 +90,16 @@ def scale(value: Decimal | None, factor: Decimal | int) -> Decimal | None:
 _MULTISPACE = re.compile(r"\s+")
 
 
+# S si T cu sedila (cum vin din sursa MF) -> cu virgula (ortografia corecta).
+_SEDILA = str.maketrans("\u015e\u015f\u0162\u0163", "\u0218\u0219\u021a\u021b")
+
+
 def clean_text(value: object) -> str | None:
     """Spatii multiple/leading/trailing eliminate, BOM curatat. Ghilimelele raman (fac parte din denumire)."""
     if value is None:
         return None
     text = str(value).replace("\ufeff", "").strip()
-    text = text.replace("\xa0", " ")
+    text = text.replace("\xa0", " ").translate(_SEDILA)
     text = _MULTISPACE.sub(" ", text)
     return text or None
 
@@ -187,7 +191,7 @@ _JUDET_ALIASES: dict[str, str] = {
 }
 
 _LOCALITATE_PREFIXES = (
-    "municipiul", "municipiu", "orasul", "oras", "comuna", "satul", "sat",
+    "municipiul", "municipiu", "orasul", "oras", "comuna", "sat",
 )
 
 
@@ -223,12 +227,13 @@ def normalize_localitate(value: object, judet: str | None = None) -> str | None:
     if not text:
         return None
 
-    lowered = _key(text)
+    # Prefixul se taie doar cand e cuvant separat in textul original: "Sat-Sugatag" ramane intreg.
+    plain = strip_diacritics(text).lower()
     for prefix in _LOCALITATE_PREFIXES:
-        if lowered.startswith(prefix + " "):
+        if plain.startswith(prefix + " "):
             text = text[len(prefix) :].strip()
-            lowered = _key(text)
             break
+    lowered = _key(text)
 
     if lowered in _LOCALITATE_ALIASES:
         return _LOCALITATE_ALIASES[lowered]
