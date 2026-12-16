@@ -44,8 +44,8 @@ Rezultatul final e o aplicație web (frontend + backend pe API-uri). **Noi produ
 |---|---|---|---|
 | **T** | Inginerie de date | descarcă sursele, scrie parserii pentru bilanțuri, calculează indicatorii de profitabilitate | E1 + E3 |
 | **A** | Calitatea datelor | curăță și normalizează (CUI, CAEN, județ, localitate), ține `surse.md` la zi, raport de acoperire | E2 |
-| **E** | Forță de muncă & context local | INS TEMPO, populație, profilul economic al Galațiului, comparații județene | E4 |
-| **F** | Piețe & benchmark | gap analysis, scor de oportunitate, comparația cu orașele benchmark | E5 |
+| **E** | Forță de muncă & context local | INS TEMPO, profilul economic al Galațiului, comparații județene | E4 |
+| **F** | Piețe & benchmark | populația orașelor, gap analysis, scor de oportunitate, comparația cu orașele benchmark | E5 |
 | **R** | Raportare & interfață externă | grafice, textul raportului, dicționar de date, legătura cu QA/backend/marketing | E6 |
 
 > Identitățile reale nu se trec în repo. Fiecare membru își asumă contribuția prin inițiala din tabel.
@@ -375,10 +375,10 @@ Atenție la bănci: în 2020–2023 au alt format (fără cifră de afaceri); de
 | Etapa | Ce facem | Owner | Livrează | Termen | Status |
 |---|---|---|---|---|---|
 | E1 | Validare surse, descărcare, set derivat, definire schemă | **T** | `date/raw/2025/SHA256SUMS.txt`, `surse.md` §1, eșantionul `date/output/exemplu__firme_galati__2025.*`, arhiva `mf__date__2025__v1.zip` | de stabilit | 🟡 date, set derivat, eșantion și validarea ETL-ului backend (v1) gata; rămâne revalidarea după corecturile lor |
-| E2 | Curățare + normalizare CUI/CAEN/localitate | **A** | raport de acoperire 2025; nomenclatoarele CAEN (Rev.2, Rev.3) și de localități | de stabilit | ⬜ |
-| E3 | Indicatori profitabilitate + topuri | **T** | `date/output/mf__top_profit__2025__v1.csv`, `mf__agregat_diviziuni__2025__v1.csv` | de stabilit | 🟡 ambele fișiere gata pe 2025 (`scripts/calculeaza_indicatori_2025.py`); rămân topul băncilor și anii 2020–2024 |
-| E4 | Date INS + profil forță de muncă Galați | **E** | `date/output/ins__forta_munca__2025__v1.csv`, populația pe municipii | de stabilit | ⬜ |
-| E5 | Gap analysis + benchmark orașe + scor oportunitate | **F** | `date/output/indicator_local__2025__v1.csv` + `.json` (blocul din §9) | de stabilit | ⬜ |
+| E2 | Curățare + normalizare CUI/CAEN/localitate | **A** | raport de acoperire 2025; tabelul `stare_sursa` → `stare` (îl așteaptă backend-ul); denumirile diviziunilor CAEN; nomenclatoarele CAEN (Rev.2, Rev.3) și de localități | de stabilit | 🟡 curățarea 2025 și raportul de acoperire gata; rămân tabelul de stări și nomenclatoarele |
+| E3 | Indicatori profitabilitate + topuri | **T** | `date/output/mf__top_profit__2025__v1.csv`, `mf__agregat_diviziuni__2025__v1.csv` | de stabilit | 🟡 ambele fișiere gata pe 2025 (`scripts/calculeaza_indicatori_2025.py`); rămân numărul de firme pe oraș și diviziune (pentru E5), anii 2020–2024 și topul băncilor |
+| E4 | Date INS + profil forță de muncă Galați | **E** | `date/output/ins__forta_munca__2025__v1.csv` (salarii, șomaj, salariați pe județe) | de stabilit | ⬜ |
+| E5 | Gap analysis + benchmark orașe + scor oportunitate | **F** | populația pe municipii (Recensământ 2021, Galați + benchmark); specificația `indicator_local` cu 5 rânduri exemplu (o așteaptă backend-ul); apoi `date/output/indicator_local__2025__v1.csv` + `.json` (blocul din §9) | de stabilit | ⬜ |
 | E6 | Grafice, text raport, dicționar de date, predare backend/QA | **R** | `documentatie/dictionar-date.md`, `raport/` | de stabilit | ⬜ |
 
 Legendă: ⬜ de început · 🟡 în lucru · ✅ gata · ⛔ blocat
@@ -388,6 +388,7 @@ owner-ul etapei le poate schimba, dar anunță. Termenele se stabilesc în echip
 
 **Dependențe:** E3 are nevoie de E1 → E2 are nevoie de E1 → E5 are nevoie de E2 + E4 → E6 are nevoie de E3 + E5.
 Paralel posibil din start: **E1 (T)** și **E4 (E)** — nu depind una de alta.
+E5 poate porni fără E4: densitatea și gap-ul au nevoie doar de populație și de firmele pe oraș. Până vin datele INS, scorul e provizoriu, fără factorul forței de muncă.
 
 ---
 
