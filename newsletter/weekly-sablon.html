@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GalaBizz Weekly</title>
+<style>
+  :root{
+    --navy:#001B3A; --teal:#00958D; --teal2:#07BCA4; --bg:#EEF2F5; --card:#FFFFFF;
+    --muted:#5B6B7C; --line:#DCE3EA; --mark:#FFF3A3; --up:#0A8F5A; --down:#C0392B; --soft:#F2FAF9;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);font-family:Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--navy);line-height:1.5}
+  a{color:var(--teal)}
+  .note{max-width:680px;margin:20px auto 12px;padding:10px 16px;font-size:13px;color:var(--muted)}
+  .nl{max-width:680px;margin:0 auto 40px;background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 2px 12px rgba(0,27,58,.08)}
+  .pre{font-size:12px;color:var(--muted);padding:8px 28px;background:#F6F8FA;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  header.h{background:var(--navy);color:#fff;padding:22px 28px}
+  header.h .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+  header.h .brand{font-size:26px;font-weight:700}
+  header.h .brand span{color:var(--teal2)}
+  header.h .meta{font-size:12px;opacity:.8;text-transform:uppercase;letter-spacing:1px}
+  header.h h1{font-size:22px;margin:16px 0 0;line-height:1.3}
+  .strip{height:4px;background:linear-gradient(90deg,var(--teal),var(--teal2))}
+  section{padding:22px 28px;border-bottom:1px solid var(--line)}
+  h2{font-size:13px;text-transform:uppercase;letter-spacing:1.2px;color:var(--teal);margin:0 0 12px;display:flex;justify-content:space-between;align-items:baseline}
+  h2 small{font-size:11px;color:var(--muted);letter-spacing:0;text-transform:none;font-weight:400}
+  h3{font-size:17px;margin:0 0 6px;line-height:1.35}
+  p{margin:0 0 10px;font-size:15px}
+  .small{font-size:13px;color:var(--muted)}
+  .x{background:var(--mark);padding:0 3px;border-radius:2px}
+  .toc{list-style:none;padding:0;margin:10px 0 0;font-size:14px;columns:2;column-gap:20px}
+  .toc li{padding:2px 0}
+  .toc li::before{content:"→ ";color:var(--teal)}
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .kpi{border:1px solid var(--line);border-radius:8px;padding:12px}
+  .kpi .v{font-size:20px;font-weight:700;line-height:1.2}
+  .kpi .d{font-size:12px;margin-top:2px}
+  .kpi .l{font-size:12px;color:var(--muted);margin-top:4px}
+  .up{color:var(--up);font-weight:600} .down{color:var(--down);font-weight:600}
+  ul.news{list-style:none;padding:0;margin:0}
+  ul.news li{padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+  ul.news li:first-child{border-top:none;padding-top:0}
+  .tag{display:inline-block;font-size:11px;font-weight:600;color:#fff;background:var(--teal);border-radius:3px;padding:1px 6px;margin-right:6px;vertical-align:1px}
+  .tag.nat{background:var(--navy)} .tag.eu{background:#4A6B8A}
+  .src{font-size:12px;color:var(--muted)}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th{text-align:left;font-size:12px;color:var(--muted);font-weight:600;border-bottom:2px solid var(--line);padding:6px 4px}
+  td{padding:8px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+  td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+  .mv{font-size:12px;white-space:nowrap}
+  .bars .row{display:flex;align-items:center;gap:10px;margin:7px 0;font-size:14px}
+  .bars .lab{width:170px;flex:none}
+  .bars .track{flex:1;background:#EEF2F5;border-radius:4px;height:14px;overflow:hidden}
+  .bars .fill{height:100%;background:linear-gradient(90deg,var(--teal),var(--teal2))}
+  .bars .val{width:64px;text-align:right;font-variant-numeric:tabular-nums}
+  .box{background:var(--soft);border-left:4px solid var(--teal);padding:16px 18px;border-radius:0 8px 8px 0}
+  .why{margin-top:8px;font-size:14px}
+  .profile{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;font-size:14px;margin:10px 0}
+  .profile div span{color:var(--muted);display:block;font-size:12px}
+  .cal{width:100%}
+  .cal td:first-child{width:90px;font-weight:600;white-space:nowrap}
+  .fact{display:flex;gap:14px;align-items:center}
+  .fact .big{font-size:36px;font-weight:700;color:var(--teal);line-height:1;flex:none}
+  .cta{display:inline-block;background:var(--teal);color:#fff !important;text-decoration:none;padding:10px 18px;border-radius:6px;font-weight:600;font-size:14px}
+  .poll a{display:inline-block;border:1px solid var(--teal);color:var(--teal);text-decoration:none;border-radius:6px;padding:6px 12px;margin:4px 6px 0 0;font-size:14px}
+  footer.f{background:#F6F8FA;padding:18px 28px;font-size:12px;color:var(--muted)}
+  footer.f b{color:var(--navy)}
+  @media (max-width:560px){
+    header.h,section,footer.f,.pre{padding-left:18px;padding-right:18px}
+    .kpis{grid-template-columns:1fr 1fr}
+    .toc{columns:1}
+    .bars .lab{width:110px;font-size:13px}
+    .profile{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<div class="note">Șablon de ediție. Tot ce e <span class="x">marcat cu galben</span> se înlocuiește în fiecare săptămână cu date reale și verificate. Regulile pentru fiecare secțiune sunt în <b>ghid-weekly.md</b>.</div>
+
+<article class="nl">
+
+  <div class="pre">
+    <span>Economia Galațiului, în fiecare vineri la prânz</span>
+    <a href="#">Deschide în browser</a>
+  </div>
+
+  <header class="h">
+    <div class="top">
+      <div class="brand">Gala<span>Bizz</span> Weekly</div>
+      <div class="meta">Nr. <span class="x">12</span> · <span class="x">Vineri, 18 decembrie 2026</span></div>
+    </div>
+    <h1><span class="x">Port aglomerat, IT în creștere și un nou termen fiscal: ce contează săptămâna asta</span></h1>
+  </header>
+  <div class="strip"></div>
+
+  <!-- 1. DESCHIDERE -->
+  <section>
+    <p>Bună ziua! <span class="x">Săptămâna aceasta au apărut bilanțurile preliminare pe trimestrul III, iar cifrele arată un județ care crește, dar inegal: logistica și IT-ul trag în sus, comerțul mic stagnează.</span></p>
+    <p class="small">În ediția de azi · 5 minute de citit</p>
+    <ul class="toc">
+      <li>Cifrele săptămânii</li>
+      <li>Știri pe scurt</li>
+      <li>Clasamentul săptămânii</li>
+      <li>Domeniul săptămânii</li>
+      <li>Tendința săptămânii</li>
+      <li>Firma săptămânii</li>
+      <li>Calendarul antreprenorului</li>
+      <li>Știai că?</li>
+    </ul>
+  </section>
+
+  <!-- 2. CIFRE -->
+  <section>
+    <h2>Cifrele săptămânii <small>față de anul trecut</small></h2>
+    <div class="kpis">
+      <div class="kpi"><div class="v"><span class="x">14.820</span></div><div class="d up"><span class="x">▲ 3,1%</span></div><div class="l">firme active în județ</div></div>
+      <div class="kpi"><div class="v"><span class="x">38,6 mld</span></div><div class="d up"><span class="x">▲ 6,4%</span></div><div class="l">lei, cifra de afaceri totală</div></div>
+      <div class="kpi"><div class="v"><span class="x">63%</span></div><div class="d down"><span class="x">▼ 1,2 pp</span></div><div class="l">firme cu profit</div></div>
+      <div class="kpi"><div class="v"><span class="x">412</span></div><div class="d up"><span class="x">▲ 8%</span></div><div class="l">firme noi înființate luna trecută</div></div>
+    </div>
+    <p class="small" style="margin-top:10px">Surse: bilanțuri ANAF, ONRC. Prelucrare GalaBizz.</p>
+  </section>
+
+  <!-- 3. STIRI -->
+  <section>
+    <h2>Știri pe scurt</h2>
+    <ul class="news">
+      <li><span class="tag">GALAȚI</span><b><span class="x">Traficul de mărfuri prin portul Galați a crescut în trimestrul III.</span></b> <span class="x">Câștigă firmele de logistică și depozitare din zona portului.</span><br><span class="src">Sursa: <span class="x">[link]</span></span></li>
+      <li><span class="tag">GALAȚI</span><b><span class="x">Primăria a lansat licitația pentru reabilitarea a 12 străzi.</span></b> <span class="x">O oportunitate pentru firmele locale de construcții. Ofertele se depun până la 15 ianuarie.</span><br><span class="src">Sursa: <span class="x">[link SEAP]</span></span></li>
+      <li><span class="tag nat">ROMÂNIA</span><b><span class="x">Ce se schimbă la impozitul pe microîntreprinderi din ianuarie.</span></b> <span class="x">Ce trebuie să verifice o firmă mică înainte de primul termen.</span><br><span class="src">Sursa: <span class="x">[link Monitorul Oficial]</span></span></li>
+      <li><span class="tag nat">ROMÂNIA</span><b><span class="x">BNR a menținut dobânda de politică monetară.</span></b> <span class="x">Creditele pentru firme rămân la fel de scumpe în primul trimestru.</span><br><span class="src">Sursa: <span class="x">[link BNR]</span></span></li>
+      <li><span class="tag eu">FONDURI</span><b><span class="x">Se deschide un apel PR Sud-Est pentru IMM-uri.</span></b> <span class="x">Cine poate aplica, valoarea maximă și termenul.</span><br><span class="src">Sursa: <span class="x">[link ADR Sud-Est]</span></span></li>
+    </ul>
+  </section>
+
+  <!-- 4. CLASAMENT -->
+  <section>
+    <h2>Clasamentul săptămânii <small><span class="x">Top 10 după profit net, 2025</span></small></h2>
+    <table>
+      <tr><th>#</th><th>Firmă</th><th>Domeniu</th><th class="n">Profit net</th><th class="n">Față de 2024</th></tr>
+      <tr><td>1</td><td><span class="x">Firma A SRL</span></td><td>Metalurgie</td><td class="n"><span class="x">48,2 mil.</span></td><td class="n mv up"><span class="x">▲ 12%</span></td></tr>
+      <tr><td>2</td><td><span class="x">Firma B SA</span></td><td>Construcții navale</td><td class="n"><span class="x">31,7 mil.</span></td><td class="n mv down"><span class="x">▼ 4%</span></td></tr>
+      <tr><td>3</td><td><span class="x">Firma C SRL</span></td><td>Comerț cu ridicata</td><td class="n"><span class="x">22,9 mil.</span></td><td class="n mv up"><span class="x">▲ 7%</span></td></tr>
+      <tr><td>4</td><td><span class="x">Firma D SRL</span></td><td>Logistică</td><td class="n"><span class="x">15,4 mil.</span></td><td class="n mv up"><span class="x">▲ 21%</span></td></tr>
+      <tr><td>5</td><td><span class="x">Firma E SRL</span></td><td>IT</td><td class="n"><span class="x">9,8 mil.</span></td><td class="n mv up"><span class="x">▲ 34%</span></td></tr>
+      <tr><td>6</td><td><span class="x">Firma F SRL</span></td><td>Agricultură</td><td class="n"><span class="x">8,1 mil.</span></td><td class="n mv down"><span class="x">▼ 9%</span></td></tr>
+      <tr><td>7</td><td><span class="x">Firma G SRL</span></td><td>Construcții</td><td class="n"><span class="x">7,6 mil.</span></td><td class="n mv up"><span class="x">▲ 3%</span></td></tr>
+      <tr><td>8</td><td><span class="x">Firma H SRL</span></td><td>Distribuție alimente</td><td class="n"><span class="x">6,9 mil.</span></td><td class="n mv up"><span class="x">▲ 5%</span></td></tr>
+      <tr><td>9</td><td><span class="x">Firma I SRL</span></td><td>Energie</td><td class="n"><span class="x">6,2 mil.</span></td><td class="n mv up"><span class="x">▲ 48%</span></td></tr>
+      <tr><td>10</td><td><span class="x">Firma J SRL</span></td><td>Sănătate</td><td class="n"><span class="x">5,4 mil.</span></td><td class="n mv up"><span class="x">▲ 11%</span></td></tr>
+    </table>
+    <p class="small" style="margin-top:8px">Sume în lei. Clasamentul se schimbă în fiecare săptămână: profit, cifră de afaceri, angajați, creștere.</p>
+    <p style="margin-top:12px"><a class="cta" href="#">Vezi clasamentul complet</a></p>
+  </section>
+
+  <!-- 5. DOMENIU -->
+  <section>
+    <h2>Domeniul săptămânii · <span class="x">Transport și logistică</span></h2>
+    <p><span class="x">Profit net cumulat pe ani, în milioane de lei:</span></p>
+    <div class="bars">
+      <div class="row"><div class="lab">2021</div><div class="track"><div class="fill" style="width:58%"></div></div><div class="val"><span class="x">84</span></div></div>
+      <div class="row"><div class="lab">2022</div><div class="track"><div class="fill" style="width:70%"></div></div><div class="val"><span class="x">101</span></div></div>
+      <div class="row"><div class="lab">2023</div><div class="track"><div class="fill" style="width:76%"></div></div><div class="val"><span class="x">110</span></div></div>
+      <div class="row"><div class="lab">2024</div><div class="track"><div class="fill" style="width:85%"></div></div><div class="val"><span class="x">123</span></div></div>
+      <div class="row"><div class="lab">2025</div><div class="track"><div class="fill" style="width:100%"></div></div><div class="val"><span class="x">145</span></div></div>
+    </div>
+    <p style="margin-top:10px"><span class="x">Al cincilea an consecutiv de creștere. Domeniul are 640 de firme, dar primele 10 fac jumătate din profit.</span></p>
+  </section>
+
+  <!-- 6. TENDINTA -->
+  <section>
+    <h2>Tendința săptămânii</h2>
+    <div class="box">
+      <h3><span class="x">IT-ul local crește de trei ori mai repede decât media județului</span></h3>
+      <p><span class="x">Firmele de software din Galați au raportat o creștere a cifrei de afaceri de 18%, față de 6,4% media județului. Cele mai multe au sub 10 angajați și lucrează pentru clienți din afara țării.</span></p>
+      <p class="why"><b>De ce contează:</b> <span class="x">domeniul nu depinde de piața locală, deci e mai puțin afectat dacă economia orașului încetinește.</span></p>
+    </div>
+  </section>
+
+  <!-- 7. FIRMA -->
+  <section>
+    <h2>Firma săptămânii</h2>
+    <h3><span class="x">Firma K SRL</span> · <span class="x">producție de mobilier</span></h3>
+    <div class="profile">
+      <div><span>Înființată</span><span class="x">2016</span></div>
+      <div><span>Angajați</span><span class="x">47</span></div>
+      <div><span>Cifra de afaceri 2025</span><span class="x">18,3 mil. lei (▲ 26%)</span></div>
+      <div><span>Profit net 2025</span><span class="x">2,1 mil. lei</span></div>
+    </div>
+    <p><b>De ce am ales-o:</b> <span class="x">cea mai mare creștere din domeniu în ultimii trei ani, cu export în 4 țări.</span></p>
+    <p><a href="#">Vezi profilul complet în GalaBizz →</a></p>
+  </section>
+
+  <!-- 8. CALENDAR -->
+  <section>
+    <h2>Calendarul antreprenorului <small>de verificat pe anaf.ro</small></h2>
+    <table class="cal">
+      <tr><td><span class="x">25 dec.</span></td><td><span class="x">Declarația 112 și plata contribuțiilor pentru noiembrie</span></td></tr>
+      <tr><td><span class="x">25 dec.</span></td><td><span class="x">Decontul de TVA (D300) pentru noiembrie</span></td></tr>
+      <tr><td><span class="x">15 ian.</span></td><td><span class="x">Termen depunere oferte, licitația pentru reabilitarea străzilor</span></td></tr>
+    </table>
+  </section>
+
+  <!-- 9. STIAI CA -->
+  <section>
+    <h2>Știai că?</h2>
+    <div class="fact">
+      <div class="big"><span class="x">1 din 4</span></div>
+      <p style="margin:0"><span class="x">firme din Galați are un singur angajat sau niciunul. Sunt mai ales PFA-uri transformate în SRL și firme de servicii.</span></p>
+    </div>
+  </section>
+
+  <!-- 10. FEEDBACK -->
+  <section class="poll">
+    <h2>Ți-a fost util?</h2>
+    <p style="margin-bottom:4px">Un click ne ajută să facem ediția următoare mai bună:</p>
+    <a href="#">👍 Da</a><a href="#">😐 Așa și așa</a><a href="#">👎 Nu</a>
+    <p class="small" style="margin-top:12px">Ai o știre sau o întrebare despre economia Galațiului? Răspunde direct la acest email.</p>
+  </section>
+
+  <footer class="f">
+    <b>GalaBizz</b> · Business Intelligence &amp; Opportunities<br>
+    Datele provin din surse publice (ANAF, ONRC, data.gov.ro, INS) și sunt prelucrate de echipa GalaBizz. Nu reprezintă recomandări de investiții.<br>
+    Primești acest email pentru că te-ai abonat pe <span class="x">galabizz.ro</span>. <a href="#">Dezabonare</a> · <a href="#">Trimite unui prieten</a>
+  </footer>
+</article>
+
+</body>
+</html>
