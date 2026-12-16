@@ -242,6 +242,13 @@ def normalize_localitate(value: object, judet: str | None = None) -> str | None:
 # --------------------------------------------------------------------------- #
 
 _STARE_MAP: dict[str, str] = {
+    # Valorile din identificarea MF. Active: aceeasi regula ca la Data Analysis.
+    "inregistrat": "activa",
+    "transfer sosire": "activa",
+    "reluare activitate": "activa",
+    "suspendare activitate": "suspendata",
+    "radiere": "radiata",
+    # Variante folosite in alte surse.
     "inmatriculat": "activa",
     "inmatriculata": "activa",
     "activa": "activa",
@@ -261,8 +268,8 @@ _STARE_MAP: dict[str, str] = {
 
 
 def normalize_stare(value: object) -> str:
-    """Starea firmei intr-un vocabular inchis; necunoscut -> 'unknown'."""
+    """Starea firmei intr-un vocabular inchis; altceva -> 'necunoscut'."""
     text = clean_text(value)
     if not text:
-        return "unknown"
-    return _STARE_MAP.get(_key(text), "unknown")
+        return "necunoscut"
+    return _STARE_MAP.get(_key(text), "necunoscut")

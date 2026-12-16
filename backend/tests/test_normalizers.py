@@ -100,8 +100,14 @@ def test_normalize_localitate_strips_admin_prefix() -> None:
         ("RADIAT", "radiata"),
         ("SUSPENDAT", "suspendata"),
         ("REORGANIZARE", "insolventa"),
-        ("", "unknown"),
-        ("ceva necunoscut", "unknown"),
+        ("INREGISTRAT", "activa"),
+        ("TRANSFER(SOSIRE)", "activa"),
+        ("RELUARE ACTIVITATE", "activa"),
+        ("SUSPENDARE ACTIVITATE", "suspendata"),
+        ("RADIERE", "radiata"),
+        ("LICHIDAT", "necunoscut"),
+        ("", "necunoscut"),
+        ("ceva necunoscut", "necunoscut"),
     ],
 )
 def test_normalize_stare(raw: str, expected: str) -> None:

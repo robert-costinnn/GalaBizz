@@ -32,6 +32,7 @@ OUTPUT_COLUMNS: tuple[str, ...] = (
     "judet",
     "localitate",
     "stare",
+    "stare_sursa",
     "an_fiscal",
     "cifra_afaceri",
     "profit_net_brut",
@@ -59,7 +60,8 @@ class FirmaRecord:
     domeniu: str | None = None
     judet: str | None = None
     localitate: str | None = None
-    stare: str = "unknown"
+    stare: str = "necunoscut"
+    stare_sursa: str | None = None
     an_fiscal: int | None = None
     cifra_afaceri: Decimal | None = None
     profit_net_brut: Decimal | None = None
@@ -226,6 +228,7 @@ class EtlPipeline:
             record.judet = judet
             record.localitate = normalizers.normalize_localitate(raw.localitate, judet)
             record.stare = normalizers.normalize_stare(raw.stare)
+            record.stare_sursa = normalizers.clean_text(raw.stare)
             matched += 1
 
         self.report.citite["identificare_linii"] = read
@@ -347,6 +350,7 @@ def record_to_json(record: FirmaRecord) -> dict[str, object]:
         "judet": record.judet,
         "localitate": record.localitate,
         "stare": record.stare,
+        "stare_sursa": record.stare_sursa,
         "an_fiscal": record.an_fiscal,
         "cifra_afaceri": _json_number(record.cifra_afaceri),
         "profit_net": _json_number(record.profit_net),
