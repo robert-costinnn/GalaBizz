@@ -12,22 +12,24 @@ from decimal import Decimal
 MAX_REASONABLE_VALUE = Decimal("1_000_000_000_000")  # 1 trilion RON - plafon de bun simt
 
 
-def cui_control_digit(cui: int) -> int:
-    """Cifra de control CUI, algoritmul oficial (modul 11, ponderi 1..9).
+# Cheia oficiala de control, aliniata la dreapta peste cifrele CUI-ului fara ultima.
+CUI_CONTROL_KEY = "753217532"
 
-    Valideaza: OMV Petrom (1590082), Hidroelectrica (13267213).
+
+def cui_control_digit(cui: int) -> int:
+    """Intoarce cifra de control daca CUI-ul este valid, altfel -1.
+
+    Cifrele (fara cea de control) se completeaza cu zerouri la stanga pana la 9,
+    se inmultesc cu cheia 753217532, suma se inmulteste cu 10 si se ia restul
+    impartirii la 11 (restul 10 inseamna cifra de control 0).
     """
-    digits = [int(ch) for ch in str(abs(int(cui)))]
-    if len(digits) < 2:
+    text = str(abs(int(cui)))
+    if not 2 <= len(text) <= 10:
         return -1
-    control = digits[-1]
-    total = 0
-    for position, digit in enumerate(reversed(digits[:-1]), start=1):
-        total += digit * ((position - 1) % 9 + 1)
-    remainder = (total * 10) % 11
-    if remainder == 10:
-        remainder = 0
-    return remainder if remainder == control else -1
+    body = text[:-1].rjust(len(CUI_CONTROL_KEY), "0")
+    total = sum(int(digit) * int(weight) for digit, weight in zip(body, CUI_CONTROL_KEY))
+    expected = total * 10 % 11 % 10
+    return expected if expected == int(text[-1]) else -1
 
 
 def is_valid_cui(cui: int | None) -> bool:

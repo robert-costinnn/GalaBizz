@@ -51,6 +51,10 @@ _IDENT_ALIASES: dict[str, tuple[str, ...]] = {
 
 _IDENT_FALLBACK = {"cui": 0, "denumire": 1, "judet": 2, "localitate": 3, "stare": 4}
 
+class FisierNepotrivit(ValueError):
+    """Fisierul nu are forma asteptata; importul se opreste in loc sa produca date gresite."""
+
+
 _HEADER_HINTS = ("cui", "cod fiscal", "denumire", "caen", "judet", "localitate", "stare")
 
 
@@ -133,6 +137,14 @@ def _is_header(cells: tuple[str, ...]) -> bool:
     return hits >= 2
 
 
+def _quoting(delimiter: str) -> int:
+    """Fisierele MF cu `^` nu folosesc ghilimele ca delimitator de camp: sunt text din denumire.
+
+    Altfel o ghilimea neinchisa inghite liniile urmatoare pana la urmatoarea ghilimea.
+    """
+    return csv.QUOTE_NONE if delimiter == "^" else csv.QUOTE_MINIMAL
+
+
 def sniff(path: str | Path) -> FileProfile:
     """Detecteaza encoding, separator, header si numarul de coloane."""
     path = Path(path)
@@ -143,7 +155,9 @@ def sniff(path: str | Path) -> FileProfile:
     rows: list[tuple[str, ...]] = []
     for line in lines[:5]:
         try:
-            rows.append(tuple(next(csv.reader([line], delimiter=delimiter))))
+            rows.append(tuple(next(csv.reader(
+                [line], delimiter=delimiter, quoting=_quoting(delimiter)
+            ))))
         except (csv.Error, StopIteration):  # linie trunchiata in eșantion
             continue
 
@@ -168,7 +182,9 @@ def sniff(path: str | Path) -> FileProfile:
 def iter_rows(profile: FileProfile) -> Iterator[tuple[int, list[str]]]:
     """Itereaza randurile utile (fara header), cu numarul liniei din fisier."""
     with profile.path.open("r", encoding=profile.encoding, errors="replace", newline="") as handle:
-        reader = csv.reader(handle, delimiter=profile.delimiter)
+        reader = csv.reader(
+            handle, delimiter=profile.delimiter, quoting=_quoting(profile.delimiter)
+        )
         for line_no, cells in enumerate(reader, start=1):
             if not any(cell.strip() for cell in cells):
                 continue  # linii goale
@@ -194,12 +210,14 @@ def _resolve_columns(
                     break
         missing = [name for name in aliases if name not in mapping]
         if missing:
-            logger.warning("%s: coloane lipsa in header: %s -> folosesc pozitional",
-                           eticheta, missing)
-            for name in missing:
-                mapping[name] = fallback[name]
+            cautate = ", ".join(f"{name} ({aliases[name][0]})" for name in missing)
+            raise FisierNepotrivit(f"{eticheta}: nu gasesc coloanele: {cautate}")
         return mapping
 
+    if profile.n_columns != len(fallback_columns := range(max(fallback.values()) + 1)):
+        raise FisierNepotrivit(
+            f"{eticheta}: fisier fara antet, cu {profile.n_columns} coloane in loc de {len(fallback_columns)}"
+        )
     logger.warning("%s: fara header, folosesc maparea pozitionala (de confirmat in E1)",
                    eticheta)
     return dict(fallback)

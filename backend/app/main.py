@@ -1,7 +1,6 @@
 """Punct de intrare API (owner: Membrul 2).
 
-Acesta este doar un schelet functional ca echipa sa poata rula proiectul.
-Membrul 2 inlocuieste `/health` cu routerele reale din `app/routes/`.
+Routerele sunt definite in `app/routes/` si incluse aici.
 """
 
 from __future__ import annotations
@@ -10,6 +9,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import settings
+from app.routes.health import router as health_router
 from app.utils.logging import setup_logging
 
 setup_logging(settings.log_level)
@@ -28,8 +28,4 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-
-@app.get("/health", tags=["meta"])
-def health() -> dict[str, str]:
-    """Health check pentru Docker / CI / Render."""
-    return {"status": "ok", "env": settings.app_env}
+app.include_router(health_router)

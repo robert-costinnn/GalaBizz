@@ -37,7 +37,7 @@ class Firma(Base):
     domeniu: Mapped[str | None] = mapped_column(String(128), index=True)
     judet: Mapped[str | None] = mapped_column(String(64), index=True)
     localitate: Mapped[str | None] = mapped_column(String(128), index=True)
-    stare: Mapped[str] = mapped_column(String(24), default="unknown", index=True)
+    stare: Mapped[str] = mapped_column(String(24), default="necunoscut", index=True)
 
     creat_la: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
     actualizat_la: Mapped[datetime] = mapped_column(
