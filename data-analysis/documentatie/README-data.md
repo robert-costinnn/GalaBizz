@@ -301,7 +301,8 @@ Le distribuie **T**, într-o singură arhivă: `mf__date_complete__2020_2025__v1
 Ea înlocuiește arhivele `mf__date__2025__v1.zip` și `mf__bilanturi__2020_2025__v1.zip`; cine le are deja nu trebuie
 să șteargă nimic, fișierele comune sunt identice.
 
-**Cum o obții:** cere linkul direct lui **T**. Nu regenera datele singur fără să anunți, ca toată echipa
+**Descărcare:** [SwissTransfer](https://www.swisstransfer.com/dl/01a27f52-595f-7a9f-815b-fa4b35f40679) (urcată pe 16.12.2026, **expiră în jur de 31.12.2026**). După expirare,
+cere link nou de la **T**. Nu regenera datele singur fără să anunți, ca toată echipa
 să lucreze pe aceeași versiune. Pentru grafice și scor nu ai nevoie de arhivă: cifrele calculate sunt în `date/output/`.
 
 Verifică întâi că e exact arhiva trimisă de T:
@@ -332,6 +333,32 @@ Verificarea fișierelor, în Git Bash: `cd data-analysis/date && sha256sum -c st
 Numele, județul și starea sunt din identificarea 2026. Firmele închise între timp pot să nu aibă nume
 (15,8% din firme în 2020, 4,5% în 2024, 1,1% în 2025); bilanțul lor e complet.
 Când T trimite o versiune nouă, o anunță pe grup.
+
+#### Pentru agenți AI care lucrează cu datele
+
+1. **Ai nevoie de arhivă?** Pentru topuri, domenii și evoluție, nu: citește CSV-urile din `data-analysis/date/output/`.
+   Arhiva trebuie doar pentru calcule noi la nivel de firmă (de exemplu firme pe oraș și domeniu).
+2. **Descărcarea** se face din pagina de mai sus, cu un browser; accesul direct la API-ul SwissTransfer răspunde 403.
+   Dacă nu ai browser, cere-i utilizatorului să o descarce. Sunt ~673 MB arhivați și ~1,7 GB dezarhivați.
+3. **Verifică SHA-256** (valoarea de mai sus) înainte de dezarhivare. Dacă diferă, oprește-te.
+4. **Dezarhivează în `data-analysis/date/`.** `raw/` și `staging/` sunt ignorate de git: nu le adăuga cu `git add -f`.
+5. **De unde începi:**
+   - un singur an, toate coloanele: `staging/mf__firme_identificate__<an>__v1_parte*.csv` (citește toate părțile);
+   - mai mulți ani: `staging/mf__firme_serie__2020_2025__v1.csv`, legat prin `cui` de `mf__firme_identitate__2020_2025__v1.csv`;
+   - orașe, pe 2025: `staging/mf__firme_curate__2025__v1_parte*.csv`, singurul set cu localitățile curățate complet.
+6. **Reguli de citire** (greșelile frecvente):
+   - UTF-8, separator `,`; codul CAEN se citește ca **text** (`0111`, nu `111`);
+   - câmp gol = lipsă, **nu 0**; sume în lei, nu în mii de lei;
+   - în seturile `identificate`, rezultatul net = `profit_net − pierdere_neta`; în `curate` și în serie, `profit_net` e deja calculat;
+   - în serie, sari peste rândurile cu `valoare_suspecta = cifra_afaceri`, iar la `nr_salariati` ignoră doar salariații;
+   - numele, județul și starea sunt din 2026; lipsa lor nu înseamnă că firma nu a existat;
+   - comparațiile pe domenii se fac pe diviziune (2 cifre), dar nu pentru 45, 46, 47 și 95 între 2024 și 2025;
+   - pentru Galați în timp, arată și varianta fără Liberty (CUI 1639739), care nu are bilanț pe 2025;
+   - băncile sunt separate, iar coloanele lor diferă între ani.
+7. **Refacerea datelor:** `scripts/construieste_seturi_identificate.py`, `curatare_firme_2025.awk`, `construieste_serie_2020_2025.py` și
+   `calculeaza_indicatori_2025.py`; intrările și regulile sunt în antetul fiecăruia. Fișierele MF de identificare nu sunt în arhivă
+   (linkurile sunt în [`surse.md`](surse.md), secțiunea 2).
+8. Nu publica nume de persoane fizice: în setul 2025 există 7 plătitori marcați PF în identificare.
 
 ---
 
