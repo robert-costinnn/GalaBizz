@@ -51,6 +51,10 @@ _IDENT_ALIASES: dict[str, tuple[str, ...]] = {
 
 _IDENT_FALLBACK = {"cui": 0, "denumire": 1, "judet": 2, "localitate": 3, "stare": 4}
 
+class FisierNepotrivit(ValueError):
+    """Fisierul nu are forma asteptata; importul se opreste in loc sa produca date gresite."""
+
+
 _HEADER_HINTS = ("cui", "cod fiscal", "denumire", "caen", "judet", "localitate", "stare")
 
 
@@ -206,12 +210,14 @@ def _resolve_columns(
                     break
         missing = [name for name in aliases if name not in mapping]
         if missing:
-            logger.warning("%s: coloane lipsa in header: %s -> folosesc pozitional",
-                           eticheta, missing)
-            for name in missing:
-                mapping[name] = fallback[name]
+            cautate = ", ".join(f"{name} ({aliases[name][0]})" for name in missing)
+            raise FisierNepotrivit(f"{eticheta}: nu gasesc coloanele: {cautate}")
         return mapping
 
+    if profile.n_columns != len(fallback_columns := range(max(fallback.values()) + 1)):
+        raise FisierNepotrivit(
+            f"{eticheta}: fisier fara antet, cu {profile.n_columns} coloane in loc de {len(fallback_columns)}"
+        )
     logger.warning("%s: fara header, folosesc maparea pozitionala (de confirmat in E1)",
                    eticheta)
     return dict(fallback)
