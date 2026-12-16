@@ -374,9 +374,9 @@ Atenție la bănci: în 2020–2023 au alt format (fără cifră de afaceri); de
 
 | Etapa | Ce facem | Owner | Livrează | Termen | Status |
 |---|---|---|---|---|---|
-| E1 | Validare surse, descărcare, set derivat, definire schemă | **T** | `date/raw/2025/SHA256SUMS.txt`, `surse.md` §1, eșantionul `date/output/exemplu__firme_galati__2025.*`, arhiva `mf__date__2025__v1.zip` | de stabilit | 🟡 date, set derivat și eșantion gata; rămâne validarea ETL-ului backend pe toate fișierele |
+| E1 | Validare surse, descărcare, set derivat, definire schemă | **T** | `date/raw/2025/SHA256SUMS.txt`, `surse.md` §1, eșantionul `date/output/exemplu__firme_galati__2025.*`, arhiva `mf__date__2025__v1.zip` | de stabilit | 🟡 date, set derivat, eșantion și validarea ETL-ului backend (v1) gata; rămâne revalidarea după corecturile lor |
 | E2 | Curățare + normalizare CUI/CAEN/localitate | **A** | raport de acoperire 2025; nomenclatoarele CAEN (Rev.2, Rev.3) și de localități | de stabilit | ⬜ |
-| E3 | Indicatori profitabilitate + topuri | **T** | `date/output/mf__top_profit__2025__v1.csv`, `mf__agregat_diviziuni__2025__v1.csv` | de stabilit | ⬜ |
+| E3 | Indicatori profitabilitate + topuri | **T** | `date/output/mf__top_profit__2025__v1.csv`, `mf__agregat_diviziuni__2025__v1.csv` | de stabilit | 🟡 ambele fișiere gata pe 2025 (`scripts/calculeaza_indicatori_2025.py`); rămân topul băncilor și anii 2020–2024 |
 | E4 | Date INS + profil forță de muncă Galați | **E** | `date/output/ins__forta_munca__2025__v1.csv`, populația pe municipii | de stabilit | ⬜ |
 | E5 | Gap analysis + benchmark orașe + scor oportunitate | **F** | `date/output/indicator_local__2025__v1.csv` + `.json` (blocul din §9) | de stabilit | ⬜ |
 | E6 | Grafice, text raport, dicționar de date, predare backend/QA | **R** | `documentatie/dictionar-date.md`, `raport/` | de stabilit | ⬜ |
