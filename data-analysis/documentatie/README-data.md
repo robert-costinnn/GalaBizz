@@ -242,13 +242,16 @@ Băncile (`web_instit_de_credit`) au alt format (rezultat în `I22`, CA în `I23
 | Câmp | Tip | Reguli |
 |---|---|---|
 | `localitate` | text | Galați + orașele benchmark (§5) |
-| `cod_caen` | text | nivelul (diviziune sau clasă) îl stabilește F odată cu formula scorului (D3 în `DIRECTIE.md` al backend-ului); recomandarea e diviziunea |
-| `firme_la_1000_locuitori` | number | densitatea din §7 |
-| `benchmark` | number | densitatea de referință (media orașelor benchmark) |
+| `cod_caen` | text(2) | diviziunea CAEN, ca text (`01`, nu `1`) |
+| `nr_firme` | int | firme active cu cifra de afaceri > 0, cu sediul în localitate; `0` e valoare reală (în API: `companiesCount`) |
+| `firme_la_1000_locuitori` | number | densitatea din §7; populația rezidentă, RPL 2021 |
+| `benchmark` | number | media densităților din celelalte 7 orașe (mediana e în câmpul `benchmark_mediana`) |
 | `gap` | number | `benchmark − firme_la_1000_locuitori` |
-| `scor_oportunitate` | number | formula din §7, normalizată |
+| `scor_oportunitate` | number | formula din §7, normalizată 0–1; provizoriu, fără forța de muncă; `null` sub pragul minim |
+| `incredere` | text | `scazuta` / `medie` / `ridicata`, după volumul din orașele de comparație (în API: `confidence`) |
 
 Îl calculăm noi și îl livrăm ca fișier; backend-ul îl încarcă într-un tabel separat, fără să-l recalculeze.
+Specificația completă (exemple, reguli, pragul minim D3 = 100 de firme): [`specificatie-indicator_local.md`](specificatie-indicator_local.md).
 
 ### Reguli comune
 
@@ -370,7 +373,7 @@ Când T trimite o versiune nouă, o anunță pe grup.
 | E2 | Curățare + normalizare CUI/CAEN/localitate | **A** | raport de acoperire 2025; tabelul `stare_sursa` → `stare` (îl așteaptă backend-ul); denumirile diviziunilor CAEN; nomenclatoarele CAEN (Rev.2, Rev.3) și de localități | de stabilit | 🟡 curățarea 2025 și raportul de acoperire gata; rămân tabelul de stări și nomenclatoarele |
 | E3 | Indicatori profitabilitate + topuri | **T** | `date/output/mf__top_profit__2025__v1.csv`, `mf__agregat_diviziuni__2025__v1.csv`, `mf__evolutie__2020_2025__v1.csv`, `mf__evolutie_diviziuni__2020_2025__v1.csv`, `mf__top_profit__2020_2024__v1.csv` | de stabilit | 🟡 2025 și evoluția 2020–2025 gata; rămân numărul de firme pe oraș și diviziune (pentru E5) și topul băncilor |
 | E4 | Date INS + profil forță de muncă Galați | **E** | `date/output/ins__forta_munca__2025__v1.csv` (salarii, șomaj, salariați pe județe) | de stabilit | ⬜ |
-| E5 | Gap analysis + benchmark orașe + scor oportunitate | **F** | populația pe municipii (Recensământ 2021, Galați + benchmark); specificația `indicator_local` cu 5 rânduri exemplu (o așteaptă backend-ul); apoi `date/output/indicator_local__2025__v1.csv` + `.json` (blocul din §9) | de stabilit | ⬜ |
+| E5 | Gap analysis + benchmark orașe + scor oportunitate | **F** | populația pe municipii (Recensământ 2021, Galați + benchmark); specificația `indicator_local` cu 5 rânduri exemplu (o așteaptă backend-ul); apoi `date/output/indicator_local__2025__v1.csv` + `.json` (blocul din §9) | de stabilit | 🟡 populația, specificația și `indicator_local__2025__v1` gata (prag D3 = 100); rămâne factorul forței de muncă (după E4) |
 | E6 | Grafice, text raport, dicționar de date, predare backend/QA | **R** | `documentatie/dictionar-date.md`, `raport/` | de stabilit | ⬜ |
 
 Legendă: ⬜ de început · 🟡 în lucru · ✅ gata · ⛔ blocat
