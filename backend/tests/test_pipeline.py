@@ -54,10 +54,10 @@ def test_drops_invalid_cui_but_keeps_evidence(result) -> None:
 def test_missing_financials_are_none_not_zero(result) -> None:
     records, _, _, _ = result
     by_cui = {record.cui: record for record in records}
-    assert by_cui[1008].cifra_afaceri is None
-    assert by_cui[1008].profit_net is None
-    assert by_cui[1008].marja_net is None
-    assert by_cui[5553].profit_net is None
+    assert by_cui[1006].cifra_afaceri is None
+    assert by_cui[1006].profit_net is None
+    assert by_cui[1006].marja_net is None
+    assert by_cui[5555].profit_net is None
 
 
 def test_profit_is_profit_minus_loss(result) -> None:
@@ -70,7 +70,7 @@ def test_profit_is_profit_minus_loss(result) -> None:
 def test_derived_indicators(result) -> None:
     records, _, _, _ = result
     by_cui = {record.cui: record for record in records}
-    studio = by_cui[12342]
+    studio = by_cui[12340]
     assert studio.cifra_afaceri == Decimal("250000.50")
     assert studio.profit_net == Decimal("10000.25")
     assert studio.marja_net == Decimal("0.0400")
@@ -84,8 +84,8 @@ def test_enrichment_from_identificare(result) -> None:
     assert by_cui[1590082].judet == "Galați"
     assert by_cui[1590082].localitate == "Galați"
     assert by_cui[1590082].stare == "activa"
-    assert by_cui[1008].stare == "radiata"
-    assert by_cui[5553].judet is None
+    assert by_cui[1006].stare == "radiata"
+    assert by_cui[5555].judet is None
     assert report.respingeri["judet_nerecunoscut"] == 1
 
 
@@ -94,12 +94,12 @@ def test_caen_domain_is_resolved(result) -> None:
     by_cui = {record.cui: record for record in records}
     assert by_cui[1590082].cod_caen == "0610"
     assert by_cui[1590082].domeniu == "Industria extractiva"
-    assert by_cui[12342].caen_diviziune == "01"
+    assert by_cui[12340].caen_diviziune == "01"
 
 
 def test_output_is_sorted_by_profit_desc_nulls_last(result) -> None:
     records, _, _, _ = result
-    assert [record.cui for record in records] == [1590082, 12342, 13267213, 1008, 5553]
+    assert [record.cui for record in records] == [1590082, 12340, 13267213, 1006, 5555]
 
 
 def test_files_written_with_contract_shape(result) -> None:
