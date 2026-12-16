@@ -35,14 +35,18 @@ def _cmd_sniff(args: argparse.Namespace) -> int:
 
 
 def _cmd_run(args: argparse.Namespace) -> int:
-    records, report, rejected = pipeline.run(
-        bilant_path=args.bilant,
-        identificare_path=args.identificare,
-        an_fiscal=args.year,
-        out_dir=args.outdir,
-        staging_dir=args.staging,
-        limit=args.limit,
-    )
+    try:
+        records, report, rejected = pipeline.run(
+            bilant_path=args.bilant,
+            identificare_path=args.identificare,
+            an_fiscal=args.year,
+            out_dir=args.outdir,
+            staging_dir=args.staging,
+            limit=args.limit,
+        )
+    except readers.FisierNepotrivit as error:
+        print(f"OPRIT: {error}", file=sys.stderr)
+        return 1
     loaders.write_rejected(
         rejected, Path(args.outdir) / f"firme_respinse_{args.year}.csv"
     )
@@ -80,7 +84,10 @@ def main(argv: list[str] | None = None) -> int:
     sniff.set_defaults(func=_cmd_sniff)
 
     run = subparsers.add_parser("run", help="ruleaza pipeline-ul cap-coada")
-    run.add_argument("--bilant", required=True, type=Path)
+    run.add_argument(
+        "--bilant", required=True, type=Path, nargs="+",
+        help="unul sau mai multe fisiere de bilant, in ordinea increderii (primul castiga)",
+    )
     run.add_argument("--identificare", type=Path, default=None)
     run.add_argument("--year", required=True, type=int, dest="year")
     run.add_argument("--outdir", type=Path, default=settings.data_output_dir)
