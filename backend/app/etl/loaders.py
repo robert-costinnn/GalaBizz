@@ -42,19 +42,33 @@ STARI = {
     "lichidare": "Lichidare",
 }
 
+# Datele firmei (denumire, localitate, CAEN, stare) vin din cel mai recent an: un an mai vechi
+# importat ulterior doar completeaza golurile. Astfel ordinea importurilor nu conteaza.
 _UPDATE_FIRME = """
+WITH nou AS (
+    SELECT f.id_firma,
+           NOT EXISTS (SELECT 1 FROM firma_financiar ff
+                       WHERE ff.id_firma = f.id_firma AND ff.an_fiscal > %(an)s) AS recent,
+           t.denumire, t.id_localitate, t.cod_caen, t.id_stare
+    FROM tmp_etl t JOIN firme f ON f.cui = t.cui
+), ales AS (
+    SELECT n.id_firma,
+        CASE WHEN n.recent THEN COALESCE(n.denumire, f.denumire) ELSE f.denumire END AS denumire,
+        CASE WHEN n.recent THEN COALESCE(n.id_localitate, f.id_localitate)
+             ELSE COALESCE(f.id_localitate, n.id_localitate) END AS id_localitate,
+        CASE WHEN n.recent THEN COALESCE(n.cod_caen, f.cod_caen)
+             ELSE COALESCE(f.cod_caen, n.cod_caen) END AS cod_caen,
+        CASE WHEN n.recent THEN COALESCE(n.id_stare, f.id_stare)
+             ELSE COALESCE(f.id_stare, n.id_stare) END AS id_stare
+    FROM nou n JOIN firme f ON f.id_firma = n.id_firma
+)
 UPDATE firme f SET
-    denumire      = COALESCE(t.denumire, f.denumire),
-    id_localitate = COALESCE(t.id_localitate, f.id_localitate),
-    cod_caen      = COALESCE(t.cod_caen, f.cod_caen),
-    id_stare      = COALESCE(t.id_stare, f.id_stare),
-    id_import     = %(id_import)s,
-    data_actualizare = now()
-FROM tmp_etl t
-WHERE f.cui = t.cui
+    denumire = a.denumire, id_localitate = a.id_localitate, cod_caen = a.cod_caen, id_stare = a.id_stare,
+    id_import = %(id_import)s, data_actualizare = now()
+FROM ales a
+WHERE f.id_firma = a.id_firma
   AND (f.denumire, f.id_localitate, f.cod_caen, f.id_stare) IS DISTINCT FROM
-      (COALESCE(t.denumire, f.denumire), COALESCE(t.id_localitate, f.id_localitate),
-       COALESCE(t.cod_caen, f.cod_caen), COALESCE(t.id_stare, f.id_stare))
+      (a.denumire, a.id_localitate, a.cod_caen, a.id_stare)
 """
 
 _INSERT_FIRME = """
@@ -146,8 +160,10 @@ def _pregateste_nomenclatoare(cur, rows: list[FirmaRecord], an_fiscal: int):
     )
     cur.execute("SELECT cod_sectiune, id_sectiune FROM sectiuni_caen")
     id_sectiune = dict(cur.fetchall())
+    # denumirile Rev.3 (din 2025) le inlocuiesc pe cele puse de un import mai vechi, nu invers
+    la_conflict = "(cod_caen) DO UPDATE SET descriere = EXCLUDED.descriere" if an_fiscal >= 2025 else "DO NOTHING"
     cur.executemany(
-        "INSERT INTO coduri_caen (cod_caen, id_sectiune, descriere) VALUES (%s, %s, %s) ON CONFLICT DO NOTHING",
+        f"INSERT INTO coduri_caen (cod_caen, id_sectiune, descriere) VALUES (%s, %s, %s) ON CONFLICT {la_conflict}",
         [(cod, id_sectiune.get(sectiuni[cod]), nomenclator[cod]) for cod in folosite],
     )
     cur.execute("SELECT cod_caen FROM coduri_caen")
@@ -206,7 +222,7 @@ def load_to_db(records: Iterable[FirmaRecord], an_fiscal: int, fisiere: Sequence
                 )
         cur.execute("ANALYZE tmp_etl")
 
-        cur.execute(_UPDATE_FIRME, {"id_import": id_import})
+        cur.execute(_UPDATE_FIRME, {"id_import": id_import, "an": an_fiscal})
         raport["firme_actualizate"] = cur.rowcount
         cur.execute(_INSERT_FIRME, {"id_import": id_import})
         raport["firme_noi"] = cur.rowcount

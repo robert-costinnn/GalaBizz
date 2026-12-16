@@ -48,3 +48,27 @@ def test_reimport_updates_values_and_never_erases(monkeypatch) -> None:
             "SELECT firma, localitate, stare, cifra_afaceri, profit_net, nr_salariati FROM vw_situatie_financiara"
         )).one()
     assert tuple(rand) == ("DACIA", "Mioveni", "Activa", 200, 10, 5)
+
+
+@pytest.mark.skipif(not os.getenv("TEST_DATABASE_URL"), reason="fara baza de test")
+@pytest.mark.parametrize("ani", [(2020, 2025), (2025, 2020)])
+def test_company_data_comes_from_newest_year_in_any_order(monkeypatch, ani) -> None:
+    from sqlalchemy import create_engine, text
+
+    import app.database
+
+    engine = create_engine(os.environ["TEST_DATABASE_URL"])
+    monkeypatch.setattr(app.database, "engine", engine)
+    cui = 5437520 if ani[0] == 2020 else 1590082
+    date = {2020: ("Tecuci", "4781"), 2025: ("Liesti", "2910")}
+    for an in ani:
+        localitate, cod = date[an]
+        firma = FirmaRecord(cui=cui, an_fiscal=an, denumire="TEST", judet="Galați",
+                            localitate=localitate, cod_caen=cod, cifra_afaceri=Decimal(an))
+        loaders.load_to_db([firma], an)
+    with engine.connect() as connection:
+        randuri = connection.execute(text(
+            "SELECT localitate, cod_caen, an_fiscal, cifra_afaceri FROM vw_situatie_financiara "
+            "WHERE cui = :cui ORDER BY an_fiscal"
+        ), {"cui": str(cui)}).all()
+    assert [tuple(r) for r in randuri] == [("Liesti", "2910", 2020, 2020), ("Liesti", "2910", 2025, 2025)]
