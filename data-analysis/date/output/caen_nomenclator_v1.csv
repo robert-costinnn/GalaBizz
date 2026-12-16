@@ -1,0 +1,1442 @@
+versiune,nivel,cod,denumire,sectiune,sursa,schimbare_rev2_rev3
+Rev.2,diviziune,01,"Agricultură, vânătoare și servicii anexe",A,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0111,"Cultivarea cerealelor (exclusiv orez), plantelor leguminoase și a plantelor producătoare de semințe oleaginoase",A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0112,Cultivarea orezului,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0113,"Cultivarea legumelor și a pepenilor, a rădăcinoaselor și tuberculilor",A,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0114,Cultivarea trestiei de zahăr,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0115,Cultivarea tutunului,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0116,Cultivarea plantelor pentru fibre textile,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0119,Cultivarea altor plante din culturi nepermanente,A,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0121,Cultivarea strugurilor,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0122,Cultivarea fructelor tropicale și subtropicale,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0123,Cultivarea fructelor citrice,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0124,Cultivarea fructelor semințoase și sâmburoase,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0125,"Cultivarea fructelor arbuștilor fructiferi, căpșunilor, nuciferilor și a altor pomi fructiferi",A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0126,Cultivarea fructelor oleaginoase,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0127,Cultivarea plantelor pentru prepararea băuturilor,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0128,"Cultivarea condimentelor, plantelor aromatice, medicinale și a plantelor de uz farmaceutic",A,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0129,Cultivarea altor plante permanente,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0130,Cultivarea plantelor pentru înmulțire,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0141,Creșterea bovinelor de lapte,A,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0142,Creșterea altor bovine,A,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0143,Creșterea cailor și a altor cabaline,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0144,Creșterea cămilelor și a camelidelor,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0145,Creșterea ovinelor și caprinelor,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0146,Creșterea porcinelor,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0147,Creșterea păsărilor,A,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0149,Creșterea altor animale,A,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,0150,Activități în ferme mixte (cultura vegetală combinată cu creșterea animalelor),A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0161,Activități auxiliare pentru producția vegetală,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0162,Activități auxiliare pentru creșterea animalelor,A,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0163,Activități după recoltare,A,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0164,Pregătirea semințelor,A,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,0170,"Vânătoare, capturarea cu capcane a vânatului și activități de servicii anexe vânătorii",A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,02,Silvicultură și exploatare forestieră,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0210,Silvicultură și alte activități forestiere,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0220,Exploatarea forestieră,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0230,Colectarea produselor forestiere nelemnoase din flora spontană,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0240,Activități de servicii anexe silviculturii,A,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,03,Pescuitul și acvacultura,A,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0311,Pescuitul maritim,A,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0312,Pescuitul în ape dulci,A,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0321,Acvacultura maritimă,A,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0322,Acvacultura în ape dulci,A,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,05,Extracția cărbunelui superior și inferior,B,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0510,Extracția cărbunelui superior (PCS =/> 23865 kJ/kg),B,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0520,Extracția cărbunelui inferior (PCS < 23865 kJ/kg),B,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,06,Extracția petrolului brut și a gazelor naturale,B,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0610,Extracția petrolului brut,B,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0620,Extracția gazelor naturale,B,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,07,Extracția minereurilor metalifere,B,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0710,Extracția minereurilor feroase,B,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0721,Extracția minereurilor de uraniu și toriu,B,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0729,Extracția altor minereuri metalifere neferoase,B,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,08,Alte activități extractive,B,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0811,"Extracția pietrei ornamentale și a pietrei pentru construcții, extracția pietrei calcaroase, ghipsului, cretei și a ardeziei",B,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0812,Extracția pietrișului și nisipului; extracția argilei și caolinului,B,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0891,Extracția mineralelor pentru industria chimică și a îngrășămintelor naturale,B,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0892,Extracția turbei,B,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0893,Extracția sării,B,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,0899,Alte activități extractive n.c.a.,B,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,09,Activități de servicii anexe extracției,B,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0910,Activități de servicii anexe extracției petrolului brut și gazelor naturale,B,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,0990,Activități de servicii anexe pentru extracția mineralelor,B,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,10,Industria alimentară,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1011,Prelucrarea și conservarea cărnii,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1012,Prelucrarea și conservarea cărnii de pasăre,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1013,Fabricarea produselor din carne (inclusiv din carne de pasăre),C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1020,"Prelucrarea și conservarea peștelui, crustaceelor și moluștelor",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1031,Prelucrarea și conservarea cartofilor,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1032,Fabricarea sucurilor de fructe și legume,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1039,Prelucrarea și conservarea fructelor și legumelor n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1041,Fabricarea uleiurilor și grăsimilor,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1042,Fabricarea margarinei și a altor produse comestibile similare,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1051,Fabricarea produselor lactate și a brânzeturilor,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1052,Fabricarea înghețatei,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1061,Fabricarea produselor de morărit,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1062,Fabricarea amidonului și a produselor din amidon,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1071,Fabricarea pâinii; fabricarea prăjiturilor și a produselor proaspete de patiserie,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1072,Fabricarea biscuiților și pișcoturilor; fabricarea prăjiturilor și a produselor conservate de patiserie,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1073,"Fabricarea macaroanelor, tăițeilor, cuș-cuș-ului și a altor produse făinoase similare",C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1081,Fabricarea zahărului,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1082,"Fabricarea produselor din cacao, a ciocolatei și a produselor zaharoase",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1083,Prelucrarea ceaiului și cafelei,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1084,Fabricarea condimentelor și ingredientelor,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1085,Fabricarea de mâncăruri preparate,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1086,Fabricarea preparatelor alimentare omogenizate și alimentelor dietetice,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1089,Fabricarea altor produse alimentare n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1091,Fabricarea preparatelor pentru hrana animalelor de fermă,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1092,Fabricarea preparatelor pentru hrana animalelor de companie,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,11,Fabricarea băuturilor,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1101,"Distilarea, rafinarea și mixarea băuturilor alcoolice",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1102,Fabricarea vinurilor din struguri,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1103,Fabricarea cidrului și a altor vinuri din fructe,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1104,"Fabricarea altor băuturi nedistilate, obținute prin fermentare",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1105,Fabricarea berii,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1106,Fabricarea malțului,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1107,Producția de băuturi răcoritoare nealcoolice; producția de ape minerale și alte ape îmbuteliate,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,12,Fabricarea produselor din tutun,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1200,Fabricarea produselor din tutun,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,13,Fabricarea produselor textile,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1310,Pregătirea fibrelor și filarea fibrelor textile,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1320,Producția de țesături,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1330,Finisarea materialelor textile,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1391,Fabricarea de metraje prin tricotare sau croșetare,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1392,Fabricarea de articole confecționate din textile (cu excepția îmbrăcămintei și lenjeriei de corp),C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1393,Fabricarea de covoare și mochete,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1394,"Fabricarea de odgoane, frânghii, sfori și plase",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1395,"Fabricarea de textile nețesute și articole din acestea, cu excepția confecțiilor de îmbrăcăminte",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1396,Fabricarea de articole tehnice și industriale din textile,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1399,Fabricarea altor articole textile n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,14,Fabricarea articolelor de îmbrăcăminte,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1411,Fabricarea articolelor de îmbrăcăminte din piele,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,1412,Fabricarea de articole de îmbrăcăminte pentru lucru,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,1413,Fabricarea altor articole de îmbrăcăminte (exclusiv lenjeria de corp),C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,1414,Fabricarea de articole de lenjerie de corp,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,1419,Fabricarea altor articole de îmbrăcăminte și accesorii n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,1420,Fabricarea articolelor din blană,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,1431,Fabricarea prin tricotare sau croșetare a ciorapilor și articolelor de galanterie,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,1439,Fabricarea prin tricotare sau croșetare a altor articole de îmbrăcăminte,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,15,"Tăbăcirea și finisarea pieilor; fabricarea articolelor de voiaj și marochinărie, harnașamentelor și încălțămintei; prepararea și vopsirea blănurilor",C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1511,Tăbăcirea și finisarea pieilor; prepararea și vopsirea blănurilor,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1512,Fabricarea articolelor de voiaj și marochinărie și a articolelor de harnașament,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1520,Fabricarea încălțămintei,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,16,"Prelucrarea lemnului, fabricarea produselor din lemn și plută, cu excepția mobilei; fabricarea articolelor din paie și din alte materiale vegetale împletite",C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1610,Tăierea și rindeluirea lemnului,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,1621,Fabricarea de furnire și a panourilor din lemn,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1622,Fabricarea parchetului asamblat în panouri,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1623,"Fabricarea altor elemente de dulgherie și tâmplărie, pentru construcții",C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1624,Fabricarea ambalajelor din lemn,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1629,"Fabricarea altor produse din lemn; fabricarea articolelor din plută, paie și din alte materiale vegetale împletite",C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,17,Fabricarea hârtiei și a produselor din hârtie,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1711,Fabricarea celulozei,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1712,Fabricarea hârtiei și cartonului,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1721,Fabricarea hârtiei și cartonului ondulat și a ambalajelor din hârtie și carton,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1722,"Fabricarea produselor de uz gospodăresc și sanitar, din hârtie sau carton",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1723,Fabricarea articolelor de papetărie,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1724,Fabricarea tapetului,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1729,Fabricarea altor articole din hârtie și carton n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,18,Tipărire și reproducerea pe suporți a înregistrărilor,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1811,Tipărirea ziarelor,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1812,Alte activități de tipărire n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,1813,Servicii pregătitoare pentru pretipărire,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1814,Legătorie și servicii conexe,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1820,Reproducerea înregistrărilor,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,19,Fabricarea produselor de cocserie și a produselor obținute din prelucrarea țițeiului,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1910,Fabricarea produselor de cocserie,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,1920,Fabricarea produselor obținute din prelucrarea țițeiului,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,20,Fabricarea substanțelor și a produselor chimice,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2011,Fabricarea gazelor industriale,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2012,Fabricarea coloranților și a pigmenților,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2013,"Fabricarea altor produse chimice anorganice, de bază",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2014,"Fabricarea altor produse chimice organice, de bază",C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2015,Fabricarea îngrășămintelor și produselor azotoase,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2016,Fabricarea materialelor plastice în forme primare,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2017,Fabricarea cauciucului sintetic în forme primare,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2020,Fabricarea pesticidelor și a altor produse agrochimice,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2030,"Fabricarea vopselelor, lacurilor, cernelii tipografice și masticurilor",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2041,"Fabricarea săpunurilor, detergenților și a produselor de întreținere",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2042,Fabricarea parfumurilor și a produselor cosmetice (de toaletă),C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2051,Fabricarea explozivilor,C,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,2052,Fabricarea cleiurilor,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,2053,Fabricarea uleiurilor esențiale,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,2059,Fabricarea altor produse chimice n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2060,Fabricarea fibrelor sintetice și artificiale,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,21,Fabricarea produselor farmaceutice de bază și a preparatelor farmaceutice,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2110,Fabricarea produselor farmaceutice de bază,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2120,Fabricarea preparatelor farmaceutice,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,22,Fabricarea produselor din cauciuc și mase plastice,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2211,Fabricarea anvelopelor și a camerelor de aer; reșaparea și refacerea anvelopelor,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2219,Fabricarea altor produse din cauciuc,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,2221,"Fabricarea plăcilor, foliilor, tuburilor și profilelor din material plastic",C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2222,Fabricarea articolelor de ambalaj din material plastic,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2223,Fabricarea articolelor din material plastic pentru construcții,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2229,Fabricarea altor produse din material plastic,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,23,Fabricarea altor produse din minerale nemetalice,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2311,Fabricarea sticlei plate,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2312,Prelucrarea și fasonarea sticlei plate,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2313,Fabricarea articolelor din sticlă,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2314,Fabricarea fibrelor din sticlă,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2319,Fabricarea de sticlărie tehnică,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,2320,Fabricarea de produse refractare,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2331,Fabricarea plăcilor și dalelor din ceramică,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2332,"Fabricarea cărămizilor, țiglelor și altor produse pentru construcții, din argilă arsă",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2341,Fabricarea articolelor ceramice pentru uz gospodăresc și ornamental,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2342,Fabricarea de obiecte sanitare din ceramică,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2343,Fabricarea izolatorilor și pieselor izolante din ceramică,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2344,Fabricarea altor produse tehnice din ceramică,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2349,Fabricarea altor produse ceramice n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,2351,Fabricarea cimentului,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2352,Fabricarea varului și ipsosului,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2361,Fabricarea produselor din beton pentru construcții,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2362,Fabricarea produselor din ipsos pentru construcții,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2363,Fabricarea betonului,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2364,Fabricarea mortarului,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2365,Fabricarea produselor din azbociment,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2369,"Fabricarea altor articole din beton, ciment și ipsos",C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,2370,"Tăierea, fasonarea și finisarea pietrei",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2391,Fabricarea de produse abrazive,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2399,"Fabricarea altor produse din minerale nemetalice, n.c.a.",C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,24,Industria metalurgică,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2410,Producția de metale feroase sub forme primare și de feroaliaje,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2420,"Producția de tuburi, țevi, profile tubulare și accesorii pentru acestea, din oțel",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2431,Tragere la rece a barelor,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2432,Laminare la rece a benzilor înguste,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2433,Producția de profile obținute la rece,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2434,Trefilarea firelor la rece,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2441,Producția metalelor prețioase,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2442,Metalurgia aluminiului,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2443,"Producția plumbului, zincului și cositorului",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2444,Metalurgia cuprului,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2445,Producția altor metale neferoase,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2446,Prelucrarea combustibililor nucleari,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2451,Turnarea fontei,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2452,Turnarea oțelului,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2453,Turnarea metalelor neferoase ușoare,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2454,Turnarea altor metale neferoase,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,25,"Industria construcțiilor metalice și a produselor din metal, exclusiv mașini, utilaje și instalații",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2511,Fabricarea de construcții metalice și părți componente ale structurilor metalice,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2512,Fabricarea de uși și ferestre din metal,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2521,Producția de radiatoare și cazane pentru încălzire centrală,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2529,"Producția de rezervoare, cisterne și containere metalice",C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,2530,Producția generatoarelor de aburi (cu excepția cazanelor pentru încălzire centrală),C,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,2540,Fabricarea armamentului și muniției,C,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,2550,Fabricarea produselor metalice obținute prin deformare plastică; metalurgia pulberilor,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,2561,Tratarea și acoperirea metalelor,C,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,2562,Operațiuni de mecanică generală,C,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,2571,Fabricarea produselor de tăiat,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,2572,Fabricarea articolelor de feronerie,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,2573,Fabricarea uneltelor,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,2591,"Fabricarea de recipienți, containere și alte produse similare din oțel",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2592,Fabricarea ambalajelor ușoare din metal,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2593,Fabricarea articolelor din fire metalice; fabricarea de lanțuri și arcuri,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2594,"Fabricarea de șuruburi, buloane și alte articole filetate: fabricarea de nituri și șaibe",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2599,Fabricarea altor articole din metal n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,26,Fabricarea calculatoarelor și a produselor electronice și optice,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2611,Fabricarea subansamblurilor electronice (module),C,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,2612,Fabricarea altor componente electronice,C,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,2620,Fabricarea calculatoarelor și a echipamentelor periferice,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2630,Fabricarea echipamentelor de comunicații,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2640,Fabricarea produselor electronice de larg consum,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2651,"Fabricarea de instrumente și dispozitive pentru măsură, verificare, control, navigație",C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2652,Producția de ceasuri,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2660,"Fabricarea de echipamente pentru radiologie, electrodiagnostic și electroterapie",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2670,Fabricarea de instrumente optice și echipamente fotografice,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2680,Fabricarea suporților magnetici și optici destinați înregistrărilor,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,27,Fabricarea echipamentelor electrice,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2711,"Fabricarea motoarelor, generatoarelor și transformatoarelor electrice",C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2712,Fabricarea aparatelor de distribuție și control a electricității,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2720,Fabricarea de acumulatori și baterii,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2731,Fabricarea de cabluri cu fibră optică,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2732,Fabricarea altor fire și cabluri electrice și electronice,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2733,Fabricarea dispozitivelor de conexiune pentru fire și cabluri electrice și electronice,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2740,Fabricarea de echipamente electrice de iluminat,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2751,Fabricarea de aparate electrocasnice,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2752,Fabricarea de echipamente casnice neelectrice,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2790,Fabricarea altor echipamente electrice,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,28,"Fabricarea de mașini, utilaje și echipamente n.c.a.",C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2811,"Fabricarea de motoare și turbine (cu excepția celor pentru avioane, autovehicule și motociclete.)",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2812,Fabricarea de motoare hidraulice,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2813,Fabricarea de pompe și compresoare,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2814,Fabricarea de articole de robinetărie,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2815,"Fabricarea lagărelor, angrenajelor, cutiilor de viteză și a elementelor mecanice de transmisie",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2821,"Fabricarea cuptoarelor, furnalelor și arzătoarelor",C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2822,Fabricarea echipamentelor de ridicat și manipulat,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2823,Fabricarea mașinilor și echipamentelor de birou (exclusiv fabricarea calculatoarelor și a echipamentelor periferice),C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2824,Fabricarea mașinilor-unelte portabile acționate electric,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2825,"Fabricarea echipamentelor de ventilație și frigorifice, exclusiv a echipamentelor de uz casnic",C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2829,Fabricarea altor mașini și utilaje de utilizare generală n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2830,Fabricarea mașinilor și utilajelor pentru agricultură și exploatări forestiere,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2841,Fabricarea utilajelor și a mașinilor-unelte pentru prelucrarea metalului,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2849,Fabricarea altor mașini-unelte n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,2891,Fabricarea utilajelor pentru metalurgie,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2892,Fabricarea utilajelor pentru extracție și construcții,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2893,"Fabricarea utilajelor pentru prelucrarea produselor alimentare, băuturilor și tutunului",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2894,"Fabricarea utilajelor pentru industria textilă, a îmbrăcămintei și a pielăriei",C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2895,Fabricarea utilajelor pentru industria hârtiei și cartonului,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2896,Fabricarea utilajelor pentru prelucrarea maselor plastice și a cauciucului,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2899,Fabricarea altor mașini și utilaje specifice n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,29,"Fabricarea autovehiculelor de transport rutier, a remorcilor și semiremorcilor",C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2910,Fabricarea autovehiculelor de transport rutier,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2920,Producția de caroserii pentru autovehicule; fabricarea de remorci și semiremorci,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,2931,Fabricarea de echipamente electrice și electronice pentru autovehicule și pentru motoare de autovehicule,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,2932,Fabricarea altor piese și accesorii pentru autovehicule și pentru motoare de autovehicule,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,30,Fabricarea altor mijloace de transport,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3011,Construcția de nave și structuri plutitoare,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3012,Construcția de ambarcațiuni sportive și de agrement,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3020,Fabricarea materialului rulant,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3030,Fabricarea de aeronave și nave spațiale,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,3040,Fabricarea vehiculelor militare de luptă,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3091,Fabricarea de motociclete,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3092,Fabricarea de biciclete și de vehicule pentru invalizi,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3099,Fabricarea altor mijloace de transport n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,31,Fabricarea de mobilă,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3101,Fabricarea de mobilă pentru birouri și magazine,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,3102,Fabricarea de mobilă pentru bucătării,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,3103,Fabricarea de saltele și somiere,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,3109,Fabricarea de mobilă n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,32,Alte activități industriale n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3211,Baterea monedelor,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3212,Fabricarea bijuteriilor și articolelor similare din metale și pietre prețioase,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3213,Fabricarea imitațiilor de bijuterii și articole similare,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3220,Fabricarea instrumentelor muzicale,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3230,Fabricarea articolelor pentru sport,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3240,Fabricarea jocurilor și jucăriilor,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3250,"Fabricarea de dispozitive, aparate și instrumente medicale și stomatologice",C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3291,Fabricarea măturilor și periilor,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3299,Fabricarea altor produse manufacturiere n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,33,"Repararea, întreținerea și instalarea mașinilor și echipamentelor",C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3311,Repararea articolelor fabricate din metal,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3312,Repararea mașinilor,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3313,Repararea echipamentelor electronice și optice,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3314,Repararea echipamentelor electrice,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3315,Repararea și întreținerea navelor și bărcilor,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3316,Repararea și întreținerea aeronavelor și navelor spațiale,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3317,Repararea și întreținerea altor echipamentelor de transport n.c.a.,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3319,Repararea altor echipamente,C,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3320,Instalarea mașinilor și echipamentelor industriale,C,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,35,"Producția și furnizarea de energie electrică și termică, gaze, apă caldă și aer condiționat",D,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3511,Producția de energie electrică,D,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3512,Transportul energiei electrice,D,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,3513,Distribuția energiei electrice,D,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,3514,Comercializarea energiei electrice,D,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,3521,Producția gazelor,D,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3522,"Distribuția combustibililor gazoși, prin conducte",D,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3523,"Comercializarea combustibililor gazoși, prin conducte",D,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3530,Furnizarea de abur și aer condiționat,D,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,36,"Captarea, tratarea și distribuția apei",E,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3600,"Captarea, tratarea și distribuția apei",E,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,37,Colectarea și epurarea apelor uzate,E,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3700,Colectarea și epurarea apelor uzate,E,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,38,"Colectarea, tratarea și eliminarea deșeurilor; activități de recuperare a materialelor reciclabile",E,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3811,Colectarea deșeurilor nepericuloase,E,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3812,Colectarea deșeurilor periculoase,E,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3821,Tratarea și eliminarea deșeurilor nepericuloase,E,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,3822,Tratarea și eliminarea deșeurilor periculoase,E,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,3831,Demontarea (dezasamblarea) mașinilor și a echipamentelor scoase din uz pentru recuperarea materialelor,E,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,3832,Recuperarea materialelor reciclabile sortate,E,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,diviziune,39,Activități și servicii de decontaminare,E,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,3900,Activități și servicii de decontaminare,E,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,41,Construcții de clădiri,F,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4110,Dezvoltare (promovare) imobiliară,F,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4120,Lucrări de construcții a clădirilor rezidențiale și nerezidențiale,F,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,42,Lucrări de geniu civil,F,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4211,Lucrări de construcții a drumurilor și autostrăzilor,F,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4212,Lucrări de construcții a căilor ferate de suprafață și subterane,F,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4213,Construcția de poduri și tuneluri,F,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4221,Lucrări de construcții a proiectelor utilitare pentru fluide,F,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4222,Lucrări de construcții a proiectelor utilitare pentru electricitate și telecomunicații,F,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4291,Construcții hidrotehnice,F,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4299,Lucrări de construcții a altor proiecte inginerești n.c.a.,F,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,43,Lucrări speciale de construcții,F,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4311,Lucrări de demolare a construcțiilor,F,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4312,Lucrări de pregătire a terenului,F,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4313,Lucrări de foraj și sondaj pentru construcții,F,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4321,Lucrări de instalații electrice,F,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4322,"Lucrări de instalații sanitare, de încălzire și de aer condiționat",F,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4329,Alte lucrări de instalații pentru construcții,F,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4331,Lucrări de ipsoserie,F,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4332,Lucrări de tâmplărie și dulgherie,F,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4333,Lucrări de pardosire și placare a pereților,F,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4334,"Lucrări de vopsitorie, zugrăveli și montări de geamuri",F,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4339,Alte lucrări de finisare,F,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4391,"Lucrări de învelitori, șarpante și terase la construcții",F,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,4399,Alte lucrări speciale de construcții n.c.a.,F,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,45,"Comerț cu ridicata și cu amănuntul, întreținerea și repararea autovehiculelor și a motocicletelor",G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4511,"Comerț cu autoturisme și autovehicule ușoare (sub 3,5 tone)",G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4519,Comerț cu alte autovehicule,G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4520,Întreținerea și repararea autovehiculelor,G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4531,Comerț cu ridicata de piese și accesorii pentru autovehicule,G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4532,Comerț cu amănuntul de piese și accesorii pentru autovehicule,G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4540,"Comerț cu motociclete, piese și accesorii aferente; întreținerea și repararea motocicletelor",G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,46,Comerț cu ridicata cu excepția comerțului cu autovehicule și motociclete,G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4611,"Intermedieri în comerțul cu materii prime agricole, animale vii, materii prime textile și cu semifabricate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4612,"Intermedieri în comerțul cu combustibili, minereuri, metale și produse chimice pentru industrie",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4613,Intermedieri în comerțul cu material lemnos și materiale de construcții,G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4614,"Intermedieri în comerțul cu mașini, echipamente industriale, nave și avioane",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4615,"Intermedieri în comerțul cu mobilă, articole de menaj și de fierărie",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4616,"Intermedieri în comerțul cu textile, confecții din blană, încălțăminte și articole din piele",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4617,"Intermedieri în comerțul cu produse alimentare, băuturi și tutun",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4618,"Intermedieri în comerțul specializat în vânzarea produselor cu caracter specific, n.c.a.",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4619,Intermedieri în comerțul cu produse diverse,G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4621,"Comerț cu ridicata al cerealelor, semințelor, furajelor și tutunului neprelucrat",G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4622,Comerț cu ridicata al florilor și al plantelor,G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4623,Comerț cu ridicata al animalelor vii,G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4624,"Comerț cu ridicata al blănurilor, pieilor brute și al pieilor prelucrate",G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4631,Comerț cu ridicata al fructelor și legumelor,G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4632,Comerț cu ridicata al cărnii și produselor din carne,G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4633,"Comerț cu ridicata al produselor lactate, ouălor, uleiurilor și grăsimilor comestibile",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4634,Comerț cu ridicata al băuturilor,G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4635,Comerț cu ridicata al produselor din tutun,G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4636,"Comerț cu ridicata al zahărului, ciocolatei și produselor zaharoase",G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4637,"Comerț cu ridicata cu cafea, ceai, cacao și condimente",G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4638,"Comerț cu ridicata specializat al altor alimente, inclusiv pește, crustacee și moluște",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4639,"Comerț cu ridicata nespecializat de produse alimentare, băuturi și tutun",G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4641,Comerț cu ridicata al produselor textile,G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4642,Comerț cu ridicata al îmbrăcămintei și încălțămintei,G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4643,"Comerț cu ridicata al aparatelor electrice de uz gospodăresc, al aparatelor de radio și televizoarelor",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4644,"Comerț cu ridicata al produselor din ceramică, sticlărie, și produse de întreținere",G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4645,Comerț cu ridicata al produselor cosmetice și de parfumerie,G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4646,Comerț cu ridicata al produselor farmaceutice,G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4647,"Comerț cu ridicata al mobilei, covoarelor și a articolelor de iluminat",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4648,Comerț cu ridicata al ceasurilor și bijuteriilor,G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4649,Comerț cu ridicata al altor bunuri de uz gospodăresc,G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4651,"Comerț cu ridicata al calculatoarelor, echipamentelor periferice și software-ului",G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4652,Comerț cu ridicata de componente și echipamente electronice și de telecomunicații,G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4661,"Comerț cu ridicata al mașinilor agricole, echipamentelor și furniturilor",G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4662,Comerț cu ridicata al mașinilor-unelte,G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4663,Comerț cu ridicata al mașinilor pentru industria minieră și construcții,G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4664,Comerț cu ridicata al mașinilor pentru industria textilă și al mașinilor de cusut și de tricotat,G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4665,Comerț cu ridicata al mobilei de birou,G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4666,Comerț cu ridicata al altor mașini și echipamente de birou,G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4669,Comerț cu ridicata al altor mașini și echipamente,G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4671,"Comerț cu ridicata al combustibililor solizi, lichizi și gazoși și al produselor derivate",G,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,4672,Comerț cu ridicata al metalelor și minereurilor metalice,G,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,4673,Comerț cu ridicata al materialului lemnos și a materialelor de construcție și echipamentelor sanitare,G,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,4674,Comerț cu ridicata al echipamentelor și furniturilor de fierărie pentru instalații sanitare și de încălzire,G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4675,Comerț cu ridicata al produselor chimice,G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4676,Comerț cu ridicata al altor produse intermediare,G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4677,Comerț cu ridicata al deșeurilor și resturilor,G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4690,Comerț cu ridicata nespecializat,G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,47,"Comerț cu amănuntul, cu excepția autovehiculelor și motocicletelor",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4711,"Comerț cu amănuntul în magazine nespecializate, cu vânzare predominantă de produse alimentare, băuturi și tutun",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4719,"Comerț cu amănuntul în magazine nespecializate, cu vânzare predominantă de produse nealimentare",G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4721,"Comerț cu amănuntul al fructelor și legumelor proaspete, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4722,"Comerț cu amănuntul al cărnii și al produselor din carne, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4723,"Comerț cu amănuntul al peștelui, crustaceelor și moluștelor, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4724,"Comerț cu amănuntul al pâinii, produselor de patiserie și produselor zaharoase, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4725,"Comerț cu amănuntul al băuturilor, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4726,"Comerț cu amănuntul al produselor din tutun, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4729,"Comerț cu amănuntul al altor produse alimentare, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4730,Comerț cu amănuntul al carburanților pentru autovehicule în magazine specializate,G,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4741,"Comerț cu amănuntul al calculatoarelor, unităților periferice și software-ului în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4742,Comerț cu amănuntul al echipamentului pentru telecomunicații în magazine specializate,G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4743,Comerț cu amănuntul al echipamentelor audio/video în magazine specializate,G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4751,"Comerț cu amănuntul al textilelor, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4752,"Comerț cu amănuntul al articolelor de fierărie, al articolelor din sticlă și a celor pentru vopsit, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4753,"Comerț cu amănuntul al covoarelor, carpetelor, tapetelor și a altor acoperitoare de podea, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4754,"Comerț cu amănuntul al articolelor și aparatelor electrocasnice, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4759,"Comerț cu amănuntul al mobilei, al articolelor de iluminat și al articolelor de uz casnic n.c.a., în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4761,"Comerț cu amănuntul al cărților, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4762,"Comerț cu amănuntul al ziarelor și articolelor de papetărie, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4763,"Comerț cu amănuntul al discurilor și benzilor magnetice cu sau fără înregistrări audio/video, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,4764,"Comerț cu amănuntul al echipamentelor sportive, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,4765,"Comerț cu amănuntul al jocurilor și jucăriilor, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4771,"Comerț cu amănuntul al îmbrăcămintei, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4772,"Comerț cu amănuntul al încălțămintei și articolelor din piele, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4773,"Comerț cu amănuntul al produselor farmaceutice, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4774,"Comerț cu amănuntul al articolelor medicale și ortopedice, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4775,"Comerț cu amănuntul al produselor cosmetice și de parfumerie, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4776,"Comerț cu amănuntul al florilor, plantelor și semințelor; comerț cu amănuntul al animalelor de companie și a hranei pentru acestea, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4777,"Comerț cu amănuntul al ceasurilor și bijuteriilor, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4778,"Comerț cu amănuntul al altor bunuri noi, în magazine specializate",G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4779,Comerț cu amănuntul al bunurilor de ocazie vândute prin magazine,G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4781,"Comerț cu amănuntul al produselor alimentare, băuturilor și produselor din tutun efectuat prin standuri, chioșcuri și piețe",G,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,4782,"Comerț cu amănuntul al textilelor, îmbrăcămintei și încălțămintei efectuat prin standuri, chioșcuri și piețe",G,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,4789,"Comerț cu amănuntul prin standuri, chioșcuri și piețe al altor produse",G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4791,Comerț cu amănuntul prin intermediul caselor de comenzi sau prin Internet,G,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4799,"Comerț cu amănuntul efectuat în afara magazinelor standurilor, chioșcurilor și piețelor",G,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,49,Transporturi terestre și transporturi prin conducte,H,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4910,Transporturi interurbane de călători pe calea ferată,H,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,4920,Transporturi de marfă pe calea ferată,H,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4931,"Transporturi urbane, suburbane și metropolitane de călători",H,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4932,Transporturi cu taxiuri,H,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,4939,Alte transporturi terestre de călători n.c.a. 603,H,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4941,Transporturi rutiere de mărfuri,H,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,4942,Servicii de mutare,H,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,4950,Transporturi prin conducte,H,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,50,Transporturi pe apă,H,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5010,Transporturi maritime și costiere de pasageri,H,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5020,Transporturi maritime și costiere de marfă,H,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5030,Transportul de pasageri pe căi navigabile interioare,H,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5040,Transportul de marfă pe căi navigabile interioare,H,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,51,Transporturi aeriene,H,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5110,Transporturi aeriene de pasageri,H,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5121,Transporturi aeriene de marfă,H,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5122,Transporturi spațiale,H,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,52,Depozitare și activități auxiliare pentru transporturi,H,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,5210,Depozitări,H,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,5221,Activități de servicii anexe pentru transporturi terestre,H,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5222,Activități de servicii anexe transporturilor pe apă,H,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5223,Activități de servicii anexe transporturilor aeriene,H,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5224,Manipulări,H,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,5229,Alte activități anexe transporturilor,H,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,53,Activități de poștă și de curier,H,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,5310,Activități poștale desfășurate sub obligativitatea serviciului universal,H,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5320,Alte activități poștale și de curier,H,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,55,Hoteluri și alte facilități de cazare,I,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,5510,Hoteluri și alte facilități de cazare similare,I,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5520,Facilități de cazare pentru vacanțe și perioade de scurtă durată,I,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5530,"Parcuri pentru rulote, campinguri și tabere",I,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5590,Alte servicii de cazare,I,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,56,Restaurante și alte activități de servicii de alimentație,I,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,5610,Restaurante,I,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,5621,Activități de alimentație (catering) pentru evenimente,I,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5629,Alte servicii de alimentație n.c.a.,I,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,5630,Baruri și alte activități de servire a băuturilor,I,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,58,Activități de editare,J,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,5811,Activități de editare a cărților,J,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,5812,"Activități de editarea de ghiduri, compendii, liste de adrese și similare",J,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,5813,Activități de editare a ziarelor,J,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,5814,Activități de editare a revistelor și periodicelor,J,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,5819,Alte activități de editare,J,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,5821,Activități de editare a jocurilor de calculator,J,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5829,Activități de editare a altor produse software,J,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,59,"Activități de producție cinematografică, video și de programe de televiziune; înregistrări audio și activități de editare muzicală",J,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,5911,"Activități de producție cinematografică, video și de programe de televiziune",J,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,5912,"Activități post-producție cinematografică, video și de programe de televiziune",J,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5913,"Activități de distribuție a filmelor cinematografice, video și a programelor de televiziune",J,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5914,Proiecția de filme cinematografice,J,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,5920,Activități de realizare a înregistrărilor audio și activități de editare muzicală,J,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,60,Activități de difuzare și transmitere de programe,J,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,6010,Activități de difuzare a programelor de radio,J,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6020,Activități de difuzare a programelor de televiziune,J,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,61,Telecomunicații,J,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,6110,Activități de telecomunicații prin rețele cu cablu,J,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,6120,Activități de telecomunicații prin rețele fără cablu (exclusiv prin satelit),J,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,6130,Activități de telecomunicații prin satelit,J,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,6190,Alte activități de telecomunicații,J,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,62,Activități de servicii în tehnologia informației,J,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6201,Activități de realizare a soft-ului la comandă (software orientat client),J,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,6202,Activități de consultanță în tehnologia informației,J,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,6203,Activități de management (gestiune și exploatare) a mijloacelor de calcul,J,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,6209,Alte activități de servicii privind tehnologia informației,J,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,63,Activități de servicii informatice,J,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,6311,"Prelucrarea datelor, administrarea paginilor web și activități conexe",J,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,6312,Activități ale portalurilor web,J,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,6391,Activități ale agențiilor de știri,J,Ordin INS 337/2007 (MO 293/2007),alt_sens
+Rev.2,clasa,6399,Alte activități de servicii informaționale n.c.a.,J,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,64,"Intermedieri financiare, cu excepția activităților de asigurări și ale fondurilor de pensii",K,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6411,Activități ale băncii centrale (naționale),K,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6419,Alte activități de intermedieri monetare,K,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6420,Activități ale holdingurilor,K,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,6430,Fonduri mutuale și alte entități financiare similare,K,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,6491,Leasing financiar,K,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6492,Alte activități de creditare,K,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,6499,Alte intermedieri financiare n.c.a.,K,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,65,"Activități de asigurări, reasigurări și ale fondurilor de pensii (cu excepția celor din sistemul public de asigurări sociale)",K,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6511,Activități de asigurări de viață,K,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6512,Alte activități de asigurări (exceptând asigurările de viață),K,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6520,Activități de reasigurare,K,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6530,Activități ale fondurilor de pensii (cu excepția celor din sistemul public de asigurări sociale),K,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,66,"Activități auxiliare pentru intermedieri financiare, activități de asigurare și fonduri de pensii",K,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6611,Administrarea piețelor financiare,K,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6612,Activități de intermediere a tranzacțiilor financiare,K,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6619,"Activități auxiliare intermedierilor financiare, exclusiv activități de asigurări și fonduri de pensii",K,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,6621,Activități de evaluare a riscului de asigurare și a pagubelor,K,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6622,Activități ale agenților și broker-ilor de asigurări,K,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6629,Alte activități auxiliare de asigurări și fonduri de pensii,K,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6630,Activități de administrare a fondurilor,K,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,68,Tranzacții imobiliare,L,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,6810,Cumpărarea și vânzarea de bunuri imobiliare proprii,L,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,6820,Închirierea și subînchirierea bunurilor imobiliare proprii sau închiriate,L,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,6831,Agenții imobiliare,L,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,6832,Administrarea imobilelor pe bază de comision sau contract,L,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,69,Activități juridice și de contabilitate,M,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6910,Activități juridice,M,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,6920,Activități de contabilitate și audit financiar; consultanță în domeniul fiscal,M,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,70,"Activități ale direcțiilor(centralelor), birourilor administrative centralizate; activități de management și de consultanță în management",M,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,7010,"Activități ale direcțiilor (centralelor), birourilor administrative centralizate",M,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7021,Activități de consultanță în domeniul relațiilor publice și al comunicării,M,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,7022,Activități de consultanță pentru afaceri și management,M,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,71,Activități de arhitectură și inginerie; activități de testări și analiză tehnică,M,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7111,Activități de arhitectură,M,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7112,Activități de inginerie și consultanță tehnică legate de acestea,M,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7120,Activități de testări și analize tehnice,M,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,72,Cercetare-dezvoltare,M,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7211,Cercetare-dezvoltare în biotehnologie,M,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,7219,Cercetare-dezvoltare în alte științe naturale și inginerie,M,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,7220,Cercetare-dezvoltare în științe sociale și umaniste,M,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,73,Publicitate și activități de studiere a pieței,M,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,7311,Activități ale agențiilor de publicitate,M,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7312,Servicii de reprezentare media,M,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7320,Activități de studiere a pieței și de sondare a opiniei publice,M,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,74,"Alte activități profesionale, științifice și tehnice",M,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,7410,Activități de design specializat,M,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,7420,Activități fotografice,M,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,7430,Activități de traducere scrisă și orală (interpreți),M,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7490,"Alte activități profesionale, științifice și tehnice n.c.a.",M,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,75,Activități veterinare,M,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7500,Activități veterinare,M,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,77,Activități de închiriere și leasing,N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,7711,Activități de închiriere și leasing cu autoturisme și autovehicule rutiere ușoare,N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,7712,Activități de închiriere și leasing cu autovehicule rutiere grele,N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,7721,Activități de închiriere și leasing cu bunuri recreaționale și echipament sportiv,N,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7722,"Închirierea de casete video și discuri (CD-uri, DVD-uri)",N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,7729,Activități de închiriere și leasing cu alte bunuri personale și gospodărești n.c.a.,N,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,7731,Activități de închiriere și leasing cu mașini și echipamente agricole,N,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7732,Activități de închiriere și leasing cu mașini și echipamente pentru construcții,N,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7733,Activități de închiriere și leasing cu mașini și echipamente de birou (inclusiv calculatoare),N,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7734,Activități de închiriere și leasing cu echipamente de transport pe apă,N,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7735,Activități de închiriere și leasing cu echipamente de transport aerian,N,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7739,"Activități de închirierea și leasing cu alte mașini, echipamente și bunuri tangibile n.c.a.",N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,7740,Leasing cu bunuri intangibile (exclusiv financiare),N,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,78,Activități de servicii privind forța de muncă,N,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7810,Activități ale agențiilor de plasare a forței de muncă,N,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7820,"Activități de contractare, pe baze temporare, a personalului",N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,7830,Servicii de furnizare și management a forței de muncă,N,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,79,Activități ale agențiilor turistice și a tur-operatorilor; alte servicii de rezervare și asistență turistică,N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,7911,Activități ale agențiilor turistice,N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,7912,Activități ale tur-operatorilor,N,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,7990,Alte servicii de rezervare și asistență turistică,N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,80,Activități de investigații și protecție,N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,8010,Activități de protecție și gardă,N,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,8020,Activități de servicii privind sistemele de securizare,N,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,8030,Activități de investigații,N,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,81,Activități de peisagistică și servicii pentru clădiri,N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,8110,Activități de servicii suport combinate,N,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8121,Activități generale de curățenie a clădirilor,N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,8122,Activități specializate de curățenie,N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,8129,Alte activități de curățenie,N,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,8130,Activități de întreținere peisagistică,N,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,82,"Activități de secretariat, servicii suport și alte activități de servicii prestate în principal întreprinderilor",N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,8211,Activități combinate de secretariat,N,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,8219,"Activități de fotocopiere, de pregătire a documentelor și alte activități specializate de secretariat",N,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,8220,Activități ale centrelor de intermediere telefonică (call center),N,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8230,"Activități de organizare a expozițiilor, târgurilor și congreselor",N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,8291,Activități ale agențiilor de colectare și a birourilor (oficiilor) de raportare a creditului,N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,8292,Activități de ambalare,N,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8299,Alte activități de servicii suport pentru întreprinderi n.c.a.,N,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,84,Administrație publică și apărare; asigurări sociale din sistemul public,O,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,8411,Servicii de administrație publică generală,O,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8412,"Reglementarea activităților organismelor care prestează servicii în domeniul îngrijirii sănătății, învățământului, culturii și al altor activități sociale, exclusiv protecția socială",O,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8413,Reglementarea și eficientizarea activităților economice,O,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8421,Activități de afaceri externe,O,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8422,Activități de apărare națională,O,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8423,Activități de justiție,O,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8424,Activități de ordine publică și de protecție civilă,O,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8425,Activități de luptă împotriva incendiilor și de prevenire a acestora,O,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,8430,Activități de proiecție socială obligatorie,O,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,85,Învățământ,P,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,8510,Învățământ preșcolar,P,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,8520,Învățământ primar,P,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8531,Învățământ secundar general,P,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8532,"Învățământ secundar, tehnic sau profesional",P,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8541,Învățământ superior non-universitar,P,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,8542,Învățământ superior universitar,P,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,8551,Învățământ în domeniul sportiv și recreațional,P,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,8552,"Învățământ în domeniul cultural (limbi străine, muzică, teatru, dans, arte plastice etc.)",P,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8553,Școli de conducere (pilotaj),P,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8559,Alte forme de învățământ n.c.a.,P,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8560,Activități de servicii suport pentru învățământ,P,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,86,Activități referitoare la sănătatea umană,Q,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,8610,Activități de asistență spitalicească,Q,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8621,Activități de asistență medicală generală,Q,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8622,Activități de asistență medicală specializată,Q,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8623,Activități de asistență stomatologică,Q,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8690,Alte activități referitoare la sănătatea umană,Q,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,87,"Servicii combinate de îngrijire medicală și asistență socială, cu cazare",Q,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,8710,Activități ale centrelor de îngrijire medicală,Q,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8720,"Activități ale centrelor de recuperare psihică și de dezintoxicare, exclusiv spitale",Q,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8730,Activități ale căminelor de bătrâni și ale căminelor pentru persoane aflate în incapacitate de a se îngriji singure,Q,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8790,"Alte activități de asistență socială, cu cazare n.c.a.",Q,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,88,"Activități de asistență socială, fără cazare",Q,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,8810,"Activități de asistență socială, fără cazare, pentru bătrâni și pentru persoane aflate în incapacitate de a se îngriji singure",Q,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,8891,Activități de îngrijire zilnică pentru copii,Q,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,8899,"Alte activități de asistență socială, fără cazare, n.c.a.",Q,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,90,Activități de creație și interpretare artistică,R,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,9001,Activități de interpretare artistică (spectacole),R,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,9002,Activități suport pentru interpretarea artistică (spectacole),R,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,9003,Activități de creație artistică,R,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,9004,Activități de gestionare a sălilor de spectacole,R,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,91,"Activități ale bibliotecilor, arhivelor, muzeelor și alte activități culturale",R,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,9101,Activități ale bibliotecilor și arhivelor,R,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,9102,Activități ale muzeelor,R,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,9103,"Gestionarea monumentelor, clădirilor istorice și a altor obiective de interes turistic",R,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,9104,"Activități ale grădinilor zoologice, botanice și ale rezervațiilor naturale",R,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,92,Activități de jocuri de noroc și pariuri,R,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,9200,Activități de jocuri de noroc și pariuri,R,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,93,"Activități sportive, recreative și distractive",R,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,9311,Activități ale bazelor sportive,R,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,9312,Activități ale cluburilor sportive,R,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,9313,Activități ale centrelor de fitness,R,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,9319,Alte activități sportive,R,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,9321,Bâlciuri și parcuri de distracții,R,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,9329,Alte activități recreative și distractive n.c.a.,R,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,diviziune,94,Activități asociative diverse,S,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,9411,Activități ale organizațiilor economice și patronale,S,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,9412,Activități ale organizațiilor profesionale,S,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,9420,Activități ale sindicatelor salariaților,S,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,9491,Activități ale organizațiilor religioase,S,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,9492,Activități ale organizațiilor politice,S,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,9499,Activități ale altor organizații n.c.a.,S,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,95,"Reparații de calculatoare, de articole personale și de uz gospodăresc",S,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,9511,Repararea calculatoarelor și a echipamentelor periferice,S,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,9512,Repararea echipamentelor de comunicații,S,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,9521,Repararea aparatelor electronice de uz casnic,S,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,9522,Repararea dispozitivelor de uz gospodăresc și a echipamentelor pentru casa și grădină,S,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,9523,Repararea încălțămintei și a articolelor din piele,S,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,9524,Repararea mobilei și a furniturilor casnice,S,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,9525,Repararea ceasurilor și a bijuteriilor,S,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,9529,Repararea articolelor de uz personal și gospodăresc n.c.a.,S,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,96,Alte activități de servicii,S,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.2,clasa,9601,Spălarea și curățarea (uscată) articolelor textile și a produselor din blană,S,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,9602,Coafură și alte activități de înfrumusețare,S,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,9603,Activități de pompe funebre și similare,S,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,9604,Activități de întreținere corporală,S,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,clasa,9609,Alte activități de servicii n.c.a.,S,Ordin INS 337/2007 (MO 293/2007),doar_rev2
+Rev.2,diviziune,97,Activități ale gospodăriilor private în calitate de angajator de personal casnic,T,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,9700,Activități ale gospodăriilor private în calitate de angajator de personal casnic,T,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,98,Activități ale gospodăriilor private de producere de bunuri și servicii destinate consumului propriu,T,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,9810,Activități ale gospodăriilor private de producere de bunuri destinate consumului propriu,T,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,9820,Activități ale gospodăriilor private de producere de servicii pentru scopuri proprii,T,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,diviziune,99,Activități ale organizațiilor și organismelor extrateritoriale,U,Ordin INS 337/2007 (MO 293/2007),identic
+Rev.2,clasa,9900,Activități ale organizațiilor și organismelor extrateritoriale,U,Ordin INS 337/2007 (MO 293/2007),partial
+Rev.3,diviziune,01,"Agricultură, vânătoare și servicii anexe",A,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0111,"Cultivarea cerealelor (excluzând orezul), plantelor leguminoase și a plantelor oleaginoase",A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0112,Cultivarea orezului,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0113,"Cultivarea legumelor și a pepenilor, a rădăcinoaselor și tuberculiferelor",A,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0114,Cultivarea trestiei de zahăr,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0115,Cultivarea tutunului,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0116,Cultivarea plantelor pentru fibre textile,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0119,Cultivarea altor plante din culturi nepermanente,A,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0121,Cultivarea strugurilor,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0122,Cultivarea fructelor tropicale și subtropicale,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0123,Cultivarea fructelor citrice,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0124,Cultivarea fructelor semințoase și sâmburoase,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0125,"Cultivarea altor pomi fructiferi, a arbuștilor fructiferi, căpșunilor și a nuciferelor",A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0126,Cultivarea fructelor oleaginoase,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0127,Cultivarea plantelor pentru prepararea băuturilor,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0128,"Cultivarea condimentelor, plantelor aromatice, medicinale și a plantelor de uz farmaceutic",A,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0129,Cultivarea altor plante permanente,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0130,Cultivarea plantelor pentru înmulțire,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0141,Creșterea bovinelor de lapte,A,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0142,Creșterea altor bovine,A,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0143,Creșterea cailor și a altor cabaline,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0144,Creșterea cămilelor și a camelidelor,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0145,Creșterea ovinelor și caprinelor,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0146,Creșterea porcinelor,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0147,Creșterea păsărilor,A,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0148,Creșterea altor animale,A,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,0150,Activități în ferme mixte (cultura vegetală combinată cu creșterea animalelor),A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0161,Activități auxiliare pentru producția vegetală,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0162,Activități auxiliare pentru creșterea animalelor,A,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0163,Activități după recoltare și pregătirea semințelor,A,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0170,"Vânătoare, capturarea cu capcane a vânatului și activități de servicii anexe vânătorii",A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,02,Silvicultură și exploatare forestieră,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0210,Silvicultură și alte activități forestiere,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0220,Exploatarea forestieră,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0230,Colectarea produselor forestiere nelemnoase din flora spontană,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0240,Activități de servicii anexe silviculturii,A,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,03,Pescuitul și acvacultura,A,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0311,Pescuitul maritim,A,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0312,Pescuitul în ape dulci,A,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0321,Acvacultura maritimă,A,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0322,Acvacultura în ape dulci,A,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0330,Activități anexe pescuitului și acvaculturii,A,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,05,Extracția cărbunelui superior și inferior,B,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0510,Extracția cărbunelui superior (PCS=>23865 kJ/kg),B,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0520,Extracția cărbunelui inferior (PCS<23865 kJ/kg),B,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,06,Extracția petrolului brut și a gazelor naturale,B,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0610,Extracția petrolului brut,B,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0620,Extracția gazelor naturale,B,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,07,Extracția minereurilor metalifere,B,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0710,Extracția minereurilor feroase,B,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0721,Extracția minereurilor de uraniu și toriu,B,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0729,Extracția altor minereuri metalifere neferoase,B,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,08,Alte activități extractive,B,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0811,"Extracția pietrei ornamentale și a pietrei pentru construcții, extracția pietrei calcaroase, ghipsului, cretei și a ardeziei",B,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0812,Extracția pietrișului și nisipului; extracția argilei și caolinului,B,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0891,Extracția mineralelor pentru industria chimică și a îngrășămintelor naturale,B,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0892,Extracția turbei,B,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0893,Extracția sării,B,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,0899,Alte activități extractive n.c.a.,B,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,09,Activități de servicii anexe extracției,B,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0910,Activități de servicii anexe extracției petrolului brut și gazelor naturale,B,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,0990,Activități de servicii anexe pentru extracția mineralelor,B,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,10,Industria alimentară,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1011,Prelucrarea și conservarea cărnii,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1012,Prelucrarea și conservarea cărnii de pasăre,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1013,Fabricarea produselor din carne (inclusiv din carne de pasăre),C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1020,"Prelucrarea și conservarea peștelui, crustaceelor și moluștelor",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1031,Prelucrarea și conservarea cartofilor,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1032,Fabricarea sucurilor de fructe și legume,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1039,Prelucrarea și conservarea fructelor și legumelor n.c.a.,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1041,Fabricarea uleiurilor și grăsimilor,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1042,Fabricarea margarinei și a altor produse comestibile similare,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1051,Fabricarea produselor lactate și a brânzeturilor,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1052,Fabricarea înghețatei,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1061,Fabricarea produselor de morărit,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1062,Fabricarea amidonului și a produselor din amidon,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1071,Fabricarea pâinii; fabricarea prăjiturilor și a produselor proaspete de patiserie,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1072,Fabricarea biscuiților și pișcoturilor; fabricarea prăjiturilor și a produselor conservate de patiserie,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1073,"Fabricarea macaroanelor, tăițeilor, cuș-cuș-ului și a altor produse făinoase similar",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1081,Fabricarea zahărului,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1082,"Fabricarea produselor din cacao, a ciocolatei și a produselor zaharoase",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1083,Prelucrarea ceaiului și cafelei,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1084,Fabricarea condimentelor și ingredientelor,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1085,Fabricarea de mâncărururi preparate,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1086,Fabricarea preparatelor alimentare omogenizate și alimentelor dietetice,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1089,Fabricarea altor produse alimentare n.c.a.,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1091,Fabricarea preparatelor pentru hrana animalelor de fermă,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1092,Fabricarea preparatelor pentru hrana animalelor de companie,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,11,Fabricarea băuturilor,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1101,"Distilarea, rafinarea și mixarea băuturilor alcoolice",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1102,Fabricarea vinurilor din struguri,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1103,Fabricarea cidrului și a altor vinuri din fructe,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1104,"Fabricarea altor băuturi nedistilate, obținute prin fermentare",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1105,Fabricarea berii,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1106,Fabricarea malțului,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1107,Producția de băuturi răcoritoare nealcoolice; producția de ape minerale și alte ape îmbuteliate,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,12,Fabricarea produselor din tutun,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1200,Fabricarea produselor din tutun,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,13,Fabricarea produselor textile,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1310,Pregătirea fibrelor și filarea fibrelor textile,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1320,Producția de țesături,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1330,Finisarea materialelor textile,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1391,Fabricarea de metraje prin tricotare sau croșetare,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1392,Fabricarea de articole confecționate din textile (excluzând îmbrăcămintea și lenjeria de corp),C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1393,Fabricarea de covoare și mochete,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1394,"Fabricarea de odgoane, frânghii, sfori și plase",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1395,"Fabricarea de textile nețesute și articole din acestea, cu excepția confecțiilor de îmbrăcăminte",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1396,Fabricarea de articole tehnice și industriale din textile,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1399,Fabricarea altor articole textile n.c.a.,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,14,Fabricarea articolelor de îmbrăcăminte,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1410,Fabricarea articolelor de îmbrăcăminte prin tricotare sau croșetare,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,1421,Fabricarea articolelor de îmbrăcăminte,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,1422,Fabricarea de articole de lenjerie de corp,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,1423,Fabricarea de articole de îmbrăcăminte pentru lucru,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,1424,Fabricarea articolelor de îmbrăcăminte din piele și blană,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,1429,Fabricarea altor articole de îmbrăcăminte și accesorii n.c.a.,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,15,"Tăbăcirea și finisarea pieilor; fabricarea articolelor de voiaj și marochinărie, harnașamentelor și încălțămintei; prepararea și vopsirea blănurilor",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1511,Tăbăcirea și finisarea pieilor; prepararea și vopsirea blănurilor,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1512,Fabricarea articolelor de voiaj și marochinărie și a articolelor de harnașament,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1520,Fabricarea încălțămintei,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,16,"Prelucrarea lemnului, fabricarea produselor din lemn și plută, cu excepția mobilei; fabricarea articolelor din paie și din alte materiale vegetale împletite",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1611,Tăierea și rindeluirea lemnului,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,1612,Prelucrarea și finisarea lemnului,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,1621,Fabricarea de furnire și a panourilor din lemn,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1622,Fabricarea parchetului asamblat în panouri,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1623,"Fabricarea altor elemente de dulgherie și tâmplărie, pentru construcții",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1624,Fabricarea ambalajelor din lemn,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1625,Fabricarea de uși și ferestre din lemn,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,1626,Fabricarea de combustibili solizi din biomasă vegetală,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,1627,Finisarea articolelor din lemn,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,1628,"Fabricarea altor produse din lemn; fabricarea articolelor din plută, paie și din alte materiale vegetale împletite",C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,17,Fabricarea hârtiei și a produselor din hârtie,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1711,Fabricarea celulozei,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1712,Fabricarea hârtiei și cartonului,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1721,Fabricarea hârtiei și cartonului ondulat și a ambalajelor din hârtie și carton,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1722,"Fabricarea produselor de uz gospodăresc și sanitar, din hârtie sau carton",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1723,Fabricarea articolelor de papetărie,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1724,Fabricarea tapetului,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1725,Fabricarea altor articole din hârtie și carton n.c.a.,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,18,Tipărire și reproducerea pe suporți a înregistrărilor,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1811,Tipărirea ziarelor,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1812,Alte activități de tipărire n.c.a.,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,1813,Servicii pregătitoare pentru pretipărire,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1814,Legătorie și servicii conexe,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1820,Reproducerea înregistrărilor,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,19,Fabricarea produselor de cocserie și a produselor obținute din prelucrarea țițeiului,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1910,Fabricarea produselor de cocserie,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,1920,Fabricarea produselor obținute din prelucrarea țițeiului,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,20,Fabricarea substanțelor și a produselor chimice,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2011,Fabricarea gazelor industriale,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2012,Fabricarea coloranților și a pigmenților,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2013,"Fabricarea altor produse chimice anorganice, de bază",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2014,"Fabricarea altor produse chimice organice, de bază",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2015,Fabricarea îngrășămintelor și produselor azotoase,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2016,Fabricarea materialelor plastice în forme primare,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2017,Fabricarea cauciucului sintetic în forme primare,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2020,Fabricarea pesticidelor și a altor produse agrochimice,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2030,"Fabricarea vopselelor, lacurilor, cernelii tipografice și masticurilor",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2041,"Fabricarea săpunurilor, detergenților și a produselor de întreținere",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2042,Fabricarea parfumurilor și a produselor cosmetice (de toaletă),C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2051,Fabricarea biocombustibililor lichizi,C,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,2059,Fabricarea altor produse chimice n.c.a.,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2060,Fabricarea fibrelor sintetice și artificiale,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,21,Fabricarea produselor farmaceutice de bază și a preparatelor farmaceutice,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2110,Fabricarea produselor farmaceutice de bază,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2120,Fabricarea preparatelor farmaceutice,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,22,Fabricarea produselor din cauciuc și mase plastice,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2211,Fabricarea anvelopelor și a camerelor de aer; reșaparea și refacerea anvelopelor,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2212,Fabricarea altor produse din cauciuc,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,2221,"Fabricarea plăcilor, foliilor, tuburilor și profilelor din material plastic",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2222,Fabricarea articolelor de ambalaj din material plastic,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2223,Fabricarea de uși și ferestre din material plastic,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2224,Fabricarea articolelor din material plastic pentru construcții,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,2225,Prelucrarea și finisarea articolelor din material plastic,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,2226,Fabricarea altor produse din material plastic,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,23,Fabricarea altor produse din minerale nemetalice,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2311,Fabricarea sticlei plate,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2312,Prelucrarea și fasonarea sticlei plate,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2313,Fabricarea articolelor din sticlă,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2314,Fabricarea fibrelor din sticlă,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2315,Fabricarea de sticlărie tehnică,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,2320,Fabricarea de produse refractare,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2331,Fabricarea plăcilor și dalelor din ceramică,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2332,"Fabricarea cărămizilor, țiglelor și altor produse pentru construcții, din argilă arsă",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2341,Fabricarea articolelor ceramice pentru uz gospodăresc și ornamental,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2342,Fabricarea de obiecte sanitare din ceramică,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2343,Fabricarea izolatorilor și pieselor izolante din ceramică,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2344,Fabricarea altor produse tehnice din ceramică,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2345,Fabricarea altor produse ceramice n.c.a.,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,2351,Fabricarea cimentului,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2352,Fabricarea varului și ipsosului,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2361,Fabricarea produselor din beton pentru construcții,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2362,Fabricarea produselor din ipsos pentru construcții,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2363,Fabricarea betonului,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2364,Fabricarea mortarului,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2365,Fabricarea produselor din azbociment,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2366,"Fabricarea altor articole din beton, ciment și ipsos",C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,2370,"Tăierea, fasonarea și finisarea pietrei",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2391,Fabricarea de produse abrazive,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2399,"Fabricarea altor produse din minerale nemetalice, n.c.a.",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,24,Industria metalurgică,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2410,Producția de metale feroase sub forme primare și de feroaliaje,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2420,"Producția de tuburi, țevi, profile tubulare și accesorii pentru acestea, din oțel",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2431,Tragere la rece a barelor,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2432,Laminare la rece a benzilor înguste,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2433,Producția de profile obținute la rece,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2434,Trefilarea firelor la rece,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2441,Producția metalelor prețioase,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2442,Metalurgia aluminiului,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2443,"Producția plumbului, zincului și cositorului",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2444,Metalurgia cuprului,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2445,Producția altor metale neferoase,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2446,Prelucrarea combustibililor nucleari,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2451,Turnarea fontei,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2452,Turnarea oțelului,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2453,Turnarea metalelor neferoase ușoare,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2454,Turnarea altor metale neferoase,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,25,"Industria construcțiilor metalice și a produselor din metal, exclusiv mașini, utilaje și instalații",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2511,Fabricarea de construcții metalice și părți componente ale structurilor metalice,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2512,Fabricarea de uși și ferestre din metal,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2521,Producția de radiatoare și cazane pentru încălzire central; producția de generatoare de abur și boilere,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2522,"Producția de rezervoare, cisterne și containere metalice",C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,2530,Fabricarea armamentului și muniției,C,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,2540,Fabricarea produselor metalice obținute prin deformare plastică; metalurgia pulberilor,C,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,2551,Acoperirea metalelor,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,2552,Tratamente termice ale metalelor,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,2553,Operațiuni de mecanică generală,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,2561,Fabricarea produselor de tăiat,C,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,2562,Fabricarea articolelor de feronerie,C,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,2563,Fabricarea uneltelor,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,2591,"Fabricarea de recipienți, containere și alte produse similare din oțel",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2592,Fabricarea ambalajelor metalice ușoare,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2593,Fabricarea articolelor din fire metalice; fabricarea de lanțuri și arcuri,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2594,"Fabricarea de șuruburi, buloane și alte articole filetate; fabricarea de nituri și șaibe",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2599,Fabricarea altor articole din metal n.c.a.,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,26,Fabricarea calculatoarelor și a produselor electronice și optice,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2611,Fabricarea componentelor electronice,C,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,2612,Fabricarea subansamblurilor electronice (module),C,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,2620,Fabricarea calculatoarelor și a echipamentelor periferice,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2630,Fabricarea echipamentelor de comunicații,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2640,Fabricarea produselor electronice de larg consum,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2651,"Fabricarea de instrumente și dispozitive pentru măsură, verificare, control, navigație",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2652,Producția de ceasuri,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2660,"Fabricarea de echipamente pentru radiologie, electrodiagnostic și electroterapie",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2670,"Fabricarea de instrumente optice, suporți magnetici și optici; fabricarea de echipamente fotografice",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,27,Fabricarea echipamentelor electrice,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2711,"Fabricarea motoarelor, generatoarelor și transformatoarelor electrice",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2712,Fabricarea aparatelor de distribuție și control a electricității,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2720,Fabricarea de acumulatori și baterii,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2731,Fabricarea de cabluri cu fibră optică,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2732,Fabricarea altor fire și cabluri electrice și electronice,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2733,Fabricarea dispozitivelor de conexiune pentru fire și cabluri electrice și electronice,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2740,Fabricarea de echipamente electrice de iluminat,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2751,Fabricarea de aparate electrocasnice,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2752,Fabricarea de echipamente casnice neelectrice,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2790,Fabricarea altor echipamente electrice,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,28,"Fabricarea de mașini, utilaje și echipamente n.c.a.",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2811,"Fabricarea de motoare și turbine (cu excepția celor pentru avioane, autovehicule și motociclete.)",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2812,Fabricarea de motoare hidraulice,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2813,Fabricarea de pompe și compresoare,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2814,Fabricarea de articole de robinetărie,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2815,"Fabricarea lagărelor, angrenajelor, cutiilor de viteză și a elementelor mecanice de transmisie",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2821,"Fabricarea cuptoarelor, furnalelor și arzătoarelor",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2822,Fabricarea echipamentelor de ridicat și manipulat,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2823,Fabricarea mașinilor și echipamentelor de birou (exceptând fabricarea calculatoarelor și a echipamentelor periferice),C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2824,Fabricarea mașinilor-unelte portabile acționate electric,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2825,"Fabricarea echipamentelor de ventilație și frigorifice, exceptând echipamentele de uz casnic",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2829,Fabricarea altor mașini și utilaje de utilizare generală n.c.a.,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2830,Fabricarea masinilor și utilajelor pentru agricultură și exploatări forestiere,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2841,Fabricarea utilajelor și a mașinilor-unelte pentru prelucrarea metalului,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2842,Fabricarea altor mașini-unelte n.c.a.,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,2891,Fabricarea utilajelor pentru metalurgie,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2892,Fabricarea utilajelor pentru extracție și construcții,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2893,"Fabricarea utilajelor pentru prelucrarea produselor alimentare, băuturilor și tutunului",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2894,"Fabricarea utilajelor pentru industria textilă, a îmbrăcămintei și a pielăriei",C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2895,Fabricarea utilajelor pentru industria hârtiei și cartonului,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2896,Fabricarea utilajelor pentru prelucrarea maselor plastice și a cauciucului,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2897,Fabricarea mașinilor și utilajelor pentru fabricația aditivă (care utilizează tehnologia de fabricație aditivă),C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,2899,Fabricarea altor mașini și utilaje specifice n.c.a.,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,29,"Fabricarea autovehiculelor de transport rutier, a remorcilor și semiremorcilor",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2910,Fabricarea autovehiculelor de transport rutier,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2920,Producția de caroserii pentru autovehicule; fabricarea de remorci și semiremorci,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,2931,Fabricarea de echipamente electrice și electronice pentru autovehicule și pentru motoare de autovehicule,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,2932,Fabricarea altor piese și accesorii pentru autovehicule și pentru motoare de autovehicule,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,30,Fabricarea altor mijloace de transport,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3011,Construcția de nave civile și structuri plutitoare,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3012,Construcția de ambarcațiuni sportive și de agrement,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3013,Construcția de nave și vase militare,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,3020,Fabricarea materialului rulant,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3031,"Fabricarea de aeronave și nave spațiale, civile",C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,3032,"Fabricarea de aeronave și nave spațiale, militare",C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,3040,Fabricarea vehiculelor militare de luptă,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3091,Fabricarea de motociclete,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3092,Fabricarea de biciclete și de de vehicule pentru invalizi,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3099,Fabricarea altor mijloace de transport n.c.a.,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,31,Fabricarea de mobilă,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3100,Fabricarea de mobilă,C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,32,Alte activități industriale,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3211,Baterea monedelor,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3212,Fabricarea bijuteriilor și articolelor similare din metale și pietre prețioase,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3213,Fabricarea imitațiilor de bijuterii și articole similare,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3220,Fabricarea instrumentelor muzicale,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3230,Fabricarea articolelor pentru sport,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3240,Fabricarea jocurilor și jucăriilor,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3250,"Fabricarea de dispozitive, aparate și instrumente medicale stomatologice",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3291,Fabricarea măturilor și periilor,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3299,Fabricarea altor produse manufacturiere n.c.a.,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,33,"Repararea, întreținerea și instalarea mașinilor și echipamentelor",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3311,Repararea și întreținerea articolelor fabricate din metal,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3312,Repararea și întreținerea mașinilor,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3313,Repararea și întreținerea echipamentelor electronice și optice,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3314,Repararea și întreținerea echipamentelor electrice,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3315,"Repararea și întreținerea navelor și bărcilor, civile",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3316,"Repararea și întreținerea aeronavelor și navelor spațiale, civile",C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3317,Repararea și întreținerea altor echipamente civile de transport n.c.a.,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3318,"Repararea și întreținerea vehiculelor militare de luptă, a navelor, vaselor, aeronavelor și navelor spațiale, militare",C,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,3319,Repararea și întreținerea altor echipamente,C,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3320,Instalarea mașinilor și echipamentelor industriale,C,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,35,"Producția și furnizarea de energie electrică și termică, gaze, apă caldă și aer condiționat",D,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3511,Producția de energie electrică din resurse neregenerabile,D,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3512,Producția de energie electrică din resurse regenerabile,D,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,3513,Transportul energiei electrice,D,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,3514,Distribuția energiei electrice,D,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,3515,Comercializarea energiei electrice,D,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,3516,Depozitarea energiei electrice,D,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,3521,Producția gazelor,D,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3522,"Distribuția combustibililor gazoși, prin conducte",D,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3523,"Comercializarea combustibililor gazoși, prin conducte",D,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3524,"Depozitarea gazelor, ca parte a serviciilor de furnizare",D,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,3530,Furnizarea de abur și aer condiționat,D,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3540,Activități ale agenților și brokerilor din domeniul energiei electrice și a gazelor naturale,D,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,36,"Captarea, tratarea și distribuția apei",E,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3600,"Captarea, tratarea și distribuția apei",E,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,37,Colectarea și epurarea apelor uzate,E,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3700,Colectarea și epurarea apelor uzate,E,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,38,"Colectarea, tratarea și eliminarea deșeurilor; activități de recuperare a materialelor reciclabile",E,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3811,Colectarea deșeurilor nepericuloase,E,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3812,Colectarea deșeurilor periculoase,E,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3821,Recuperarea materialelor reciclabile,E,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,3822,Producția de energie (electrică sau termică) prin tratarea deșeurilor (inclusiv prin incinerare),E,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,3823,Alte activități de tartare a deșeurilor,E,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,3831,Incinerarea deșeurilor fără producție de energie,E,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,3832,Activități ale gropilor de gunoi sau a depozitelor permanente de deșeuri,E,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,3833,Alte activități de eliminare a deșeurilor,E,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,39,Activități și servicii de decontaminare,E,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,3900,Activități și servicii de decontaminare,E,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,41,Construcții de clădiri,F,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4100,Lucrări de construcții a clădirilor rezidențiale și nerezidențiale,F,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,42,Lucrări de geniu civil,F,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4211,Lucrări de construcții a drumurilor și autostrăzilor,F,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4212,Lucrări de construcții a căilor ferate de suprafață și subterane.,F,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4213,Construcția de poduri și tuneluri,F,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4221,Lucrări de construcții a proiectelor utilitare pentru fluide,F,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4222,Lucrări de construcții a proiectelor utilitare pentru electricitate și telecomunicații,F,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4291,Construcții hidrotehnice,F,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4299,Lucrări de construcții a altor proiecte inginerești n.c.a.,F,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,43,Lucrări speciale de construcții,F,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4311,Lucrări de demolare a construcțiilor,F,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4312,Lucrări de pregătire a terenului,F,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4313,Lucrări de foraj și sondaj pentru construcții,F,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4321,Lucrări de instalații electrice,F,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4322,"Lucrări de instalații sanitare, de încălzire și de aer condiționat",F,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4323,Lucrări de izolații,F,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4324,Alte lucrări de instalații pentru construcții,F,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4331,Lucrări de ipsoserie,F,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4332,Lucrări de tâmplărie și dulgherie,F,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4333,Lucrări de pardosire și placare a pereților,F,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4334,"Lucrări de vopsitorie, zugrăveli și montări de geamuri",F,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4335,Alte lucrări de finisare,F,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4341,"Lucrări de învelitori, șarpante și terase la construcții",F,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4342,Alte lucrări speciale de construcții pentru clădiri,F,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4350,Lucrări speciale de construcții pentru proiecte de geniu civil,F,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4360,Servicii de intermediere pentru lucrări speciale de construcții,F,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4391,Activități de zidărie,F,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,4399,Alte lucrări speciale de construcții n.c.a.,F,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,46,Comerț cu ridicata,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4611,"Intermedieri în comerțul cu materii prime agricole, animale vii, materii prime textile și cu semifabricate",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4612,"Intermedieri în comerțul cu combustibili, minereuri, metale și produse chimice pentru industrie",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4613,Intermedieri în comerțul cu material lemnos și materiale de construcții,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4614,"Intermedieri în comerțul cu mașini, echipamente industriale, nave și avioane",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4615,"Intermedieri în comerțul cu mobilă, articole de menaj și de fierărie",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4616,"Intermedieri în comerțul cu textile, confecții din blană, încălțăminte și articole din piele",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4617,"Intermedieri în comerțul cu produse alimentare, băuturi și tutun",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4618,"Intermedieri în comerțul specializat în vânzarea produselor cu caracter specific, n.c.a.",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4619,Intermedieri în comerțul cu produse diverse,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4621,"Comerț cu ridicata al cerealelor, semințelor, furajelor și tutunului neprelucrat",G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4622,Comerț cu ridicata al florilor și al plantelor,G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4623,Comerț cu ridicata al animalelor vii,G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4624,"Comerț cu ridicata al blănurilor, pieilor brute și al pieilor prelucrate",G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4631,Comerț cu ridicata al fructelor și legumelor,G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4632,"Comerț cu ridicata al cărnii și produselor din carne, pește și produse din pește, crustacee și moluște",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4633,"Comerț cu ridicata al produselor lactate, ouălor, uleiurilor și grăsimilor comestibile",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4634,Comerț cu ridicata al băuturilor,G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4635,Comerț cu ridicata al produselor din tutun,G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4636,"Comerț cu ridicata al zahărului, ciocolatei și produselor zaharoase",G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4637,"Comerț cu ridicata cu cafea, ceai, cacao și condimente",G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4638,Comerț cu ridicata specializat al altor alimente,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4639,"Comerț cu ridicata nespecializat de produse alimentare, băuturi și tutun",G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4641,Comerț cu ridicata al produselor textile,G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4642,Comerț cu ridicata al îmbrăcămintei și încălțămintei,G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4643,"Comerț cu ridicata al aparatelor electrice de uz gospodăresc, al aparatelor de radio și televizoarelor",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4644,"Comerț cu ridicata al produselor din ceramică, sticlărie, și produse de întreținere",G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4645,Comerț cu ridicata al produselor cosmetice și de parfumerie,G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4646,Comerț cu ridicata al produselor farmaceutice și medicale,G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4647,"Comerț cu ridicata al mobilei (inclusiv de birou și pentru magazine), covoarelor și a articolelor de iluminat",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4648,Comerț cu ridicata al ceasurilor și bijuteriilor,G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4649,Comerț cu ridicata al altor bunuri de uz gospodăresc,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4650,Comerț cu ridicata al echipamentului informatic și de telecomunicații,G,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4661,"Comerț cu ridicata al mașinilor agricole, echipamentelor și furniturilor",G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4662,Comerț cu ridicata al mașinilor-unelte,G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4663,Comerț cu ridicata al mașinilor pentru industria minieră și construcții,G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4664,Comerț cu ridicata al altor mașini și echipamente,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4671,Comerț cu ridicata al autovehiculelor,G,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,4672,Comerț cu ridicata al pieselor și accesoriilor pentru autovehicule,G,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,4673,Comerț cu ridicata al motocicletelor; comerț cu ridicata al pieselor și accesoriilor pentru motociclete,G,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,4681,"Comerț cu ridicata al combustibililor solizi, lichizi și gazoși și al produselor derivate",G,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4682,Comerț cu ridicata al metalelor și minereurilor metalice,G,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4683,Comerț cu ridicata al materialului lemnos și a materialelor de construcție și echipamentelor sanitare,G,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4684,Comerț cu ridicata al echipamentelor și furniturilor de fierărie pentru instalații sanitare și de încălzire,G,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4685,Comerț cu ridicata al produselor chimice,G,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4686,Comerț cu ridicata al altor produse intermediare,G,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4687,Comerț cu ridicata al deșeurilor și resturilor,G,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4689,Comerț cu ridicata specializat al altor produse n.c.a.,G,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4690,Comerț cu ridicata nespecializat,G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,47,Comerț cu amănuntul,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4711,"Comerț cu amănuntul nespecializat, cu vânzare predominantă de produse alimentare, băuturi și tutun",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4712,"Comerț cu amănuntul nespecializat, cu vânzare predominantă de produse nealimentare",G,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4721,Comerț cu amănuntul al fructelor și legumelor proaspete,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4722,Comerț cu amănuntul al cărnii și al produselor din carne,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4723,"Comerț cu amănuntul al peștelui, crustaceelor și moluștelor",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4724,"Comerț cu amănuntul al pâinii, produselor de patiserie și produselor zaharoase",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4725,Comerț cu amănuntul al băuturilor,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4726,Comerț cu amănuntul al produselor din tutun,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4727,Comerț cu amănuntul al altor produse alimentare,G,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4730,Comerț cu amănuntul al carburanților pentru autovehicule,G,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4740,Comerț cu amănuntul al echipamentului informatic și de telecomunicații,G,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4751,Comerț cu amănuntul al textilelor,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4752,"Comerț cu amănuntul al articolelor de fierărie, al materialelor de construcții, al articolelor din sticlă și a celor pentru vopsit",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4753,"Comerț cu amănuntul al covoarelor, carpetelor, tapetelor și a altor acoperitoare de podea",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4754,Comerț cu amănuntul al articolelor și aparatelor electrocasnice,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4755,"Comerț cu amănuntul al mobilei, al articolelor de iluminat și al altor articole de uz casnic n.c.a.",G,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4761,Comerț cu amănuntul al cărților,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4762,Comerț cu amănuntul al ziarelor și articolelor de papetărie,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4763,Comerț cu amănuntul al echipamentelor sportive,G,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,4764,Comerț cu amănuntul al jocurilor și jucăriilor,G,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,4769,Comerț cu amănuntul de bunuri culturale și recreative n.c.a.,G,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4771,Comerț cu amănuntul al îmbrăcămintei,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4772,Comerț cu amănuntul al încălțămintei și articolelor din piele,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4773,Comerț cu amănuntul al produselor farmaceutice,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4774,Comerț cu amănuntul al articolelor medicale și ortopedice,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4775,Comerț cu amănuntul al produselor cosmetice și de parfumerie,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4776,"Comerț cu amănuntul al florilor, plantelor și semințelor; comerț cu amănuntul al animalelor de companie și a hranei pentru acestea",G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4777,Comerț cu amănuntul al ceasurilor și bijuteriilor,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4778,Comerț cu amănuntul al altor bunuri noi,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4779,Comerț cu amănuntul al bunurilor de ocazie,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4781,Comerț cu amănuntul al autovehiculelor,G,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,4782,Comerț cu amănuntul al pieselor și accesoriilor pentru autovehicule,G,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,4783,Comerț cu amănuntul al motocicletelor; comerț cu amănuntul al pieselor și accesoriilor pentru motociclete,G,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4791,Intermedieri în comerțul cu amănuntul nespecializat,G,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4792,Intermedieri în comerțul cu amănuntul specializat,G,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,49,Transporturi terestre și transporturi prin conducte,H,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4911,Transport de pasageri pe căi ferate grele/magistrale,H,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4912,Alte transporturi de pasageri pe căi ferate ușoare,H,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4920,Transporturi de marfă pe calea ferată,H,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4931,"Transporturi terestre de pasageri, pe bază de grafic",H,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4932,"Transporturi terestre de pasageri, ocazionale",H,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,4933,"Transporturi terestre de pasageri cu vehicule cu șofer, pe bază de comandă",H,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4934,"Transporturi de pasageri cu funiculare, teleferice și schilifturi",H,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,4939,Alte transporturi terestre de călători n.c.a.,H,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4941,Transporturi rutiere de mărfuri,H,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,4942,Servicii de mutare,H,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,4950,Transporturi prin conducte,H,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,50,Transporturi pe apă,H,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5010,Transporturi maritime și costiere de pasageri,H,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5020,Transporturi maritime și costiere de marfă,H,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5030,Transportul de pasageri pe căi navigabile interioare,H,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5040,Transportul de marfă pe căi navigabile interioare,H,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,51,Transporturi aeriene,H,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5110,Transporturi aeriene de pasageri,H,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5121,Transporturi aeriene de marfă,H,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5122,Transporturi spațiale,H,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,52,Depozitare și activități auxiliare pentru transporturi,H,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,5210,Depozitări,H,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,5221,Activități de servicii anexe pentru transporturi terestre,H,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5222,Activități de servicii anexe transporturilor pe apă,H,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5223,Activități de servicii anexe transporturilor aeriene,H,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5224,Manipulări,H,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,5225,Activități de servicii logistice pentru transporturi,H,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,5226,Alte activități anexe transporturilor,H,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,5231,Activități de intermediere pentru transportul de marfă,H,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,5232,Activități de intermediere pentru transportul de pasageri,H,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,53,Activități de poștă și de curier,H,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,5310,Activități poștale desfășurate sub obligativitatea serviciului universal,H,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5320,Alte activități poștale și de curier,H,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,5330,Servicii de intermediere pentru activități poștale și de curier,H,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,55,Hoteluri și alte facilități de cazare,I,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,5510,Hoteluri și alte facilități de cazare similare,I,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5520,Facilități de cazare pentru vacanțe și perioade de scurtă durată,I,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5530,"Parcuri pentru rulote, campinguri și tabere",I,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5540,Intermedieri pentru servicii de cazare,I,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,5590,Alte servicii de cazare,I,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,56,Restaurante și alte activități de servicii de alimentație,I,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,5611,Restaurante,I,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,5612,Activități ale unităților mobile de alimentație,I,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,5621,Activități de alimentație (catering) pentru evenimente,I,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5622,Alte servicii de alimentație n.c.a.,I,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,5630,Baruri și alte activități de servire a băuturilor,I,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5640,Intermedieri pentru servicii de alimentație și de servire a băuturilor,I,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,58,Activități de editare,J,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,5811,Activități de editare a cărților,J,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,5812,Activități de editare a ziarelor,J,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,5813,Activități de editare a revistelor și periodicelor,J,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,5819,Alte activități de editare,J,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,5821,Activități de editare a jocurilor de calculator,J,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5829,Activități de editare a altor produse software,J,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,59,"Activități de producție cinematografică, video și de programe de televiziune; înregistrări audio și activități de editare muzicală",J,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,5911,"Activități de producție cinematografică, video și de programe de televiziune",J,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,5912,"Activități post-producție cinematografică, video și de programe de televiziune",J,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5913,"Activități de distribuție a filmelor cinematografice, video și a programelor de televiziune",J,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5914,Proiecția de filme cinematografice,J,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,5920,Activități de realizare a înregistrărilor audio și activități de editare muzicală,J,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,60,"Activități de difuzare și transmitere de programe, agenții de știri și alte activitoți de distribuție de conținut",J,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,6010,"Activități radiodifuziune, activități de distribuție de programe audio",J,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6020,"Activități de difuzare a programelor de televiziune, activități de distribuție de programe video",J,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,6031,Activități ale agențiilor de știri,J,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,6039,Activități de distribuție a altor conținuturi,J,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,61,Telecomunicații,K,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,6110,"Activități de telecomunicații prin rețele cu cablu, prin rețele fără cablu și prin satelit",K,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,6120,Activități de revânzare a serviciilor de telecomunicații și servicii de intermediere pentru telecomunicații,K,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,6190,Alte activități de telecomunicații,K,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,62,Activități de programare și activități de consultanță în tehnologia informației,K,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6210,Activități de realizare a soft-ului la comandă (software orientat client),K,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,6220,Activități de consultanță în tehnologia informației și de management (gestiune și exploatare) a mijloacelor de calcul,K,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,6290,Alte activități de servicii privind tehnologia informației,K,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,63,"Activități ale portalurilor web, prelucrarea datelor, administrarea paginilor web și activități conexe",K,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,6310,"Prelucrarea datelor, administrarea paginilor web și activități conexe",K,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,6391,Activități ale portalurilor web,K,Ordin INS 377/2024 (MO 385/2024),alt_sens
+Rev.3,clasa,6392,Alte activități de servicii informaționale n.c.a.,K,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,64,"Intermedieri financiare, cu excepția activităților de asigurări și ale fondurilor de pensii",L,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6411,Activități ale băncii centrale (naționale),L,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6419,Alte activități de intermedieri monetare,L,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6421,Activități ale holding-urilor,L,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,6422,Activități ale canalelor de finanțare,L,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,6431,Activități ale fondurilor de investiții de pe piața monetară și ale fondurilor de investiții din afara pieței monetare,L,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,6432,Fonduri mutuale și alte entități financiare similare,L,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,6491,Leasing financiar,L,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6492,Alte activități de creditare,L,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,6499,"Alte intermedieri financiare n.c.a., exceptând activități de asigurări și fonduri de pensii",L,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,65,"Activități de asigurări, reasigurări și ale fondurilor de pensii (cu excepția celor din sistemul public de asigurări sociale)",L,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6511,Activități de asigurări de viață,L,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6512,Alte activități de asigurări (exceptând asigurările de viață),L,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6520,Activități de reasigurare,L,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6530,Activități ale fondurilor de pensii (cu excepția celor din sistemul public de asigurări sociale),L,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,66,"Activități auxiliare pentru intermedieri financiare, activități de asigurare și fonduri de pensii",L,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6611,Administrarea piețelor financiare,L,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6612,Activități de intermediere a tranzacțiilor financiare,L,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6619,"Activități auxiliare intermedierilor financiare, exceptând activități de asigurări și fonduri de pensii",L,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,6621,Activități de evaluare a riscului de asigurare și a pagubelor,L,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6622,Activități ale agenților și broker-ilor de asigurări,L,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6629,Alte activități auxiliare de asigurări și fonduri de pensii,L,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6630,Activități de administrare a fondurilor,L,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,68,Tranzacții imobiliare,M,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,6811,Cumpărarea și vânzarea de bunuri imobiliare proprii,M,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,6812,Dezvoltare (promovare) imobiliară,M,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,6820,Închirierea și subînchirierea bunurilor imobiliare proprii sau închiriate,M,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,6831,Servicii de intermediere a tranzacțiilor imobiliare,M,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,6832,Alte activități pentru tranzacții imobiliare pe bază de comision sau contract,M,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,69,Activități juridice și de contabilitate,N,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6910,Activități juridice,N,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,6920,Activități de contabilitate și audit financiar; consultanță în domeniul fiscal,N,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,70,"Activități ale direcțiilor(centralelor), birourilor administrative centralizate; activități de management și de consultanță în management",N,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,7010,"Activități ale direcțiilor(centralelor), birourilor administrative centralizate",N,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7020,Activități de consultanță în afaceri și management,N,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,71,Activități de arhitectură și inginerie; activități de testări și analiză tehnică,N,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7111,Activități de arhitectură,N,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7112,Activități de inginerie și consultanță tehnică legate de acestea,N,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7120,Activități de testări și analize tehnice,N,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,72,Cercetare-dezvoltare,N,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7210,Cercetare-dezvoltare în științe naturale și inginerie,N,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,7220,Cercetare-dezvoltare în științe sociale și umaniste,N,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,73,"Publicitate, activități de studiere a pieței și relatii publice",N,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,7311,Activități ale agențiilor de publicitate,N,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7312,Servicii de reprezentare media,N,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7320,Activități de studiere a pieței și de sondare a opiniei publice,N,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7330,Activități în domeniul relațiilor publice și al comunicării,N,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,74,"Alte activități profesionale, stiințifice și tehnice",N,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,7411,Activități de design industrial și vestimentar,N,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,7412,Design grafic și activități de comunicare vizuală,N,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,7413,Activități de design de interior,N,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,7414,Alte activități de design specializat,N,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,7420,Activități fotografice,N,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,7430,Activități de traducere scrisă și orală (interpreți),N,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7491,Activități de brokeraj în materie de brevete și servicii de marketing,N,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,7499,"Alte activități profesionale, stiințifice și tehnice n.c.a.",N,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,75,Activități veterinare,N,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7500,Activități veterinare,N,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,77,Activități de închiriere și leasing,O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,7711,Activități de închiriere și leasing cu autoturisme și autovehicule rutiere ușoare,O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,7712,Activități de închiriere și leasing cu autovehicule rutiere grele,O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,7721,Activități de închiriere și leasing cu bunuri recreaționale și echipament sportiv,O,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7722,Activități de închiriere și leasing cu alte bunuri personale și gospodărești n.c.a.,O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,7731,Activități de închiriere și leasing cu mașini și echipamente agricole,O,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7732,Activități de închiriere și leasing cu mașini și echipamente pentru construcții,O,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7733,Activități de închiriere și leasing cu mașini și echipamente de birou (inclusiv calculatoare),O,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7734,Activități de închiriere și leasing cu echipamente de transport pe apă,O,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7735,Activități de închiriere și leasing cu echipamente de transport aerian,O,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7739,"Activități de închirierea și leasing cu alte mașini, echipamente și bunuri tangibile n.c.a.",O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,7740,Leasing cu bunuri intangibile (cu excepția lucrărilor care fac obiectul drepturilor de autor),O,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7751,"Servicii de intermediere pentru închirierea și leasingul autoturismelor, autorulotelor și remorcilor",O,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,7752,Servicii de intermediere pentru închirierea și leasingul altor bunuri corporale și bunuri intangibile (exceptând financiare),O,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,78,Activități de servicii privind forța de muncă,O,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7810,Activități ale agențiilor de plasare a forței de muncă,O,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7820,Activități ale agențiilor de plasare temporară a forței de muncă și furnizarea altor resurse umane,O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,79,Activități ale agențiilor turistice și a tur-operatorilor; alte servicii de rezervare și asistență turistică,O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,7911,Activități ale agențiilor turistice,O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,7912,Activități ale tur-operatorilor,O,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,7990,Alte servicii de rezervare și asistență turistică,O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,80,Activități de investigații și protecție,O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,8001,Activități de investigații și servicii private de protecție,O,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,8009,Alte activități de protecție n.c.a.,O,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,81,Activități de peisagistică și servicii pentru clădiri,O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,8110,Activități de servicii suport combinate,O,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8121,Activități generale de curățenie a clădirilor,O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,8122,Activități specializate de curățenie,O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,8123,Alte activități de curățenie,O,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,8130,Activități de înteținere peisagistică,O,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,82,"Activități de secretariat, servicii suport și alte activități de servicii prestate în principal întreprinderilor",O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,8210,Activități de secretariat și servicii suport,O,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,8220,Activități ale centrelor de intermediere telefonică (call center),O,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8230,"Activități de organizare a expozițiilor, târgurilor și congreselor",O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,8240,Activități de intermediere pentru servicii suport pentru întreprinderi n.c.a.,O,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,8291,Activități ale agențiilor de colectare și a birourilor (oficiilor) de raportare a creditului,O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,8292,Activități de ambalare,O,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8299,Alte activități de servicii suport pentru întreprinderi n.c.a.,O,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,84,Administrație publică și apărare; asigurări sociale din sistemul public,P,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,8411,Activități de administrație publică generală,P,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8412,"Reglementarea activităților organismelor care prestează servicii în domeniul îngrijirii sănătății, învățământului, culturii și al altor activități sociale, exceptând protecția socială",P,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8413,Reglementarea și eficientizarea activităților economice,P,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8421,Activități de afaceri externe,P,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8422,Activități de apărare națională,P,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8423,Activități de justiție,P,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8424,Activități de ordine publică și de protecție civilă,P,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8425,Activități de luptă împotriva incendiilor și de prevenire a acestora,P,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,8430,Activități de protecție socială obligatorie,P,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,85,Învățământ,Q,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,8510,Învățământ preșcolar,Q,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,8520,Învățământ primar,Q,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8531,Învățământ secundar general,Q,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8532,"Învățământ secundar, tehnic sau profesional",Q,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8533,"Învățământ post-secundar, non-universitar",Q,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,8540,Învățământ superior universitar,Q,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,8551,Învățământ în domeniul sportiv și recreațional,Q,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,8552,"Învățământ în domeniul cultural (muzică, teatru, dans, arte plastice, etc.)",Q,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8553,Școli de conducere (pilotaj),Q,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8559,Alte forme de învățământ n.c.a.,Q,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8561,"Activități de intermediere pentru cursuri și tutori (îndrumători, profesori)",Q,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,8569,Activități de servicii suport pentru învățământ,Q,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,86,Activități referitoare la sănătatea umană,R,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,8610,Activități de asistență spitalicească,R,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8621,Activități de asistență medicală generală,R,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8622,Activități de asistență medicală specializată,R,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8623,Activități de asistență stomatologică,R,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8691,Servicii de diagnostic imagistic și activități ale laboratoarelor medicale,R,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,8692,Transportul pacienților cu ambulanța,R,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,8693,"Activități ale psihologilor și psihoterapeuților, cu excepția medicilor",R,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,8694,Activități ale infirmierelor și moașelor,R,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,8695,Activități de fizioterapie,R,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,8696,"Activități de medicină tradițională, complementară și alternativă",R,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,8697,"Servicii de intermediere pentru servicii medicale, stomatologice și pentru alte servicii referitoare la sănătatea umană",R,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,8699,Alte activități referitoare la sănătatea umană n.c.a.,R,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,87,"Servicii combinate de îngrijire medicală și asistență socială, cu cazare",R,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,8710,Activități ale centrelor de îngrijire medicală,R,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8720,"Activități ale centrelor de recuperare pshică și de dezintoxicare, exclusiv spitale",R,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8730,Activități ale căminelor de bătrâni și ale căminelor pentru persoane cu dizabilități aflate în incapacitate de a se îngriji singure,R,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8791,Activități de intermediere pentru servicii de îngrijire la domiciliu,R,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,8799,"Alte activități de asistență socială, cu cazare n.c.a.",R,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,88,"Activități de asistență socială, fără cazare",R,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,8810,"Activități de asistență socială, fără cazare, pentru bătrâni și pentru persoane cu dizabilități aflate în incapacitate de a se îngriji singure",R,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,8891,Activități de îngrijire zilnică pentru copii,R,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,8899,"Alte activități de asistență socială, fără cazare, n.c.a.",R,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,90,Activități de creație și interpretare artistică,S,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,9011,Activități de creație literară și compoziție muzicală,S,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9012,Activități de creație în domeniul artelor vizuale,S,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9013,Alte activități de creație artistică,S,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9020,Activități de interpretare artistică (spectacole),S,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9031,Activități de gestionare a sălilor și amplasamentelor de spectacole,S,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9039,Alte activități suport pentru creație și interpretare artistică,S,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,91,"Activități ale bibliotecilor, arhivelor, muzeelor și alte activități culturale",S,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,9111,Activități ale bibliotecilor,S,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9112,Activități ale arhivelor,S,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9121,Activități ale muzeelor și colecțiilor,S,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9122,Activități ale siturilor și monumentelor istorice,S,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9130,"Activități de conservare, restaurare și alte activități suport pentru patrimoniul cultural",S,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9141,Activități ale grădinilor botanice și zoologice,S,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9142,Activități ale rezervațiilor naturale,S,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,92,Activități de jocuri de noroc și pariuri,S,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9200,Activități de jocuri de noroc și pariuri,S,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,93,"Activități spotive, recreative și distractive",S,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,9311,Activități ale bazelor sportive,S,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,9312,Activități ale cluburilor sportive,S,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,9313,Activități ale centrelor de fitness,S,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,9319,Alte activități sportive n.c.a.,S,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,9321,Activități ale parcurilor tematice și de distracții,S,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,9329,Alte activități recreative și distractive n.c.a.,S,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,diviziune,94,Activități asociative diverse,T,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9411,Activități ale organizațiilor economice și patronale,T,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9412,Activități ale organizațiilor profesionale,T,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9420,Activități ale sindicatelor salariaților,T,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9491,Activități ale organizațiilor religioase,T,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9492,Activități ale organizațiilor politice,T,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9499,Activități ale altor organizații n.c.a.,T,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,95,"Repararea și întreținerea calculatoarelor, a articolelor personale și de uz gospodăresc, a autovehiculelor și motocicletelor",T,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,9510,Repararea și întreținerea calculatoarelor și a echipamentelor de comunicații,T,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9521,Repararea și întreținerea aparatelor electronice de uz casnic,T,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9522,Repararea și întreținerea dispozitivelor de uz gospodăresc și a echipamentelor pentru casă și grădină,T,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9523,Repararea și întreținerea încălțămintei și a articolelor din piele,T,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9524,Repararea și întreținerea mobilei și a furniturilor casnice,T,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9525,Repararea și întreținerea ceasurilor și a bijuteriilor,T,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9529,Repararea și întreținerea articolelor de uz personal și gospodăresc n.c.a.,T,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9531,Repararea și întreținerea autovehiculelor,T,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9532,Repararea și întreținerea motocicletelor,T,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9540,"Servicii de intermediere pentru repararea și întreținerea calculatoarelor, a articolelor personale și de uz gospodăresc, a autovehiculelor și motocicletelor",T,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,96,Alte activități de servicii,T,Ordin INS 377/2024 (MO 385/2024),partial
+Rev.3,clasa,9610,Spălarea și curățarea articolelor textile și a produselor din blană,T,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9621,Activități de coafură și frizerie,T,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9622,Activități de tratament și înfrumusețare,T,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9623,"Activități ale centrelor spa, saunelor și bailor de abur",T,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9630,Activități de pompe funebre și similare,T,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9640,Activități de intermediere pentru servicii personale,T,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9691,Activități de servicii personale la domiciliu,T,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,clasa,9699,Alte servicii personale n.c.a.,T,Ordin INS 377/2024 (MO 385/2024),doar_rev3
+Rev.3,diviziune,97,Activități ale gospodăriilor private în calitate de angajator de personal casnic,U,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9700,Activități ale gospodăriilor private în calitate de angajator de personal casnic,U,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,98,Activități ale gospodăriilor private de producere de bunuri și servicii destinate consumului propriu,U,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9810,Activități ale gospodăriilor private de producere de bunuri destinate consumului propriu,U,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9820,Activități ale gospodăriilor private de producere de servicii pentru scopuri proprii,U,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,diviziune,99,Activități ale organizațiilor și organismelor extrateritoriale,V,Ordin INS 377/2024 (MO 385/2024),identic
+Rev.3,clasa,9900,Activități ale organizațiilor și organismelor extrateritoriale,V,Ordin INS 377/2024 (MO 385/2024),partial

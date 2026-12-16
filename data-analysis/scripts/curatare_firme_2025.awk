@@ -1,10 +1,10 @@
 # curatare_firme_2025.awk  (etapa E2, rol A)
-# Curăță setul derivat al lui T (mf__firme_identificate__2025__v1_parte*.csv). Nu modifică fișierele lui T.
-#
+# Curăță setul derivat al lui T (mf__firme_identificate__<AN>__v1_parte*.csv). Nu modifică fișierele lui T.
+# Anul se dă cu AN=<an> (implicit 2025). Formatul seturilor identificate e același în 2020–2025.
 # Rulare (din date/staging, în Git Bash; fișierele se dau de DOUĂ ori: pas 1 = învață scrierea localităților, pas 2 = scrie):
-#   LC_ALL=C.UTF-8 gawk -f ../../scripts/curatare_firme_2025.awk P=1 mf__firme_identificate__2025__v1_parte?.csv \
-#       P=2 mf__firme_identificate__2025__v1_parte?.csv
-# Ieșiri (în directorul curent): mf__firme_curate__2025__v1_parte1..4.csv, curatare_log.csv
+#   LC_ALL=C.UTF-8 gawk -f ../../scripts/curatare_firme_2025.awk AN=2024 P=1 mf__firme_identificate__2024__v1_parte?.csv \
+#       P=2 mf__firme_identificate__2024__v1_parte?.csv
+# Ieșiri (în directorul curent): mf__firme_curate__<AN>__v1_parte<n>.csv, curatare_log.csv (2025) sau curatare_log__<AN>.csv
 #
 # Reguli:
 #   - Ş Ţ (sedilă) -> Ș Ț (virgulă); spațiile multiple devin unul
@@ -32,7 +32,7 @@ BEGIN{ FPAT="([^,]*)|(\"([^\"]|\"\")*\")"; OFS="," }
 FNR==1{ if(P==2){ part++; if(!done){ done=1
    for(x in V){ split(x,a,SUBSEP); k=a[1] SUBSEP a[2]; if(k in A) k=a[1] SUBSEP A[k]; v=a[3]; sc=V[x]+(caps(v)?0:1e7); if(!(k in B)||sc>B[k]||(sc==B[k]&&v<W[k])){B[k]=sc;W[k]=v} }
    for(k in W) if(caps(W[k])) W[k]=title(W[k]) }
-  out="mf__firme_curate__2025__v1_parte" part ".csv"
+  if(AN=="") AN=2025; out="mf__firme_curate__" AN "__v1_parte" part ".csv"
   h="cui,denumire,cod_caen,caen_diviziune,judet,localitate,an_fiscal,cifra_afaceri,profit_net,nr_salariati,stare,sursa_bilant"
   for(i=8;i<=26;i++) if(i!=20) h=h "," $i
   sub(/,profit_net,pierdere_neta$/,",profit_net_bilant,pierdere_neta_bilant",h)
@@ -43,8 +43,8 @@ P==1{ j=jud(unq($4)); l=loc1(unq($5)); if(l!=""){ k=fold(l); r=fold(loc0(unq($5)
   if(l!="") l=(j=="București" && k ~ /^bucuresti/) ? "București" : W[j,k]
   if(d!=dr)cd++; if(j!=jr)cj++; if(l!=lr)cl++; if(jr=="1.Eroare")ce++; if(j=="")fj++; if(!ck($2))bc++; if($7 !~ /^[0-9][0-9][0-9][0-9]$/ || $7=="0000")bk++
   if($25!=""||$26!="") r=$25-$26; else {r="";rn++}
-  o=$2 OFS q(d) OFS $7 OFS substr($7,1,2) OFS j OFS q(l) OFS 2025 OFS $20 OFS r OFS $27 OFS $6 OFS $1
+  o=$2 OFS q(d) OFS $7 OFS substr($7,1,2) OFS j OFS q(l) OFS AN OFS $20 OFS r OFS $27 OFS $6 OFS $1
   for(i=8;i<=26;i++) if(i!=20) o=o OFS $i
   print o > out }
-END{ print "verificare,numar" > "curatare_log.csv"
- print "randuri," n "\ndenumiri_schimbate," cd+0 "\njudete_schimbate," cj+0 "\nlocalitati_schimbate," cl+0 "\njudet_eroare_golit," ce+0 "\nfara_judet," fj+0 "\ncui_invalid," bc+0 "\ncaen_invalid," bk+0 "\nprofit_net_lipsa," rn+0 > "curatare_log.csv" }
+END{ lg=(AN==2025) ? "curatare_log.csv" : "curatare_log__" AN ".csv"; print "verificare,numar" > lg
+ print "randuri," n "\ndenumiri_schimbate," cd+0 "\njudete_schimbate," cj+0 "\nlocalitati_schimbate," cl+0 "\njudet_eroare_golit," ce+0 "\nfara_judet," fj+0 "\ncui_invalid," bc+0 "\ncaen_invalid," bk+0 "\nprofit_net_lipsa," rn+0 > lg }

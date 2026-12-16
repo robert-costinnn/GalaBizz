@@ -1,0 +1,12 @@
+stare_sursa,stare,observatii
+INREGISTRAT,activa,PR #13 backend
+TRANSFER(SOSIRE),activa,"PR #13 backend; sediul mutat din alt județ"
+RELUARE ACTIVITATE,activa,"PR #13 backend; activitatea reluată după suspendare"
+SUSPENDARE ACTIVITATE,suspendata,PR #13 backend
+RADIERE,radiata,PR #13 backend
+DIZOLVARE FARA LICHIDARE(FUZIUNE),radiata,"absorbită prin fuziune; toate cele 14.988 din identificare au DATA_RADIERE"
+DIZOLVARE FARA LICHIDARE(DIVIZARE),radiata,"dizolvată prin divizare; activitatea trece la firmele rezultate"
+LICHIDAT,radiata,"lichidarea s-a încheiat; firma nu mai funcționează"
+DIZOLVARE CU LICHIDARE(INCEPUT LICHIDARE),necunoscut,"lichidare voluntară în curs; nu e insolvență și nici radiere încă"
+MODIFICARE PUBLICI,necunoscut,"instituții publice (școli, primării, spitale), nu firme"
+,necunoscut,CUI-ul lipsește din identificarea 2026 (de regulă firme închise între timp)
