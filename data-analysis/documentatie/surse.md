@@ -168,8 +168,8 @@ TEMPO Online: http://statistici.insse.ro:8077/tempo-online/
 
 | Nomenclator | Sursă | Status |
 |---|---|---|
-| CAEN Rev.2 (clase/diviziuni) | INS | ⬜ |
-| CAEN Rev.3 | INS | ⬜ |
+| CAEN Rev.2 (clase/diviziuni) | ONRC, data.gov.ro, setul [Nomenclatoare 03.12.2026](https://data.gov.ro/dataset/nomenclatoare-03-12-2026) | ✅ descărcat |
+| CAEN Rev.3 | același fișier, `n_caen.csv` | ✅ descărcat |
 | Mapare CAEN Rev.2 → Rev.3 | de construit | ⬜ |
 | Județe + localități (SIRUTA) | INS | ⬜ |
 
@@ -227,3 +227,6 @@ Fiecare descărcare se notează în jurnalul de mai jos: ce, când, de unde, câ
 | 16.12.2026 | `indicator_local` 2025 (E5, F) | `date/output/indicator_local__2025__v1.csv` + `.json`, 704 rânduri (8 orașe × 88 de diviziuni, inclusiv cele cu 0 firme), generate cu `scripts/calculeaza_indicator_local_2025.py` din `staging/mf__firme_curate__2025__v1_parte*.csv` (arhiva v1, SHA-256 verificat). Firme cu cifra de afaceri > 0 și stare activă, după județ și localitate (sediul social). Totalurile pe oraș coincid cu cele de control; renumărare independentă: identic. Scor provizoriu, fără forța de muncă |
 | 16.12.2026 | decizie D3: prag minim | **100 de firme** în cele 7 orașe de comparație la un loc. Topul 10 e identic pentru pragurile 30–100; detalii în `specificatie-indicator_local.md` |
 | 16.12.2026 | clasament orașe 2025 (R6, F) | `date/output/clasament_orase__2025__v1.csv` + `.json`, generate cu `scripts/calculeaza_clasament_orase_2025.py` din setul curățat 2025 și populația RPL 2021; 7 criterii, ponderi egale, media locurilor. Totalurile pe oraș coincid cu cele de control; cifra de afaceri, profitul și salariații pe locuitor recalculate independent: identic. Galați iese pe locul 7 din 8. Atenție: cea mai mare firmă are 42,9% din cifra de afaceri a Craiovei și 29,8% din a Bacăului; fără ea, Galați rămâne tot pe locul 7 la cifra de afaceri pe locuitor |
+| 16.12.2026 | nomenclatoare ONRC | data.gov.ro, setul [Nomenclatoare 03.12.2026](https://data.gov.ro/dataset/nomenclatoare-03-12-2026), CC BY 4.0, în `date/raw/nomenclatoare_onrc_2026-12-03/` (local): `n_caen.csv` (276.396 B, SHA-256 `45f207eb6634eea667c8450e20ac8197743ba7ec2371d19a269b20e24f07b34f`), `n_stare_firma.csv`, `n_versiune_caen.csv`. UTF-8 cu BOM, CRLF, separator `^`, spații în câmpurile goale. `VERSIUNE_CAEN`: 2 = Rev.2 (615 clase, 88 de diviziuni), 3 = Rev.3 (651 de clase, 87 de diviziuni). `n_stare_firma.csv` are stările ONRC, nu valorile `STARE` de la MF |
+| 16.12.2026 | capcană: clase CAEN cu sens schimbat | același cod de 4 cifre poate însemna altceva în Rev.3: 4781 era comerț alimentar la standuri, acum e comerț cu autovehicule; 4791 era vânzare prin internet, acum e intermediere. Cum 2025 amestecă versiunile, denumirea clasei nu e sigură. **Decizie:** `sector` = denumirea diviziunii, din Rev.3; diviziunea 45 ia denumirea din Rev.2 |
+| 16.12.2026 | fișier pentru frontend | `scripts/genereaza_date_frontend.py` face `frontend__firme_judet_galati__2020_2025__v1.json`: 21.400 de firme din județul Galați cu cel puțin un bilanț în 2020–2025, 95.726 de bilanțuri, 10,5 MB, în formatul `CompanyDetail` din `frontend/src/api.ts`. Lipsă = `null`: cifra de afaceri la 13.977 de bilanțuri, salariații la 26.689. Recalculat independent din bilanțurile brute: 0 diferențe. **Decizie:** adresa se oprește la stradă, număr, bloc, localitate și cod poștal; fără scară, etaj, apartament și detalii, pentru că multe sedii sunt locuințe, iar repo-ul e public. 144 de firme nu au adresă. În `date/output/` |
