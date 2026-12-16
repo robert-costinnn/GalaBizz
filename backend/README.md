@@ -109,6 +109,10 @@ backend/
 
 Această structură reprezintă planul arhitectural și va fi implementată progresiv. Directoarele și componentele propuse nu sunt încă implementate integral.
 
+### Migrări SQL și situația patrimonială
+
+Vezi [documentația bazei de date](docs/database.md) pentru migrarea `firma_bilant`, maparea surselor MF și testul SQL.
+
 ### Instalare și rulare locală
 
 Aceste instrucțiuni vor putea fi utilizate după implementarea structurii backend, deoarece fișierul `app/main.py` nu există încă.
