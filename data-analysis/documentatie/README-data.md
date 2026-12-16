@@ -150,6 +150,14 @@ oportunitate = gap_normalizat × marja_medie_caen × factor_forta_munca
 2. Aceeași densitate pentru benchmark (media urbană + orașe comparabile).
 3. Gap mare + domeniu profitabil + forță de muncă disponibilă ⇒ **oportunitate**.
 
+#### Stabilitatea topului
+
+Topul 10 din `indicator_local` se recalculează în 5 variante: media celor 7 orașe (baza), mediana, fără Cluj-Napoca,
+doar orașele fără marile centre universitare și IT (Constanța, Craiova, Brăila, Bacău) și gap-ul nenormalizat.
+Un domeniu e **stabil** dacă intră în top 10 în toate cele 5. Pe 2025 sunt stabile 70, 69, 73, 86 și 68;
+IT-ul (62) e primul în 4 variante, dar coboară pe locul 16 față de orașele similare: gap-ul lui vine din Cluj-Napoca, Iași și Timișoara.
+Livrabil: `date/output/indicator_local__stabilitate__2025__v1.csv` (`scripts/testeaza_stabilitate_top_2025.py`).
+
 ### Comparație orașe (R6)
 
 Galați și cele 7 orașe benchmark, pe 2025, aceleași firme ca în `indicator_local` (sediul social). Șapte criterii, toate „mai mare = mai bine”:
@@ -382,7 +390,7 @@ Când T trimite o versiune nouă, o anunță pe grup.
 | E2 | Curățare + normalizare CUI/CAEN/localitate | **A** | raport de acoperire 2025; tabelul `stare_sursa` → `stare` (îl așteaptă backend-ul); denumirile diviziunilor CAEN; nomenclatoarele CAEN (Rev.2, Rev.3) și de localități | de stabilit | 🟡 curățarea 2025 și raportul de acoperire gata; rămân tabelul de stări și nomenclatoarele |
 | E3 | Indicatori profitabilitate + topuri | **T** | `date/output/mf__top_profit__2025__v1.csv`, `mf__agregat_diviziuni__2025__v1.csv`, `mf__evolutie__2020_2025__v1.csv`, `mf__evolutie_diviziuni__2020_2025__v1.csv`, `mf__top_profit__2020_2024__v1.csv` | de stabilit | 🟡 2025 și evoluția 2020–2025 gata; rămân numărul de firme pe oraș și diviziune (pentru E5) și topul băncilor |
 | E4 | Date INS + profil forță de muncă Galați | **E** | `date/output/ins__forta_munca__2025__v1.csv` (salarii, șomaj, salariați pe județe) | de stabilit | ⬜ |
-| E5 | Gap analysis + benchmark orașe + scor oportunitate | **F** | populația pe municipii (Recensământ 2021, Galați + benchmark); specificația `indicator_local` cu 5 rânduri exemplu (o așteaptă backend-ul); apoi `date/output/indicator_local__2025__v1.csv` + `.json` (blocul din §9) | de stabilit | 🟡 populația, specificația, `indicator_local__2025__v1` (prag D3 = 100) și clasamentul orașelor (R6) gata; rămâne factorul forței de muncă (după E4) |
+| E5 | Gap analysis + benchmark orașe + scor oportunitate | **F** | populația pe municipii (Recensământ 2021, Galați + benchmark); specificația `indicator_local` cu 5 rânduri exemplu (o așteaptă backend-ul); apoi `date/output/indicator_local__2025__v1.csv` + `.json` (blocul din §9) | de stabilit | 🟡 populația, specificația, `indicator_local__2025__v1` (prag D3 = 100) clasamentul orașelor (R6) și testul de stabilitate al topului gata; rămâne factorul forței de muncă (după E4) |
 | E6 | Grafice, text raport, dicționar de date, predare backend/QA | **R** | `documentatie/dictionar-date.md`, `raport/` | de stabilit | ⬜ |
 
 Legendă: ⬜ de început · 🟡 în lucru · ✅ gata · ⛔ blocat

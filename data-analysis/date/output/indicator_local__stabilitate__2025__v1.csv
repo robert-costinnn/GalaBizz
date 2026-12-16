@@ -1,0 +1,17 @@
+cod_caen,loc_baza,loc_mediana,loc_fara_cluj,loc_orase_similare,loc_gap_absolut,variante_in_top10,stabil,afectata_rev3
+70,2,3,2,4,5,5,da,nu
+69,3,2,3,3,6,5,da,nu
+73,4,6,5,6,7,5,da,nu
+86,6,4,4,2,2,5,da,nu
+68,10,9,6,9,3,5,da,nu
+62,1,1,1,16,1,4,nu,nu
+59,5,7,10,5,18,4,nu,nu
+58,8,10,7,8,16,4,nu,nu
+72,7,5,8,,23,3,nu,nu
+71,9,8,12,14,4,3,nu,nu
+64,14,14,9,1,22,2,nu,nu
+81,11,13,11,10,12,1,nu,nu
+82,13,18,13,15,9,1,nu,nu
+74,18,19,20,19,8,1,nu,nu
+33,20,20,19,7,21,1,nu,nu
+41,23,22,21,17,10,1,nu,nu
