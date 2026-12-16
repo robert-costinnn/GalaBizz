@@ -133,6 +133,14 @@ def _is_header(cells: tuple[str, ...]) -> bool:
     return hits >= 2
 
 
+def _quoting(delimiter: str) -> int:
+    """Fisierele MF cu `^` nu folosesc ghilimele ca delimitator de camp: sunt text din denumire.
+
+    Altfel o ghilimea neinchisa inghite liniile urmatoare pana la urmatoarea ghilimea.
+    """
+    return csv.QUOTE_NONE if delimiter == "^" else csv.QUOTE_MINIMAL
+
+
 def sniff(path: str | Path) -> FileProfile:
     """Detecteaza encoding, separator, header si numarul de coloane."""
     path = Path(path)
@@ -143,7 +151,9 @@ def sniff(path: str | Path) -> FileProfile:
     rows: list[tuple[str, ...]] = []
     for line in lines[:5]:
         try:
-            rows.append(tuple(next(csv.reader([line], delimiter=delimiter))))
+            rows.append(tuple(next(csv.reader(
+                [line], delimiter=delimiter, quoting=_quoting(delimiter)
+            ))))
         except (csv.Error, StopIteration):  # linie trunchiata in eșantion
             continue
 
@@ -168,7 +178,9 @@ def sniff(path: str | Path) -> FileProfile:
 def iter_rows(profile: FileProfile) -> Iterator[tuple[int, list[str]]]:
     """Itereaza randurile utile (fara header), cu numarul liniei din fisier."""
     with profile.path.open("r", encoding=profile.encoding, errors="replace", newline="") as handle:
-        reader = csv.reader(handle, delimiter=profile.delimiter)
+        reader = csv.reader(
+            handle, delimiter=profile.delimiter, quoting=_quoting(profile.delimiter)
+        )
         for line_no, cells in enumerate(reader, start=1):
             if not any(cell.strip() for cell in cells):
                 continue  # linii goale

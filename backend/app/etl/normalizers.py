@@ -91,10 +91,10 @@ _MULTISPACE = re.compile(r"\s+")
 
 
 def clean_text(value: object) -> str | None:
-    """Spatii multiple/leading/trailing eliminate, ghilimele si BOM curatate."""
+    """Spatii multiple/leading/trailing eliminate, BOM curatat. Ghilimelele raman (fac parte din denumire)."""
     if value is None:
         return None
-    text = str(value).replace("\ufeff", "").strip().strip('"').strip("'")
+    text = str(value).replace("\ufeff", "").strip()
     text = text.replace("\xa0", " ")
     text = _MULTISPACE.sub(" ", text)
     return text or None
