@@ -1,0 +1,27 @@
+{
+  "firme_set_derivat": 918334,
+  "firme_etl": 918334,
+  "firme_comune": 918334,
+  "diferente_pe_firma": {
+    "judet/pierdut_in_etl": 19,
+    "localitate/valoare_diferita": 3101
+  },
+  "sistematic_stare_noi_vs_etl": {
+    "INREGISTRAT -> activa": 783292,
+    "TRANSFER(SOSIRE) -> activa": 64919,
+    "RELUARE ACTIVITATE -> activa": 30001,
+    "SUSPENDARE ACTIVITATE -> suspendata": 29715,
+    "null -> necunoscut": 10259,
+    "DIZOLVARE FARA LICHIDARE(FUZIUNE) -> necunoscut": 109,
+    "RADIERE -> radiata": 22,
+    "DIZOLVARE CU LICHIDARE(INCEPUT LICHIDARE) -> necunoscut": 10,
+    "MODIFICARE PUBLICI -> necunoscut": 6,
+    "LICHIDAT -> necunoscut": 1
+  },
+  "sistematic_sedila_ramasa_in_etl": {},
+  "top50_profit_ca_pozitiva_aceleasi_pozitii": 50,
+  "firme_galati": {
+    "set_derivat": 17911,
+    "etl": 17911
+  }
+}

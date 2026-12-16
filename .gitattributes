@@ -1,0 +1,11 @@
+# Normalizează liniile, indiferent de OS
+* text=auto
+
+# Fișiere care rămân neatinse (binare / date)
+*.png binary
+*.jpg binary
+*.pdf binary
+*.xlsx binary
+*.zip binary
+
+# Regulile pentru datele echipei Data Analysis sunt în data-analysis/.gitattributes

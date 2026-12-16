@@ -1,0 +1,9 @@
+localitate,judet,populatie,nr_firme,nr_firme_cu_rezultat,nr_firme_cu_salariati,firme_la_1000_locuitori,cifra_afaceri_pe_locuitor,profit_net_pe_locuitor,pondere_profitabile,marja_mediana,salariati_la_1000_locuitori,diversitate_domenii,nr_diviziuni,loc_firme_la_1000_locuitori,loc_cifra_afaceri_pe_locuitor,loc_profit_net_pe_locuitor,loc_pondere_profitabile,loc_marja_mediana,loc_salariati_la_1000_locuitori,loc_diversitate_domenii,rang_mediu,loc_final
+Cluj-Napoca,Cluj,286598,26063,26063,19386,90.9392,323595,30572,0.7397,0.1383,482.704,0.7728,80,1,2,1,4,1,1,6,2.29,1
+Timișoara,Timiș,250849,15605,15605,11850,62.2087,252251,14424,0.7191,0.1099,412.9098,0.7917,77,2,3,3,5,3,2,2,2.86,2
+Bacău,Bacău,136087,6190,6190,4456,45.4856,324605,30182,0.7826,0.0942,386.8922,0.7917,76,6,1,2,1,5,3,3,3.0,3
+Iași,Iași,271692,14482,14482,12073,53.303,129667,12228,0.7629,0.1106,283.019,0.7669,79,4,6,4,2,2,4,7,4.14,4
+Constanța,Constanța,263688,14443,14443,10937,54.7731,170436,11709,0.6932,0.083,275.9473,0.8,78,3,5,5,8,6,5,1,4.71,5
+Craiova,Dolj,234140,11452,11451,8863,48.9109,209677,8231,0.7509,0.0978,272.9521,0.7642,76,5,4,7,3,4,6,8,5.29,6
+Galați,Galați,217851,8508,8508,6644,39.0542,119882,8334,0.7174,0.069,222.5282,0.7837,76,7,7,6,6,7,7,4,6.29,7
+Brăila,Brăila,154686,4909,4909,3698,31.7353,69586,3796,0.7042,0.0549,155.1401,0.7742,72,8,8,8,7,8,8,5,7.43,8

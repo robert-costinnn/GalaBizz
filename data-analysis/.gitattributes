@@ -1,0 +1,13 @@
+# Reguli doar pentru folderul echipei Data Analysis (căile sunt relative la data-analysis/).
+
+# LF peste tot, ca CSV-urile să nu apară modificate integral între Windows și Mac/Linux,
+# iar scripturile să ruleze și pe Linux (Render)
+*.csv  text eol=lf
+*.json text eol=lf
+*.py   text eol=lf
+*.awk  text eol=lf
+*.sh   text eol=lf
+
+# Datele brute rămân byte cu byte ca la sursă (CRLF inclus), ca SHA256SUMS.txt să rămână valid pe orice OS.
+# Stă ultima, ca să aibă prioritate față de regulile de mai sus.
+date/raw/** binary
