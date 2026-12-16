@@ -17,9 +17,11 @@ from app.etl.validators import (
     [
         1590082,  # OMV Petrom
         13267213,  # Hidroelectrica
-        1008,
-        12342,
-        5553,
+        160796,  # Dacia
+        5437520,  # Arcada Company
+        1006,
+        12340,
+        5555,
     ],
 )
 def test_cui_valid(cui: int) -> None:
